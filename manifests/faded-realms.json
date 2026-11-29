@@ -125,11 +125,11 @@
       "id": "CommonSenseRebornTest",
       "server_mod_id": "CommonSenseRebornTest",
       "name": "Common Sense Reborn (Test)",
-      "version": "2.1.7",
-      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors.",
-      "uncompressed_size_bytes": 266391669,
-      "required_free_bytes": 906089931,
-      "updated_at": "2026-11-23",
+      "version": "2.1.8",
+      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork.",
+      "uncompressed_size_bytes": 266373605,
+      "required_free_bytes": 906093211,
+      "updated_at": "2026-11-29",
       "requiresJavaLoader": false,
       "download_parts": [
         {
@@ -143,6 +143,12 @@
           "zip_name": "CommonSenseRebornTest-v2.1.7-patch.zip",
           "size_bytes": 2188,
           "sha256": "459327b3185cb9b88d4ff547190cccaa874ae8bc10cbf1e5e7046a8fb04c32d4"
+        },
+        {
+          "zip_name": "CommonSenseRebornTest-v2.1.8.zip",
+          "sha256": "e161d26a51c960162480ec54bfdabcb950673c76dfc5ef1b6a95b8d812cd29ef",
+          "size_bytes": 27806,
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-csr-footprints/CommonSenseRebornTest-v2.1.8.zip"
         }
       ]
     },
