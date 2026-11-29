@@ -145,10 +145,10 @@
       "id": "CommonSenseRebornTest",
       "server_mod_id": "CommonSenseRebornTest",
       "name": "Common Sense Reborn (Test)",
-      "version": "2.1.9",
-      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints.",
-      "uncompressed_size_bytes": 266623428,
-      "required_free_bytes": 906627749,
+      "version": "2.1.10",
+      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints. 2.1.10 adds a Linux x64 build of the optional Rust runtime scheduler for dedicated servers.",
+      "uncompressed_size_bytes": 267023581,
+      "required_free_bytes": 907354821,
       "updated_at": "2026-11-29",
       "requiresJavaLoader": false,
       "download_parts": [
@@ -175,6 +175,12 @@
           "size_bytes": 284715,
           "sha256": "72b65e6b1ed36a27e461fadb53340248b2e729f65703c10352249e7c88dae2a2",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/CommonSenseRebornTest-v2.1.9.zip"
+        },
+        {
+          "zip_name": "CommonSenseRebornTest-v2.1.10.zip",
+          "size_bytes": 326919,
+          "sha256": "138dce492b3b6c27c3fce38ac82c35668113f8f6506ece2d437854e3c310791f",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-linux-native-accelerators/CommonSenseRebornTest-v2.1.10.zip"
         }
       ]
     },
@@ -275,10 +281,10 @@
       "id": "CharacterCreator",
       "server_mod_id": "CharacterCreator",
       "name": "Character Creator",
-      "version": "2.7.11",
-      "description": "Build 42.22.2 creator loading and eye detail update. Background wardrobe indexing, FPE 0.3.3 renderer compatibility and a raised head pose for Faded. 2.7.5 fixes clothing toggles (visor, sleeves, tuck) pointing at missing items and gives seven wearables a registered body location, ending inventory tooltip and right-click errors. 2.7.6 corrects the shoe and boot fitting axis, preserves authored sole and shaft heights, and limits severe skinned garment stretch. 2.7.7 adds separate fits for the seven body profiles, lighter knee-high boots, and tucked camouflage trouser cuffs. 2.7.8 adds adjustable chest and glute motion for Curvy Full and Curvy Soft, with armor damping. 2.7.9 caches source-mesh selection during body pose preparation. 2.7.10 fixes hair and beard selection while character draw preparation runs on parallel workers.",
-      "uncompressed_size_bytes": 2203511977,
-      "required_free_bytes": 4571777749,
+      "version": "2.7.12",
+      "description": "Build 42.22.2 creator loading and eye detail update. Background wardrobe indexing, FPE 0.3.3 renderer compatibility and a raised head pose for Faded. 2.7.5 fixes clothing toggles (visor, sleeves, tuck) pointing at missing items and gives seven wearables a registered body location, ending inventory tooltip and right-click errors. 2.7.6 corrects the shoe and boot fitting axis, preserves authored sole and shaft heights, and limits severe skinned garment stretch. 2.7.7 adds separate fits for the seven body profiles, lighter knee-high boots, and tucked camouflage trouser cuffs. 2.7.8 adds adjustable chest and glute motion for Curvy Full and Curvy Soft, with armor damping. 2.7.9 caches source-mesh selection during body pose preparation. 2.7.10 fixes hair and beard selection while character draw preparation runs on parallel workers. 2.7.12 adds a Linux x64 build of the optional Rust loadout catalog for dedicated servers.",
+      "uncompressed_size_bytes": 2203784495,
+      "required_free_bytes": 4574737904,
       "updated_at": "2026-11-29",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.3.4",
@@ -316,6 +322,12 @@
           "size_bytes": 2730676,
           "sha256": "12000a82699022031808a6b7b683e9ad861848836d8279cdd4b89bc8638dadc4",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/CharacterCreator-v2.7.11.zip"
+        },
+        {
+          "zip_name": "CharacterCreator-v2.7.12.zip",
+          "size_bytes": 2687637,
+          "sha256": "c01737ebece70830cfc8978edd8f88cfe723f23fc3bc8f32e1acd9d6ec2debbc",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-linux-native-accelerators/CharacterCreator-v2.7.12.zip"
         }
       ]
     },
@@ -447,24 +459,18 @@
       "id": "BuildcraftReborn",
       "server_mod_id": "BuildcraftReborn",
       "name": "Buildcraft Reborn",
-      "version": "0.7.8",
-      "description": "Build 42.21 and 42.22 three-window Craft / Build / Projects workspace with fast virtual catalogs, full-width project dock, native basements, reconstruction, manufacturing, planning, sewing, home zones, CSR-safe repair ownership, automatic roofing and garage doors, Architect blueprint planning with structure templates, build drafts, door salvage and repair, bank vaults, and an admin world editor. No dependencies. Works with PZ Optimized.",
+      "version": "0.7.9",
+      "description": "Build 42.21 and 42.22 three-window Craft / Build / Projects workspace with fast virtual catalogs, full-width project dock, native basements, reconstruction, manufacturing, planning, sewing, home zones, CSR-safe repair ownership, automatic roofing and garage doors, Architect blueprint planning with structure templates, build drafts, door salvage and repair, bank vaults, and an admin world editor. No dependencies. Works with PZ Optimized. 0.7.9 adds Linux x64 builds of the optional Rust catalog classifier and ordering callbacks for dedicated servers.",
       "updated_at": "2026-11-29",
-      "uncompressed_size_bytes": 55090889,
-      "required_free_bytes": 638601494,
+      "uncompressed_size_bytes": 55976515,
+      "required_free_bytes": 639812115,
       "requiresJavaLoader": false,
       "download_parts": [
         {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-27-buildcraftreborn-0.7.7-catalog/BuildcraftReborn-v0.7.7.zip",
-          "zip_name": "BuildcraftReborn-v0.7.7.zip",
-          "size_bytes": 46373044,
-          "sha256": "426f6dbe30ceb11f260541777d5347b4a9cd59fa67b7fbca43bdca2ea6e020dd"
-        },
-        {
-          "zip_name": "BuildcraftReborn-v0.7.8.zip",
-          "size_bytes": 266649,
-          "sha256": "db51a41bb84ae5f840417ccfb81c3f435837f14d5f1c2511c14214888621a7a9",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/BuildcraftReborn-v0.7.8.zip"
+          "zip_name": "BuildcraftReborn-v0.7.9.zip",
+          "size_bytes": 46964688,
+          "sha256": "7766ad19055df6d4af102771a0cf06224bfc8f2e3ce48086ee2bb6c95457b2e7",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-linux-native-accelerators/BuildcraftReborn-v0.7.9.zip"
         }
       ]
     },
@@ -574,23 +580,17 @@
       "id": "FadedsTheHive",
       "server_mod_id": "FadedsTheHive",
       "name": "Faded's The Hive",
-      "version": "2.3.11",
-      "description": "Server-authoritative zombie ecology with hunts, Living Ladder structures and controlled population recovery. Version 2.3.10 reduces repeated work for recurring zombie IDs and stable adults. The Java accelerator remains optional.",
+      "version": "2.3.12",
+      "description": "Server-authoritative zombie ecology with hunts, Living Ladder structures and controlled population recovery. Version 2.3.10 reduces repeated work for recurring zombie IDs and stable adults. The Java accelerator remains optional. 2.3.12 adds Linux x64 builds of the optional Rust role, crowd and stronghold accelerators for dedicated servers.",
       "updated_at": "2026-11-29",
-      "uncompressed_size_bytes": 8681316,
-      "required_free_bytes": 552417677,
+      "uncompressed_size_bytes": 9955713,
+      "required_free_bytes": 554207533,
       "download_parts": [
         {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-27-hive-2.3.10-cadence/FadedsTheHive-v2.3.10.zip",
-          "zip_name": "FadedsTheHive-v2.3.10.zip",
-          "size_bytes": 6495445,
-          "sha256": "9e0f475c52f4355c2f3d7bc3fad06a2f32c8b1621e5905e2adb358a0235f5bed"
-        },
-        {
-          "zip_name": "FadedsTheHive-v2.3.11.zip",
-          "size_bytes": 370004,
-          "sha256": "68e648471ce1aee6dbf009152e7328746c6023f6334c0105c1b1c95dc6ac7e65",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/FadedsTheHive-v2.3.11.zip"
+          "zip_name": "FadedsTheHive-v2.3.12.zip",
+          "size_bytes": 7380908,
+          "sha256": "3380bb3dd9b48f8d2b421590f9f08f1cb7aee232726474a2e0664bce5deb22c0",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-linux-native-accelerators/FadedsTheHive-v2.3.12.zip"
         }
       ]
     },
