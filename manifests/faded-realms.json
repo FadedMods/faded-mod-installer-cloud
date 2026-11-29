@@ -526,31 +526,21 @@
       "id": "EchoesOfHumanity",
       "server_mod_id": "EchoesOfHumanity",
       "name": "Echoes of Humanity",
-      "version": "0.25.2",
-      "description": "Fixes the Rosewood Coalition day-eight save-load crash, reduces NPC simulation overhead, and replaces faction aircraft with animated Chinook and Seahawk models. For Project Zomboid 42.22.2 with Faded Java Loader 0.6.7+ and its Bridge. 0.25.2 includes the reviewed native Survivor thermal, clothing, and tactical callback changes from the FPE stack, with the published 0.25.1 fixes.",
+      "version": "0.25.3",
+      "description": "Adds first-day encounters, outfit variants, and a revised 74-Z in the optional crossover. Echoes of Humanity supports Project Zomboid 42.22.2 with Faded Java Loader 0.6.7+ and the Bridge.",
       "updated_at": "2026-11-29",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.7",
       "javaEnvironment": "BOTH",
       "javaPluginId": "faded.echoesofhumanity",
-      "javaPluginVersion": "0.25.2",
+      "javaPluginVersion": "0.25.3",
       "javaPluginMode": "HYBRID",
-      "uncompressed_size_bytes": 484122464,
-      "required_free_bytes": 1330936901,
-      "download_parts": [
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-26-echoes-0.25.1/EchoesOfHumanity-v0.25.1.zip",
-          "zip_name": "EchoesOfHumanity-v0.25.1.zip",
-          "size_bytes": 305650115,
-          "sha256": "2cd4b5874c72f46c17774164869fc7bfa0e3d64956e92576dd8b86fed6fafee9"
-        },
-        {
-          "zip_name": "EchoesOfHumanity-v0.25.2.zip",
-          "size_bytes": 4293410,
-          "sha256": "582873bdba995843d116b6ff869067456e324f2b4fe9018bd41c5c326a19b3a7",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/EchoesOfHumanity-v0.25.2.zip"
-        }
-      ]
+      "uncompressed_size_bytes": 508607526,
+      "required_free_bytes": 1873376268,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-echoes-0.25.3/EchoesOfHumanity-v0.25.3.zip",
+      "zip_name": "EchoesOfHumanity-v0.25.3.zip",
+      "size_bytes": 319290304,
+      "sha256": "c5d476be84456e374a7f521deb5ee730c15db6baaf8d5715a938a4b6ebfb353b"
     },
     {
       "id": "TheYoungDiedToo",
