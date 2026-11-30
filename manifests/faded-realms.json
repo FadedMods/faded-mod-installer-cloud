@@ -115,16 +115,16 @@
       "id": "FadedPerformanceEvolution",
       "server_mod_id": "FadedPerformanceEvolution",
       "name": "Faded Performance Evolution",
-      "version": "0.3.7",
-      "description": "Build 42.22.2 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.11 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod.",
-      "updated_at": "2026-11-29",
-      "uncompressed_size_bytes": 1816230029,
-      "required_free_bytes": 3942257118,
+      "version": "0.3.8",
+      "description": "Build 42.22.2 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.11 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner.",
+      "updated_at": "2026-11-30",
+      "uncompressed_size_bytes": 1815665927,
+      "required_free_bytes": 4067138419,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.11",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.performance.evolution",
-      "javaPluginVersion": "0.3.7",
+      "javaPluginVersion": "0.3.8",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -134,10 +134,16 @@
           "sha256": "7612126830acbab7b6f720d429f66c3a0bc53fac23320f126e048a62a108d1ac"
         },
         {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/FadedPerformanceEvolution-v0.3.7.zip",
           "zip_name": "FadedPerformanceEvolution-v0.3.7.zip",
           "size_bytes": 229312257,
-          "sha256": "1ea3b1ee0fd7323542a620dd718ef13b93f4c68a6ba624046035b45507ca4456",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/FadedPerformanceEvolution-v0.3.7.zip"
+          "sha256": "1ea3b1ee0fd7323542a620dd718ef13b93f4c68a6ba624046035b45507ca4456"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-30-fpe-camera-and-echoes-voice/FadedPerformanceEvolution-v0.3.8.zip",
+          "zip_name": "FadedPerformanceEvolution-v0.3.8.zip",
+          "size_bytes": 125445403,
+          "sha256": "044cf88b5514a33f756aa5a34bacdd8895af389cdf810bae0668f23f85c6525f"
         }
       ]
     },
@@ -526,21 +532,21 @@
       "id": "EchoesOfHumanity",
       "server_mod_id": "EchoesOfHumanity",
       "name": "Echoes of Humanity",
-      "version": "0.25.3",
-      "description": "Adds first-day encounters, outfit variants, and a revised 74-Z in the optional crossover. Echoes of Humanity supports Project Zomboid 42.22.2 with Faded Java Loader 0.6.7+ and the Bridge.",
-      "updated_at": "2026-11-29",
+      "version": "0.25.4",
+      "description": "Adds first-day encounters, outfit variants, and a revised 74-Z in the optional crossover. Echoes of Humanity supports Project Zomboid 42.22.2 with Faded Java Loader 0.6.7+ and the Bridge. 0.25.4 fixes an NPC voice initialization error that could repeatedly trigger the in-game error counter.",
+      "updated_at": "2026-11-30",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.7",
       "javaEnvironment": "BOTH",
       "javaPluginId": "faded.echoesofhumanity",
-      "javaPluginVersion": "0.25.3",
+      "javaPluginVersion": "0.25.4",
       "javaPluginMode": "HYBRID",
-      "uncompressed_size_bytes": 508607526,
-      "required_free_bytes": 1873376268,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-echoes-0.25.3/EchoesOfHumanity-v0.25.3.zip",
-      "zip_name": "EchoesOfHumanity-v0.25.3.zip",
-      "size_bytes": 319290304,
-      "sha256": "c5d476be84456e374a7f521deb5ee730c15db6baaf8d5715a938a4b6ebfb353b"
+      "uncompressed_size_bytes": 508606579,
+      "required_free_bytes": 1364766967,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-30-fpe-camera-and-echoes-voice/EchoesOfHumanity-v0.25.4.zip",
+      "zip_name": "EchoesOfHumanity-v0.25.4.zip",
+      "size_bytes": 319289476,
+      "sha256": "68071d1add34c215abf800306e86e13792cd30f9e8368bb139aad8d09a053e3a"
     },
     {
       "id": "TheYoungDiedToo",
