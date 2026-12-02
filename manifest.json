@@ -1631,11 +1631,11 @@
       "id": "TheYoungDiedToo",
       "server_mod_id": "TheYoungDiedToo",
       "name": "The Young Died Too",
-      "version": "1.2.1",
-      "description": "Build 42.22 youth zombies and rare baby crawlers/shamblers. PZ Optimized 0.4.1 engine/Lua/animation checks pass. Repairs streamed-object cache retention, stalled playground scans, age-speed recounts and legacy clothing GUIDs; preserves population-neutral conversions and saved identities.",
-      "updated_at": "2026-11-29",
-      "uncompressed_size_bytes": 28513407,
-      "required_free_bytes": 590323312,
+      "version": "1.2.2",
+      "description": "Build 42.22 youth zombies and rare baby crawlers/shamblers. PZ Optimized 0.4.1 engine/Lua/animation checks pass. Repairs streamed-object cache retention, stalled playground scans, age-speed recounts and legacy clothing GUIDs; preserves population-neutral conversions and saved identities. Version 1.2.2 adds RC1 support and updates both optional Java scan accelerators.",
+      "updated_at": "2026-12-02",
+      "uncompressed_size_bytes": 28508036,
+      "required_free_bytes": 590336572,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-31-tydt-1.2.0-b42.22/TheYoungDiedToo-v1.2.0.zip",
@@ -1648,6 +1648,12 @@
           "size_bytes": 59357,
           "sha256": "a02677293f962e046ef622bd7f45821f21e561a244c53fbc7e8eadae99f496ef",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/TheYoungDiedToo-v1.2.1.zip"
+        },
+        {
+          "zip_name": "TheYoungDiedToo-v1.2.2.zip",
+          "size_bytes": 18631,
+          "sha256": "7697b0e56398662a490c7dce081b41332d19d916daa4aa51f769ce73586ba1cd",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-tydt-1.2.2-rc1/TheYoungDiedToo-v1.2.2.zip"
         }
       ]
     },
