@@ -1592,7 +1592,7 @@
       "server_mod_id": "EchoesOfHumanity",
       "name": "Echoes of Humanity",
       "version": "0.25.7",
-      "description": "Adds first-day encounters, outfit variants, and a revised 74-Z in the optional crossover. Echoes of Humanity supports Project Zomboid B42.22.2 and B42.23.0 RC1 with Faded Java Loader 0.6.12+ and the Bridge. 0.25.4 fixes an NPC voice initialization error that could repeatedly trigger the in-game error counter. 0.25.5 fixes stuck NPC shove and stomp animations, restores corpse outfits, removes stray starter bats, and adds rare nighttime visits from Smiley of Bone Orchard. Preserves campaign water service and optional crossover script selection on both game builds. 0.25.7 preserves the local player roster on RC1 with PZ Optimized.",
+      "description": "Adds first-day encounters, outfit variants, and a revised 74-Z in the optional crossover. Echoes of Humanity supports Project Zomboid B42.22.2 and B42.23.0 RC1 with Faded Java Loader 0.6.12+ and the Bridge. 0.25.4 fixes an NPC voice initialization error that could repeatedly trigger the in-game error counter. 0.25.5 fixes stuck NPC shove and stomp animations, restores corpse outfits, removes stray starter bats, and adds rare nighttime visits from Smiley of Bone Orchard. Preserves campaign water service and optional crossover script selection on both game builds. 0.25.7 keeps the local player roster available to campaign and survivor systems with PZ Optimized on RC1.",
       "updated_at": "2026-12-02",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.12",
