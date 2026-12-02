@@ -1183,16 +1183,16 @@
       "id": "FadedFieldOperations",
       "server_mod_id": "FadedFieldOperations",
       "name": "Faded Field Operations",
-      "version": "2.0.11",
-      "description": "Campaign expansion 2.0.5. Requires Echoes 0.17.4+, Faded Java Loader 0.5.0+ and FadedJavaLoaderBridge on client and server. The Java core loads on 42.20, 42.21 and 42.22. 2.0.9 moves the campaign journal key off K (now Backspace). 2.0.10 stops Dead Stash special-zombie drops from being sent to a removed zombie's container (ContainerID o.square null); drops are unchanged.",
-      "updated_at": "2026-11-29",
-      "uncompressed_size_bytes": 595595336,
-      "required_free_bytes": 1680638117,
+      "version": "2.0.12",
+      "description": "Campaign expansion 2.0.5. Requires Echoes 0.17.4+, Faded Java Loader 0.5.0+ and FadedJavaLoaderBridge on client and server. The Java core supports 42.20, 42.21, 42.22 and 42.23.0 RC1. 2.0.9 moves the campaign journal key off K (now Backspace). 2.0.10 stops Dead Stash special-zombie drops from being sent to a removed zombie's container (ContainerID o.square null); drops are unchanged. RC1 uses FJL 0.6.12+ and Echoes 0.25.7+. Version 2.0.12 restores player roster checks and updates the optional radio relay for mod storage.",
+      "updated_at": "2026-12-02",
+      "uncompressed_size_bytes": 595612212,
+      "required_free_bytes": 1680686659,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.5.0",
       "javaEnvironment": "BOTH",
       "javaPluginId": "faded.fieldoperations",
-      "javaPluginVersion": "0.1.2",
+      "javaPluginVersion": "0.1.3",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -1212,6 +1212,12 @@
           "size_bytes": 26639,
           "sha256": "a2f2c1734e3f62cc84fb2740ebbc108bb70df141f8e1fa377f4decb0a70070a9",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/FadedFieldOperations-v2.0.11.zip"
+        },
+        {
+          "zip_name": "FadedFieldOperations-v2.0.12.zip",
+          "size_bytes": 31666,
+          "sha256": "28bdf2070ddffccd74e0a7573c0b94a2a54a73b1efac3ebe440fd00cf40c9171",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-ffo-2.0.12-rc1/FadedFieldOperations-v2.0.12.zip"
         }
       ]
     },
