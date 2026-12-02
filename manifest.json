@@ -643,18 +643,6 @@
       "javaPluginMode": "HYBRID"
     },
     {
-      "id": "FadedPacketSavior",
-      "server_mod_id": "FadedPacketSavior",
-      "name": "Faded Packet Savior",
-      "version": "0.1.1",
-      "description": "Build 42.20.2 SP/MP stabilization and diagnostics. Cannot bypass engine-level malformed-packet kicks; reduces common modded-server causes with join delays, validation, safe sanitation, and logging.",
-      "updated_at": "2026-08-09",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-09-b42-20-2-eleven-mod-updates/FadedPacketSavior-v0.1.1.zip",
-      "zip_name": "FadedPacketSavior-v0.1.1.zip",
-      "size_bytes": 133386,
-      "sha256": "237c9679bcdfd67cc4d616bd7b92ed9cb73a0b3d947501fb578e1958425a1e0d"
-    },
-    {
       "id": "FadedsClearViewUI",
       "server_mod_id": "FadedsClearViewUI",
       "name": "Faded's ClearView UI",
@@ -837,20 +825,6 @@
       "javaPluginMode": "HYBRID"
     },
     {
-      "id": "Hydrocraft",
-      "server_mod_id": "Hydrocraft",
-      "name": "Hydrocraft Build 42.20.2 Continued",
-      "version": "42.20.4",
-      "description": "Hydrocraft compatibility continuation for Project Zomboid Build 42.20.2, preserving the classic item, recipe, crafting, loot, farming, survival, and world-interaction expansion.",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-26-six-mod-update/Hydrocraft-v42.20.4.zip",
-      "zip_name": "Hydrocraft-v42.20.4.zip",
-      "size_bytes": 60465574,
-      "sha256": "c23ca95a9359a749d415c46a27be8face958f4e66a2b2469b4ed4dfa2bb6f8b7",
-      "updated_at": "2026-08-26",
-      "uncompressed_size_bytes": 90393927,
-      "required_free_bytes": 687730413
-    },
-    {
       "id": "tsarslib",
       "server_mod_id": "tsarslib",
       "name": "Tsar's Common Library",
@@ -877,20 +851,6 @@
       "zip_name": "IntoTheRiver-v1.4.0.zip",
       "size_bytes": 116400265,
       "sha256": "07f6658732039933cd67230279c6bba4a9cc6ca2f30efa52944aa0c390cddf92"
-    },
-    {
-      "id": "ISyncYouSyncWeAllSyncForDeSync",
-      "server_mod_id": "ISyncYouSyncWeAllSyncForDeSync",
-      "name": "ISyncYouSyncWeAllSyncForDeSync",
-      "version": "1.5.3-b42.20.4-connect",
-      "description": "1.5.3-b42.20.4-connect: uses B42 getPartCount/getPartByIndex for vehicle condition snapshots and corrections, fixing repeated VehicleParts:size exceptions. Keeps correction limits and Java 1.5.0.",
-      "updated_at": "2026-09-27",
-      "uncompressed_size_bytes": 3751227,
-      "required_free_bytes": 544070963,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-27-hive-deadflow-server-repair/ISyncYouSyncWeAllSyncForDeSync-v1.5.3-b42.20.4-connect.zip",
-      "zip_name": "ISyncYouSyncWeAllSyncForDeSync-v1.5.3-b42.20.4-connect.zip",
-      "size_bytes": 3448824,
-      "sha256": "ce56983a96d5afc3bd1bba52c1fd418479d01ad36bd828e33f222489d5663c22"
     },
     {
       "id": "JustFaded",
@@ -1254,20 +1214,6 @@
       "updated_at": "2026-08-09"
     },
     {
-      "id": "Survivors",
-      "server_mod_id": "Survivors",
-      "name": "Just Survivors",
-      "version": "0.42.20.4-port",
-      "description": "Legacy internal namespace retained for compatibility.",
-      "updated_at": "2026-08-26",
-      "uncompressed_size_bytes": 163531105,
-      "required_free_bytes": 802486625,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-26-six-mod-update/Survivors-v0.42.20.4-port.zip",
-      "zip_name": "Survivors-v0.42.20.4-port.zip",
-      "size_bytes": 102084608,
-      "sha256": "f76eb6f6e45dbc453d71045bfcaab82e040a63a4fe49a92e6fc2ac2c129a788c"
-    },
-    {
       "id": "TempControl",
       "server_mod_id": "TempControl",
       "name": "Temp Control",
@@ -1304,18 +1250,6 @@
       "zip_name": "ThePriceWePay-v0.2.3.zip",
       "size_bytes": 1680928,
       "sha256": "6cac399d352059b931d865e63001f401837bf37be4efb9edf70c7605229361fb"
-    },
-    {
-      "id": "UpdateTheRealm",
-      "server_mod_id": "UpdateTheRealm",
-      "name": "Update The Realm",
-      "version": "0.2.1",
-      "description": "Build 42.20.2 dedicated-server Workshop update monitoring with safe host-auto-boot restarts.",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-09-b42-20-2-eleven-mod-updates/UpdateTheRealm-v0.2.1.zip",
-      "zip_name": "UpdateTheRealm-v0.2.1.zip",
-      "size_bytes": 316353,
-      "sha256": "3104264671d10a6d81b683eab5b0610fb67d3e45ae2c4ef0534b7da93766f737",
-      "updated_at": "2026-08-09"
     },
     {
       "id": "WaterExpanded",
@@ -1627,20 +1561,6 @@
       "zip_name": "EchoesOfHumanity-v0.25.7.zip",
       "size_bytes": 318600743,
       "sha256": "be6690d4747da3485b0b964e7ed395c581fa2e0585306622d989ef4b045efb49"
-    },
-    {
-      "id": "TheBigTreeFix",
-      "server_mod_id": "TheBigTreeFix",
-      "name": "The Big Tree Fix",
-      "version": "0.3.2",
-      "description": "Fixes Build 42.20+ jumbo tree visibility indoors, while driving, and on foot. Registered fade canopies are save-loadable, and default-on infrastructure filtering downsizes selected XL/XXL trees near roads and buildings while preserving giant trees in dense forests. Fade textures based on work by movinow.",
-      "updated_at": "2026-08-10",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-10-big-tree-fix-20260810-124027/TheBigTreeFix-v0.3.2.zip",
-      "zip_name": "TheBigTreeFix-v0.3.2.zip",
-      "size_bytes": 9232303,
-      "sha256": "819bf72b7a69d3a8fcbb224e4a62da0723d3082d0032ba68707e12036bd2e7fd",
-      "uncompressed_size_bytes": 9372126,
-      "required_free_bytes": 555475341
     },
     {
       "id": "TheYoungDiedToo",
