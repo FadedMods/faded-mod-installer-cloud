@@ -1048,25 +1048,15 @@
       "id": "ProjectFadedCar",
       "server_mod_id": "ProjectFadedCar",
       "name": "Project Faded Car",
-      "version": "2.7.4",
-      "description": "Build 42.22 forklift cargo, carry, ladder and roof rack models with case-exact cross-platform asset paths. Tire rack tile page moved to file number 8175 so it no longer collides with Knox Reborn Lite. 2.7.4 fixes fleet vehicle part item types: semi truck front tires use the mechanic-type tire items (no more \"Couldn't find item Base.NormalTire\"), and double tires, wheel chains, armor, tanks, trailer roof parts and the semi fuel tank no longer get a doubled suffix.",
-      "updated_at": "2026-11-23",
-      "uncompressed_size_bytes": 336473917,
-      "required_free_bytes": 1117953369,
-      "download_parts": [
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-15-pfc-2.7.3-lrk-0.4.1-pz42.22.2/ProjectFadedCar-v2.7.3.zip",
-          "zip_name": "ProjectFadedCar-v2.7.3.zip",
-          "size_bytes": 244317706,
-          "sha256": "ad1a5259a8d4b7614ae4d1b4137a8c4199b948866d1cb48eb28bb00a405cfd02"
-        },
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-23-pfc-2.7.4-modernevs-1.0.10-ffo-2.0.10/ProjectFadedCar-v2.7.4-patch.zip",
-          "zip_name": "ProjectFadedCar-v2.7.4-patch.zip",
-          "size_bytes": 26636,
-          "sha256": "cb14cf81da133cf18ddeb62660723692d13bc0808c77219f63a20f74dec9f2a6"
-        }
-      ]
+      "version": "2.7.5",
+      "description": "Build 42.22 forklift cargo, carry, ladder and roof rack models with case-exact cross-platform asset paths. Tire rack tile page moved to file number 8175 so it no longer collides with Knox Reborn Lite. 2.7.4 fixes fleet vehicle part item types: semi truck front tires use the mechanic-type tire items (no more \"Couldn't find item Base.NormalTire\"), and double tires, wheel chains, armor, tanks, trailer roof parts and the semi fuel tank no longer get a doubled suffix. Restores the battery charger rendering path and optional carrier bridge on B42.23.0 RC1, with B42.22.2 support.",
+      "updated_at": "2026-12-02",
+      "uncompressed_size_bytes": 336329812,
+      "required_free_bytes": 1117634176,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-projectfadedcar-2.7.5-rc1/ProjectFadedCar-v2.7.5.zip",
+      "zip_name": "ProjectFadedCar-v2.7.5.zip",
+      "size_bytes": 244433452,
+      "sha256": "6b0f76b975ca672d32d5365d9f9a5601f17b0eff1322ff16fe22f3419d9befb7"
     },
     {
       "id": "ProximityAutoRead",
