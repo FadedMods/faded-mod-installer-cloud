@@ -1007,11 +1007,11 @@
       "id": "LifestyleHobbies",
       "server_mod_id": "LifestyleHobbies",
       "name": "Faded's Lifestyle: Hobbies (All-in-One B42.20)",
-      "version": "0.4.0-allinone.15",
-      "description": "Preserve all original crafting return values and qualify the custom chainsaw held model.",
-      "uncompressed_size_bytes": 2402766363,
-      "required_free_bytes": 5109257039,
-      "updated_at": "2026-11-29",
+      "version": "0.4.0-allinone.16",
+      "description": "Preserve all original crafting return values and qualify the custom chainsaw held model. Restores the optional moodle acceleration on Build 42.23.0 RC1 and keeps B42.22.2. UI placement and note exclusions support scoped storage.",
+      "uncompressed_size_bytes": 2402766778,
+      "required_free_bytes": 5109267091,
+      "updated_at": "2026-12-02",
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-04-mp-lifestyle/LifestyleHobbies-v0.4.0-allinone.14-part1.zip",
@@ -1030,6 +1030,12 @@
           "size_bytes": 19784,
           "sha256": "f41107de29ba1168fec82b2613a4db1a6ea44412c1ddbc1a9d39ab5d79563395",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/LifestyleHobbies-v0.4.0-allinone.15.zip"
+        },
+        {
+          "zip_name": "LifestyleHobbies-v0.4.0-allinone.16-compat.zip",
+          "size_bytes": 9637,
+          "sha256": "b4bb4682149aa8e17e5a74f7b798668c91f249967f25186637361bd535cd2d00",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-lifestylehobbies-0.4.0-allinone.16-rc1/LifestyleHobbies-v0.4.0-allinone.16-compat.zip"
         }
       ]
     },
