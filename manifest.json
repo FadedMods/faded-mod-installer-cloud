@@ -1321,19 +1321,34 @@
       "id": "WaterExpanded",
       "server_mod_id": "WaterExpanded",
       "name": "Water Expanded",
-      "version": "2.5.8",
-      "description": "The comprehensive Build 42 water, plumbing, irrigation and fuel-network overhaul. One server-authoritative WEX graph connects pumps, valves, meters, seep channels, building-wide liquid plumbing, storage, fixtures, gas stations and generators without a bridge hub. Includes calibrated rain collectors, liquid-effect details, mains reconnection, physical petrol routing, portable pumping, quick view, public physical-container API, optional Faded Java Loader acceleration and KnoxNet OS bridge. 2.5.8 ships the Lite integration with a bundled Windows x64 callback library and stock water storage. The installer replaces the earlier hybrid companion.",
-      "uncompressed_size_bytes": 585690806,
-      "required_free_bytes": 1659971297,
-      "updated_at": "2026-11-29",
-      "requiresJavaLoader": false,
+      "version": "2.5.9",
+      "description": "Server-authoritative water, plumbing, irrigation and fuel routing with Water Expanded Lite. Supports Project Zomboid B42.22.2 and B42.23.0 RC1 with Faded Java Loader. RC1 collector washing uses the native menu, the overlay retains its saved position, and verified Windows and Linux callback libraries are bundled.",
+      "uncompressed_size_bytes": 586158070,
+      "required_free_bytes": 1660712950,
+      "updated_at": "2026-12-02",
+      "requiresJavaLoader": true,
       "legacy_folders": [
         "WaterExpanded"
       ],
-      "zip_name": "WaterExpanded-v2.5.8.zip",
-      "size_bytes": 537409579,
-      "sha256": "817aafd217665363a681d6d2500226f5a60a593a0a46b2436ebe3e95b376b90c",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/WaterExpanded-v2.5.8.zip"
+      "download_parts": [
+        {
+          "zip_name": "WaterExpanded-v2.5.8.zip",
+          "size_bytes": 537409579,
+          "sha256": "817aafd217665363a681d6d2500226f5a60a593a0a46b2436ebe3e95b376b90c",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/WaterExpanded-v2.5.8.zip"
+        },
+        {
+          "zip_name": "WaterExpanded-v2.5.9.zip",
+          "sha256": "9253c4147a482a4189e6057ee3af10b025ffae2805d3bd9da3059fd54faf2dcc",
+          "size_bytes": 274389,
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-waterexpanded-2.5.9-rc1/WaterExpanded-v2.5.9.zip"
+        }
+      ],
+      "minimumJavaLoaderVersion": "0.3.1",
+      "javaEnvironment": "BOTH",
+      "javaPluginId": "faded.waterexpanded.hybrid",
+      "javaPluginVersion": "1.1.1",
+      "javaPluginMode": "HYBRID"
     },
     {
       "id": "WaterFaded",
