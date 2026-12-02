@@ -139,9 +139,9 @@
     {
       "id": "ArmorPK",
       "name": "Faded's Armor Pack",
-      "version": "3.0.2",
-      "description": "Build 42.22.2 armor overhaul with rebuilt 3D fits and textures, powered night vision, equipment loot by location, role-based zombie outfits, and optional adaptive body fitting.",
-      "updated_at": "2026-11-21",
+      "version": "3.0.3",
+      "description": "Build 42.22.2 armor overhaul with rebuilt 3D fits and textures, powered night vision, equipment loot by location, role-based zombie outfits, and optional adaptive body fitting. Adaptive fitting supports B42.23.0 RC1 and B42.22.2.",
+      "updated_at": "2026-12-02",
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-21-armorpk-3.0.2/ArmorPK-v3.0.2-part1.zip",
@@ -160,10 +160,16 @@
           "zip_name": "ArmorPK-v3.0.2-part3.zip",
           "size_bytes": 22074497,
           "sha256": "509bfe054e731443ac701e150b238fa8bab014be6d482abdba4b27ab926f0577"
+        },
+        {
+          "zip_name": "ArmorPK-v3.0.3-compat.zip",
+          "size_bytes": 19477,
+          "sha256": "e1874d3546cb912eee41ddf564d58e775bd9b49b0be9856e945b95367abe2679",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-armorpk-3.0.3-rc1/ArmorPK-v3.0.3-compat.zip"
         }
       ],
-      "uncompressed_size_bytes": 3795573221,
-      "required_free_bytes": 8011393417,
+      "uncompressed_size_bytes": 3795573234,
+      "required_free_bytes": 8011412907,
       "server_mod_id": "ArmorPK",
       "requiresJavaLoader": false
     },
