@@ -722,17 +722,17 @@
       "id": "FadedsTheHive",
       "server_mod_id": "FadedsTheHive",
       "name": "Faded's The Hive",
-      "version": "2.3.12",
-      "description": "Server-authoritative zombie ecology with hunts, Living Ladder structures and controlled population recovery. Version 2.3.10 reduces repeated work for recurring zombie IDs and stable adults. The Java accelerator remains optional. 2.3.12 adds Linux x64 builds of the optional Rust role, crowd and stronghold accelerators for dedicated servers.",
-      "updated_at": "2026-11-29",
-      "uncompressed_size_bytes": 9955713,
-      "required_free_bytes": 554207533,
+      "version": "2.3.13",
+      "description": "Server-authoritative zombie ecology with hunts, Living Ladder structures and controlled population recovery. Version 2.3.10 reduces repeated work for recurring zombie IDs and stable adults. The Java accelerator remains optional. 2.3.12 adds Linux x64 builds of the optional Rust role, crowd and stronghold accelerators for dedicated servers. B42.23.0 RC1 and B42.22.2 use the same native acceleration with build-aware Lua source lookup.",
+      "updated_at": "2026-12-02",
+      "uncompressed_size_bytes": 9977577,
+      "required_free_bytes": 554237141,
       "download_parts": [
         {
-          "zip_name": "FadedsTheHive-v2.3.12.zip",
-          "size_bytes": 7380908,
-          "sha256": "3380bb3dd9b48f8d2b421590f9f08f1cb7aee232726474a2e0664bce5deb22c0",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-linux-native-accelerators/FadedsTheHive-v2.3.12.zip"
+          "zip_name": "FadedsTheHive-v2.3.13.zip",
+          "size_bytes": 7388652,
+          "sha256": "0874af8be1dd38eebb7fe13278781588d5d91e510b4d224b8d0b142b3d479769",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-fadedsthehive-2.3.13-rc1/FadedsTheHive-v2.3.13.zip"
         }
       ]
     },
