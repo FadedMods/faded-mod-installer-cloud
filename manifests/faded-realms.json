@@ -121,16 +121,16 @@
       "id": "FadedPerformanceEvolution",
       "server_mod_id": "FadedPerformanceEvolution",
       "name": "Faded Performance Evolution",
-      "version": "0.3.10",
-      "description": "Build 42.22.2 and 42.23.0 RC1 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.12 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner. 0.3.9 ports RC1 rendering and Lua caches with continued 42.22.2 support. 0.3.10 supports the audited PZ Optimized 0.4.7 overlay on RC1.",
+      "version": "0.3.11",
+      "description": "Build 42.22.2 and 42.23.0 RC1 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.12 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner. 0.3.9 ports RC1 rendering and Lua caches with continued 42.22.2 support. 0.3.10 supports the audited PZ Optimized 0.4.7 overlay on RC1. Preserves FPE winter materials and Character Creator body rendering at the shared model draw call on B42.22.2 and B42.23.0 RC1.",
       "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 1815618148,
-      "required_free_bytes": 4192530089,
+      "uncompressed_size_bytes": 1815618109,
+      "required_free_bytes": 4317964305,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.12",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.performance.evolution",
-      "javaPluginVersion": "0.3.10",
+      "javaPluginVersion": "0.3.11",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -156,6 +156,12 @@
           "zip_name": "FadedPerformanceEvolution-v0.3.10-overlay.zip",
           "size_bytes": 125439449,
           "sha256": "0fb826a3b8d8f6048041963a71861bc449a8e8ab1b69b269485fe54452ee2615"
+        },
+        {
+          "zip_name": "FadedPerformanceEvolution-v0.3.11-compat.zip",
+          "size_bytes": 125434255,
+          "sha256": "15258deb632bfb3cacee103f510a9060ff5ca37ca652ed5bb331c6b66cb7e866",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-fpe-0.3.11/FadedPerformanceEvolution-v0.3.11-compat.zip"
         }
       ]
     },
