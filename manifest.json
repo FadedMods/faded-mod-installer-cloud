@@ -462,29 +462,29 @@
       "id": "FadedAfflictions",
       "server_mod_id": "FadedAfflictions",
       "name": "Faded's Afflictions",
-      "version": "0.3.2",
-      "description": "Server-admin controlled hidden persistent afflictions for Project Zomboid Build 42. Includes an admin GUI, local hallucination-style audio, SCP-650-style phantom figures, artifact overlays, darkness, cold spots, panic/stress events, chat commands, and a cure item. Some audio/item/model asset references are reused with permission from [B42] They Are Watching - Schizophrenia Mod by Twuben and SCP-650 by BitBraven; see README.md and CREDITS.md. B42.22.2 and B42.23.0 RC1. Solo admin commands can find the active player, and sync keeps each player's afflictions separate.",
+      "version": "0.3.3",
+      "description": "Server-admin controlled hidden persistent afflictions for Project Zomboid Build 42. Includes an admin GUI, local hallucination-style audio, SCP-650-style phantom figures, artifact overlays, darkness, cold spots, panic/stress events, chat commands, and a cure item. Some audio/item/model asset references are reused with permission from [B42] They Are Watching - Schizophrenia Mod by Twuben and SCP-650 by BitBraven; see README.md and CREDITS.md. B42.22.2 and B42.23.0 RC1. Solo admin commands can find the active player, and sync keeps each player's afflictions separate. Local characters now have separate persistent affliction identities and distinct admin targets. Matching saved records carry forward.",
       "updated_at": "2026-12-03",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-batch1-rc1/FadedAfflictions-v0.3.2.zip",
-      "zip_name": "FadedAfflictions-v0.3.2.zip",
-      "size_bytes": 44003340,
-      "sha256": "c24c07c4647d9f6f3ea33132151745efd1efa59b9873360ed065dd39390af35d",
-      "uncompressed_size_bytes": 45842706,
-      "required_free_bytes": 626716958
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-final-rc1/FadedAfflictions-v0.3.3.zip",
+      "zip_name": "FadedAfflictions-v0.3.3.zip",
+      "size_bytes": 44004245,
+      "sha256": "38510c87f1c6d67b8353e3310379cd7c5121f4d175c50b5d5390bb960c847cab",
+      "uncompressed_size_bytes": 45844597,
+      "required_free_bytes": 626719754
     },
     {
       "id": "FadedArmageddon",
       "server_mod_id": "FadedArmageddon",
       "name": "Faded Armageddon",
-      "version": "1.0.2",
-      "description": "Original Build 42 apocalypse escalation mod with server-authored destructive hazard events, emergency warnings, FA-namespaced disaster assets, and sandbox controls. Multiplayer patterns are built in but still require live MP validation. B42.22.2 and B42.23.0 RC1. Early dedicated startup keeps the event schedule without broadcasting before players join.",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-batch1-rc1/FadedArmageddon-v1.0.2.zip",
-      "zip_name": "FadedArmageddon-v1.0.2.zip",
-      "size_bytes": 33491897,
-      "sha256": "aa06f9eab5b1dbccdad2475e5fdc2306465400508be6e456e46aa8fd89075a13",
+      "version": "1.0.3",
+      "description": "Original Build 42 apocalypse escalation mod with server-authored destructive hazard events, emergency warnings, FA-namespaced disaster assets, and sandbox controls. Multiplayer patterns are built in but still require live MP validation. B42.22.2 and B42.23.0 RC1. Early dedicated startup keeps the event schedule without broadcasting before players join. Solo players now receive emergency warnings and administrator messages through the in-game HUD and sound.",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-final-rc1/FadedArmageddon-v1.0.3.zip",
+      "zip_name": "FadedArmageddon-v1.0.3.zip",
+      "size_bytes": 33492860,
+      "sha256": "8845afa407b72cd829bfc81a6a9813afd65b55cccb717505a496321fb8270ac1",
       "updated_at": "2026-12-03",
-      "uncompressed_size_bytes": 48827298,
-      "required_free_bytes": 619190107
+      "uncompressed_size_bytes": 48827540,
+      "required_free_bytes": 619191312
     },
     {
       "id": "FadedCombatText",
@@ -1532,15 +1532,15 @@
       "id": "FadedModSorter",
       "server_mod_id": "FadedModSorter",
       "name": "Faded Mod Sorter",
-      "version": "1.4.2",
-      "description": "Build 42.20 ClearView mod studio: topological load-order sorting, full installed-mod library with enable/disable and presets, an interactive world-cell map atlas that plots every map footprint and shows overlaps before you install anything, mod change alerts, and Faded/Yosef/IKappaID provider catalogs. Activation only ever changes on an explicit click. B42.22.2 and B42.23.0 RC1. RC1 uses the stock mod selector's shared preset store and preserves saved ordering, favorites, and presets.",
+      "version": "1.4.3",
+      "description": "Build 42.20 ClearView mod studio: topological load-order sorting, full installed-mod library with enable/disable and presets, an interactive world-cell map atlas that plots every map footprint and shows overlaps before you install anything, mod change alerts, and Faded/Yosef/IKappaID provider catalogs. Activation only ever changes on an explicit click. B42.22.2 and B42.23.0 RC1. RC1 uses the stock mod selector's shared preset store and preserves saved ordering, favorites, and presets. Installer rows with only a mod ID are retained. Copy Download includes each archive in multipart entries, and the batch is recognized without FED.",
       "updated_at": "2026-12-03",
-      "uncompressed_size_bytes": 8165840,
-      "required_free_bytes": 552658438,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-batch1-rc1/FadedModSorter-v1.4.2.zip",
-      "zip_name": "FadedModSorter-v1.4.2.zip",
-      "size_bytes": 7621686,
-      "sha256": "4f1aa24395c71085c76cb602b7c1ffdf913f2967f49478475c175a55d3fe25d3"
+      "uncompressed_size_bytes": 8166431,
+      "required_free_bytes": 552737429,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-final-rc1/FadedModSorter-v1.4.3.zip",
+      "zip_name": "FadedModSorter-v1.4.3.zip",
+      "size_bytes": 7700086,
+      "sha256": "c61381c7bcce2303fe7354403ae6c786dbddad4f623ffdc7f2254f1fda769839"
     },
     {
       "id": "FadedSkies",
@@ -1792,15 +1792,25 @@
       "id": "FadedModernFirearmsPlus",
       "server_mod_id": "FadedModernFirearmsPlus",
       "name": "Faded Modern Firearms Plus",
-      "version": "0.2.3",
-      "description": "A standalone modern firearms overhaul for Build 42.20: 200+ firearms with full attachment systems, magazine and drum variants, smart magazine select, weapon inspection, laser/light control, flashlight Harries stance, muzzle flash, ejected brass, tracers and phosphorus loads, exact cyclic RPM, custom gunshot layering, underbarrel launchers, and configurable loot rarity tiers. Version 0.2.2 repairs the H&R Pardner / Base.Shotgun held model with a unique collision-free model binding. Fully self-contained for singleplayer and multiplayer - no external firearm framework required. B42.22.2 and B42.23.0 RC1. Fixed Linux animation discovery and moved attachment battery changes and light drain into shared authority-side actions.",
+      "version": "0.2.4",
+      "description": "A standalone modern firearms overhaul for Build 42.20: 200+ firearms with full attachment systems, magazine and drum variants, smart magazine select, weapon inspection, laser/light control, flashlight Harries stance, muzzle flash, ejected brass, tracers and phosphorus loads, exact cyclic RPM, custom gunshot layering, underbarrel launchers, and configurable loot rarity tiers. Version 0.2.2 repairs the H&R Pardner / Base.Shotgun held model with a unique collision-free model binding. Fully self-contained for singleplayer and multiplayer - no external firearm framework required. B42.22.2 and B42.23.0 RC1. Fixed Linux animation discovery and moved attachment battery changes and light drain into shared authority-side actions. Tooltip settings load through the stock Mod Options store. Double-barrel reload visuals use the matching open meshes.",
       "updated_at": "2026-12-03",
-      "uncompressed_size_bytes": 3397534858,
-      "required_free_bytes": 5279688365,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-batch1-rc1/FadedModernFirearmsPlus-v0.2.3.zip",
-      "zip_name": "FadedModernFirearmsPlus-v0.2.3.zip",
-      "size_bytes": 1345282595,
-      "sha256": "a09087e08f6d36cba95376ccdd3dd14a21a8e7da22389c31aa5da17aa65176f0"
+      "uncompressed_size_bytes": 3397532108,
+      "required_free_bytes": 5279699413,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-batch1-rc1/FadedModernFirearmsPlus-v0.2.3.zip",
+          "zip_name": "FadedModernFirearmsPlus-v0.2.3.zip",
+          "size_bytes": 1345282595,
+          "sha256": "a09087e08f6d36cba95376ccdd3dd14a21a8e7da22389c31aa5da17aa65176f0"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-final-rc1/FadedModernFirearmsPlus-v0.2.4-overlay.zip",
+          "zip_name": "FadedModernFirearmsPlus-v0.2.4-overlay.zip",
+          "size_bytes": 13798,
+          "sha256": "f683f8c3a21b4b74850bb5eef09941df22cec6b9a894761579a1316e676f0abb"
+        }
+      ]
     },
     {
       "id": "BuckShotRoulette",
