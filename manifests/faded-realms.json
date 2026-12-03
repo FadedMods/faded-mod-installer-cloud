@@ -169,11 +169,11 @@
       "id": "CommonSenseRebornTest",
       "server_mod_id": "CommonSenseRebornTest",
       "name": "Common Sense Reborn (Test)",
-      "version": "2.1.10",
-      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints. 2.1.10 adds a Linux x64 build of the optional Rust runtime scheduler for dedicated servers.",
-      "uncompressed_size_bytes": 267023581,
-      "required_free_bytes": 907354821,
-      "updated_at": "2026-11-29",
+      "version": "2.1.11",
+      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints. 2.1.10 adds a Linux x64 build of the optional Rust runtime scheduler for dedicated servers. B42.23.0 RC1 uses the optional FJL companion for validated HideSense and login protection. Both features quietly step aside on RC1 without FJL. B42.22.2 retains its original paths.",
+      "uncompressed_size_bytes": 267050723,
+      "required_free_bytes": 907578714,
+      "updated_at": "2026-12-02",
       "requiresJavaLoader": false,
       "download_parts": [
         {
@@ -205,6 +205,12 @@
           "size_bytes": 326919,
           "sha256": "138dce492b3b6c27c3fce38ac82c35668113f8f6506ece2d437854e3c310791f",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-linux-native-accelerators/CommonSenseRebornTest-v2.1.10.zip"
+        },
+        {
+          "zip_name": "CommonSenseRebornTest-v2.1.11-rc1-compat.zip",
+          "sha256": "113e68529596e08042eff2d1af51b8cd80033980ad078caf9645b9211f8043c9",
+          "size_bytes": 196751,
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-csr-2.1.5-2.1.11-rc1/CommonSenseRebornTest-v2.1.11-rc1-compat.zip"
         }
       ]
     },
