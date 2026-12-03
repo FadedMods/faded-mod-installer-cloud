@@ -632,15 +632,15 @@
       "id": "FadedNinja",
       "server_mod_id": "FadedNinja",
       "name": "Faded Ninja",
-      "version": "1.2.4",
-      "description": "Faded's Build 42.20 ninja survival arsenal: grappling hook traversal, throwing weapons, blades, clothing, fieldcraft literature, smoke bombs, firecrackers, and a rare themed sports car. B42.22.2 and B42.23.0 RC1. Verified the grapple and movement rules on both builds. Grapple hotfix for B42.22.2 and B42.23.0 RC1. Controller context menus recognize Throw and Recover, and Build 42 character traits affect grapple range again.",
+      "version": "1.2.5",
+      "description": "Faded's Build 42.20 ninja survival arsenal: grappling hook traversal, throwing weapons, blades, clothing, fieldcraft literature, smoke bombs, firecrackers, and a rare themed sports car. B42.22.2 and B42.23.0 RC1. Verified the grapple and movement rules on both builds. Grapple hotfix for B42.22.2 and B42.23.0 RC1. Controller context menus recognize Throw and Recover, and Build 42 character traits affect grapple range again. Grapple hotfix for B42.22.2 and B42.23.0 RC1. Valid closed windows can now be grappled from below. Barricaded and invincible windows are still protected.",
       "updated_at": "2026-12-03",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-ninja-grapple-1.2.4/FadedNinja-v1.2.4.zip",
-      "zip_name": "FadedNinja-v1.2.4.zip",
-      "size_bytes": 3617486,
-      "sha256": "5ea5e2eeefef7d053b82423a3f3792cccb9fb3093c2eec1a2a940a5d7cc60a78",
-      "uncompressed_size_bytes": 5039190,
-      "required_free_bytes": 545527588
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-ninja-grapple-1.2.5/FadedNinja-v1.2.5.zip",
+      "zip_name": "FadedNinja-v1.2.5.zip",
+      "size_bytes": 3617609,
+      "sha256": "741ed0b49cae9b363eb5fb9ca6e1900f93010ee59f29b026978d352650e93ccd",
+      "uncompressed_size_bytes": 5039254,
+      "required_free_bytes": 545527775
     },
     {
       "id": "MyOnlyFriend",
