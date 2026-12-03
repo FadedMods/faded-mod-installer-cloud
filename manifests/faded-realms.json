@@ -783,25 +783,15 @@
       "id": "ModernEVs",
       "server_mod_id": "ModernEVs",
       "name": "Modern EVs",
-      "version": "1.0.10",
-      "description": "Modern EVs 1.0.9: damage shells use the vanilla Veh_Damage textures again so the paint atlas is not sampled through the damage unwrap. The charge stand-in transmits only when its level changes. Engine, battery, muffler, and reservoir are topped up once when a car is first created, and can take damage after that. Generated white wheel discs stay hidden. 1.0.10 adds an empty Base.ChargeStation entity so map-placed vanilla machinery tiles load without \"EntityScript not found, script: ChargeStation\"; crafted charging stations are unchanged.",
-      "uncompressed_size_bytes": 31794031,
-      "required_free_bytes": 599428824,
-      "updated_at": "2026-11-23",
-      "download_parts": [
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-02-modernevs-109/ModernEVs-v1.0.9.zip",
-          "zip_name": "ModernEVs-v1.0.9.zip",
-          "size_bytes": 30760183,
-          "sha256": "abba8ea3d1c0647efae575bf7d2de238e6c2d78df4337689c90ab8d7bc64ca6f"
-        },
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-23-pfc-2.7.4-modernevs-1.0.10-ffo-2.0.10/ModernEVs-v1.0.10-patch.zip",
-          "zip_name": "ModernEVs-v1.0.10-patch.zip",
-          "size_bytes": 1523,
-          "sha256": "a5917fcec14fc77738828470769e52face4f0545ec63b43a3d3d94ee8d21e856"
-        }
-      ]
+      "version": "1.1.0",
+      "description": "Modern EVs 1.0.9: damage shells use the vanilla Veh_Damage textures again so the paint atlas is not sampled through the damage unwrap. The charge stand-in transmits only when its level changes. Engine, battery, muffler, and reservoir are topped up once when a car is first created, and can take damage after that. Generated white wheel discs stay hidden. 1.0.10 adds an empty Base.ChargeStation entity so map-placed vanilla machinery tiles load without \"EntityScript not found, script: ChargeStation\"; crafted charging stations are unchanged. Adds ten licensed Tesla variants and the Semi trailer alongside the original twelve cars. Includes the Modern EVs charging console, pause and charge limits, compatible charging equipment, and opening Tesla panels. Repairs the Han EV exterior finish and the Tesla cabin surfaces.",
+      "uncompressed_size_bytes": 177084898,
+      "required_free_bytes": 870987709,
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-modern-evs-1.1.0/ModernEVs-v1.1.0.zip",
+      "zip_name": "ModernEVs-v1.1.0.zip",
+      "size_bytes": 157031899,
+      "sha256": "6bb5e09646268ea835ff9ea6f07138ea9f6116cd860e3b404e8480f9d92945cb"
     },
     {
       "id": "FadedVehiclesReborn",
