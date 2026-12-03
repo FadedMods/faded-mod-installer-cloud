@@ -177,58 +177,44 @@
       "id": "Authentic Z - Current",
       "server_mod_id": "Authentic Z - Current",
       "name": "Authentic Z",
-      "version": "42.22.1",
-      "description": "Build 42.22 sleeping bag, Left 4 Dead hand and Pinhead mask mesh repairs with original textured models and exact cross-platform asset paths. Compatible with Faded Java Loader 0.6.7 and PZ Optimized 0.4.1. 42.22.1 registers the Gibus hat and HairStyle34 wig on AZ body locations and points body-size model toggles at Base items.",
-      "updated_at": "2026-11-23",
-      "uncompressed_size_bytes": 434176753,
-      "required_free_bytes": 1796310212,
-      "download_parts": [
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-28-authenticz-42.22.0-models/Authentic-Z-Current-v42.22.0.zip",
-          "zip_name": "Authentic-Z-Current-v42.22.0.zip",
-          "size_bytes": 390924153,
-          "sha256": "4fdbdebc8dc8491b0620d7eac90c40d0b052290d7413e8fbea7434321fdff288"
-        },
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-23-cc-2.7.5-csr-2.1.7-az-42.22.1/Authentic-Z-Current-v42.22.1-patch.zip",
-          "zip_name": "Authentic-Z-Current-v42.22.1-patch.zip",
-          "size_bytes": 17846,
-          "sha256": "3f5192bd7901b488838c96096b013fde16a18bf80aad0690ab6a0360984bd1c9"
-        }
-      ]
+      "version": "42.23.0",
+      "description": "Build 42.22 sleeping bag, Left 4 Dead hand and Pinhead mask mesh repairs with original textured models and exact cross-platform asset paths. Compatible with Faded Java Loader 0.6.7 and PZ Optimized 0.4.1. 42.22.1 registers the Gibus hat and HairStyle34 wig on AZ body locations and points body-size model toggles at Base items. B42.22.2 and B42.23.0 RC1 compatibility release. Corrects the AnimSets folder casing for Linux animation discovery.",
+      "updated_at": "2026-12-02",
+      "uncompressed_size_bytes": 434015617,
+      "required_free_bytes": 1362732514,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-authentic-z-42.23.0/Authentic-Z---Current-v42.23.0.zip",
+      "zip_name": "Authentic-Z---Current-v42.23.0.zip",
+      "size_bytes": 391845985,
+      "sha256": "277ad927b689326bd51ca267c1ef5e9b09eaf84c606c328210b049291ae6e544"
     },
     {
       "id": "BlanketsFade",
       "server_mod_id": "BlanketsFade",
       "name": "Faded Beds Have Blankets",
-      "version": "1.2.7",
-      "description": "1.2.7 reserves a distinct heated-blanket tile-definition number for compatibility with Water Expanded. Removable blankets, fifty heated quilt sets, larger pillows, bed warmth, and restful covered-bed sleep for Build 42.21. Existing sprite and item names are preserved.",
+      "version": "1.2.8",
+      "description": "1.2.7 reserves a distinct heated-blanket tile-definition number for compatibility with Water Expanded. Removable blankets, fifty heated quilt sets, larger pillows, bed warmth, and restful covered-bed sleep for Build 42.21. Existing sprite and item names are preserved. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
       "uncompressed_size_bytes": 86675187,
-      "required_free_bytes": 708737148,
-      "updated_at": "2026-10-03",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-03-fadedrealms-compatibility-repair/BlanketsFade-v1.2.7.zip",
-      "zip_name": "BlanketsFade-v1.2.7.zip",
-      "size_bytes": 85191049,
-      "sha256": "18a572c450d5075477fe854219641bee36eae77451415535a3769bf7882fb1eb"
+      "required_free_bytes": 708719630,
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/BlanketsFade-v1.2.8.zip",
+      "zip_name": "BlanketsFade-v1.2.8.zip",
+      "size_bytes": 85173531,
+      "sha256": "0caea7a393cabbae3d344cc9965439b8053520187f2b96241d55f240774c48a6"
     },
     {
       "id": "BuildcraftReborn",
       "server_mod_id": "BuildcraftReborn",
       "name": "Buildcraft Reborn",
-      "version": "0.7.10",
-      "description": "Build 42.21 through 42.23.0 RC1 three-window Craft / Build / Projects workspace with fast virtual catalogs, full-width project dock, native basements, reconstruction, manufacturing, planning, sewing, home zones, CSR-safe repair ownership, automatic roofing and garage doors, Architect blueprint planning with structure templates, build drafts, door salvage and repair, bank vaults, and an admin world editor. No dependencies. Works with PZ Optimized. 0.7.9 adds Linux x64 builds of the optional Rust catalog classifier and ordering callbacks for dedicated servers. 0.7.10 restores the walkthrough preview and keeps both native catalog backends.",
+      "version": "0.7.11",
+      "description": "Build 42.21 through 42.23.0 RC1 three-window Craft / Build / Projects workspace with fast virtual catalogs, full-width project dock, native basements, reconstruction, manufacturing, planning, sewing, home zones, CSR-safe repair ownership, automatic roofing and garage doors, Architect blueprint planning with structure templates, build drafts, door salvage and repair, bank vaults, and an admin world editor. No dependencies. Works with PZ Optimized. 0.7.9 adds Linux x64 builds of the optional Rust catalog classifier and ordering callbacks for dedicated servers. 0.7.10 restores the walkthrough preview and keeps both native catalog backends. Restores draft stroke input on B42.23.0 RC1 while continuing to use the legacy building event on B42.22.2.",
       "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 55981604,
-      "required_free_bytes": 639818535,
+      "uncompressed_size_bytes": 55981711,
+      "required_free_bytes": 639990164,
       "requiresJavaLoader": false,
-      "download_parts": [
-        {
-          "zip_name": "BuildcraftReborn-v0.7.10.zip",
-          "size_bytes": 46966019,
-          "sha256": "e2ef402fc1e57e1e74d845b3b674dd847ac7754c5137afc3ec780114abbddc00",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-buildcraftreborn-0.7.10-rc1/BuildcraftReborn-v0.7.10.zip"
-        }
-      ]
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-building-cursors/BuildcraftReborn-v0.7.11.zip",
+      "zip_name": "BuildcraftReborn-v0.7.11.zip",
+      "size_bytes": 47137541,
+      "sha256": "cae571a44a1cb1c40d85dd24cc48e1738b4b627d423440f50b70562c4ec2c17b"
     },
     {
       "id": "BetterTrunkCapacity",
@@ -354,15 +340,15 @@
       "id": "CSRClearViewController",
       "server_mod_id": "CSRClearViewController",
       "name": "CSR/ClearView Controller Framework",
-      "version": "1.2.1",
-      "description": "Faded controller framework for Project Zomboid Build 42. Injects button prompts, Faded glyphs, focus rings, and pad navigation onto CSR object panels, ClearView UI, and other windows. Semantic bindings follow the player's remap. Client UI only, add/remove safe. Load this mod first.",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-15-csr-clearview-controller-1.2.1/CSRClearViewController-v1.2.1.zip",
-      "zip_name": "CSRClearViewController-v1.2.1.zip",
-      "size_bytes": 5145022,
-      "sha256": "6af6fe844208c69336acc7ee8276672d92d40e3239521d00c58e14d5dcf4fb24",
+      "version": "1.2.2",
+      "description": "Faded controller framework for Project Zomboid Build 42. Injects button prompts, Faded glyphs, focus rings, and pad navigation onto CSR object panels, ClearView UI, and other windows. Semantic bindings follow the player's remap. Client UI only, add/remove safe. Load this mod first. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/CSRClearViewController-v1.2.2.zip",
+      "zip_name": "CSRClearViewController-v1.2.2.zip",
+      "size_bytes": 5140012,
+      "sha256": "503a31f4f0674b7555fae87635be6dc0683a0d9963fbc578f82565867af5535b",
       "uncompressed_size_bytes": 5182058,
-      "required_free_bytes": 547197992,
-      "updated_at": "2026-09-15"
+      "required_free_bytes": 547192982,
+      "updated_at": "2026-12-02"
     },
     {
       "id": "CSR_ClearviewGPS",
@@ -382,13 +368,15 @@
       "id": "CSRFundamentals",
       "server_mod_id": "CSRFundamentals",
       "name": "CSR Fundamentals",
-      "version": "0.2.1",
-      "description": "Fundamentals-only spin-off of Common Sense Reborn: simple, vanilla-only quality-of-life features. No new items, sprites, GUIs, carry slots, or cheat-like systems. Build 42.20. SP + MP.",
-      "updated_at": "2026-08-05",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-05-b42-20-2-hotfix-2/CSRFundamentals-v0.2.1.zip",
-      "zip_name": "CSRFundamentals-v0.2.1.zip",
-      "size_bytes": 1206239,
-      "sha256": "83783408889a48899d54965a9ef92869d57a07b2d85312031dcbfef0bcb5298b"
+      "version": "0.2.2",
+      "description": "Fundamentals-only spin-off of Common Sense Reborn: simple, vanilla-only quality-of-life features. No new items, sprites, GUIs, carry slots, or cheat-like systems. Build 42.20. SP + MP. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/CSRFundamentals-v0.2.2.zip",
+      "zip_name": "CSRFundamentals-v0.2.2.zip",
+      "size_bytes": 1234389,
+      "sha256": "3cd97c325083725abce9439e2bce6fc466b9abeefd222d25352dad674ff630c9",
+      "uncompressed_size_bytes": 2082220,
+      "required_free_bytes": 540187521
     },
     {
       "id": "FadedArsenalDeadCountyMunitions",
@@ -450,15 +438,25 @@
       "id": "FadedAdvancedMedical",
       "server_mod_id": "FadedAdvancedMedical",
       "name": "Faded's Advanced Medical",
-      "version": "2.3.0",
-      "description": "FAM 2.3.0 for Build 42.20.2+: timestamped medication coverage, compression and immobilization care, wound visuals, expanded arm prosthetics, and a polished three-sided triage workspace with reduced background work.",
-      "updated_at": "2026-10-20",
+      "version": "2.3.1",
+      "description": "FAM 2.3.0 for Build 42.20.2+: timestamped medication coverage, compression and immobilization care, wound visuals, expanded arm prosthetics, and a polished three-sided triage workspace with reduced background work. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 140126455,
-      "required_free_bytes": 755110770,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-20-fam-2.3.0-medical/FadedAdvancedMedical-v2.3.0.zip",
-      "zip_name": "FadedAdvancedMedical-v2.3.0.zip",
-      "size_bytes": 78113403,
-      "sha256": "9036cf4bd4805131f164bbf88e35dd08ec34e3341d82e7db6824b301bc4bc7fc"
+      "required_free_bytes": 755179745,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-20-fam-2.3.0-medical/FadedAdvancedMedical-v2.3.0.zip",
+          "zip_name": "FadedAdvancedMedical-v2.3.0.zip",
+          "size_bytes": 78113403,
+          "sha256": "9036cf4bd4805131f164bbf88e35dd08ec34e3341d82e7db6824b301bc4bc7fc"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/FadedAdvancedMedical-v2.3.1-compatibility.zip",
+          "zip_name": "FadedAdvancedMedical-v2.3.1-compatibility.zip",
+          "size_bytes": 68975,
+          "sha256": "66328f535d556652d3351afe303ac3894211359bd8fd493cb649955630509d91"
+        }
+      ]
     },
     {
       "id": "FadedAfflictions",
@@ -500,29 +498,49 @@
       "id": "FadedFarmingFishingReborn",
       "server_mod_id": "FadedFarmingFishingReborn",
       "name": "Faded Farming & Fishing Reborn",
-      "version": "0.4.4-b42.22",
-      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path.",
-      "updated_at": "2026-10-28",
+      "version": "0.4.5-b42.22",
+      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 355784596,
-      "required_free_bytes": 1103650173,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-28-fffr-0.4.4-b42.22/FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
-      "zip_name": "FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
-      "size_bytes": 210994665,
-      "sha256": "51c000dc203de8402a101d2c06c05a94896cd9fe7f51e6c9e9c88b7154ebfa0d"
+      "required_free_bytes": 1103652575,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-28-fffr-0.4.4-b42.22/FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
+          "zip_name": "FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
+          "size_bytes": 210994665,
+          "sha256": "51c000dc203de8402a101d2c06c05a94896cd9fe7f51e6c9e9c88b7154ebfa0d"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/FadedFarmingFishingReborn-v0.4.5-b42.22-compatibility.zip",
+          "zip_name": "FadedFarmingFishingReborn-v0.4.5-b42.22-compatibility.zip",
+          "size_bytes": 2402,
+          "sha256": "36db81d8afaf720c3706d772596c967ab8c9c582daca774831ea74689f8fd8fd"
+        }
+      ]
     },
     {
       "id": "FadedFeastcraft",
       "server_mod_id": "FadedFeastcraft",
       "name": "Faded's Feastcraft",
-      "version": "0.4.0",
-      "description": "Native kitchen recipes, portion-aware cooking, distinct placeable food models, refreshed blue three-window UI and bounded multiplayer work.",
-      "updated_at": "2026-10-21",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-21-feastcraft-0.4.0-kitchen/FadedFeastcraft-v0.4.0.zip",
-      "zip_name": "FadedFeastcraft-v0.4.0.zip",
-      "size_bytes": 385201650,
+      "version": "0.4.1",
+      "description": "Native kitchen recipes, portion-aware cooking, distinct placeable food models, refreshed blue three-window UI and bounded multiplayer work. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 507059405,
-      "required_free_bytes": 1429131967,
-      "sha256": "f7a5220d3f95485f0794e74e4b0113274e9d99b1a7a98cf3ea2ade39a5d39a47"
+      "required_free_bytes": 1429133414,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-21-feastcraft-0.4.0-kitchen/FadedFeastcraft-v0.4.0.zip",
+          "zip_name": "FadedFeastcraft-v0.4.0.zip",
+          "size_bytes": 385201650,
+          "sha256": "f7a5220d3f95485f0794e74e4b0113274e9d99b1a7a98cf3ea2ade39a5d39a47"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/FadedFeastcraft-v0.4.1-compatibility.zip",
+          "zip_name": "FadedFeastcraft-v0.4.1-compatibility.zip",
+          "size_bytes": 1447,
+          "sha256": "319fdb1d844c24bbc147459bbc5f691f57772c847bdcf0441cd3932d876c73f9"
+        }
+      ]
     },
     {
       "id": "FadedFieldOperations",
@@ -582,15 +600,25 @@
       "id": "MilitaryVehiclesReborn",
       "server_mod_id": "MilitaryVehiclesReborn",
       "name": "Military Vehicles Reborn",
-      "version": "2.1.1",
-      "description": "Standalone Build 42.20 military vehicle pack by Faded. 21 vehicles and paint variants: Humvees, Abrams, Bradley, MRAP, cargo trucks, M109A3 artillery, M270 MLRS and M142 HIMARS. Version 2.1.1 finishes tan M1A2 and HIMARS paint, detail and shading, and increases both MRAP variants by 8%. Rigged guns and access parts, military dashboards, and server-controlled ordnance.",
+      "version": "2.1.2",
+      "description": "Standalone Build 42.20 military vehicle pack by Faded. 21 vehicles and paint variants: Humvees, Abrams, Bradley, MRAP, cargo trucks, M109A3 artillery, M270 MLRS and M142 HIMARS. Version 2.1.1 finishes tan M1A2 and HIMARS paint, detail and shading, and increases both MRAP variants by 8%. Rigged guns and access parts, military dashboards, and server-controlled ordnance. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
       "uncompressed_size_bytes": 524560407,
-      "required_free_bytes": 1335699724,
-      "updated_at": "2026-09-07",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-07-military-vehicles-reborn-2.1.1/MilitaryVehiclesReborn-v2.1.1.zip",
-      "zip_name": "MilitaryVehiclesReborn-v2.1.1.zip",
-      "size_bytes": 274268405,
-      "sha256": "2289fcfcf26faf03dfce69cfe6c3e26fb2a551d790df68a135a1c259fbfe9d9f"
+      "required_free_bytes": 1335700170,
+      "updated_at": "2026-12-02",
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-07-military-vehicles-reborn-2.1.1/MilitaryVehiclesReborn-v2.1.1.zip",
+          "zip_name": "MilitaryVehiclesReborn-v2.1.1.zip",
+          "size_bytes": 274268405,
+          "sha256": "2289fcfcf26faf03dfce69cfe6c3e26fb2a551d790df68a135a1c259fbfe9d9f"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/MilitaryVehiclesReborn-v2.1.2-compatibility.zip",
+          "zip_name": "MilitaryVehiclesReborn-v2.1.2-compatibility.zip",
+          "size_bytes": 446,
+          "sha256": "faadc12b022311eba32275ed169c15675070ca02ee83889c77261cd2968a891b"
+        }
+      ]
     },
     {
       "id": "FadedNinja",
@@ -716,15 +744,15 @@
       "id": "FadedsRideOrRot",
       "server_mod_id": "FadedsRideOrRot",
       "name": "Faded's Ride or Rot",
-      "version": "0.2.4",
-      "description": "Preserve the B42.21 mechanics action constructor parameter names and order.",
-      "updated_at": "2026-10-04",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-04-mp-ride-or-rot/FadedsRideOrRot-v0.2.4.zip",
-      "zip_name": "FadedsRideOrRot-v0.2.4.zip",
-      "size_bytes": 22109,
-      "sha256": "d1b98c27ab46f5b64e9cd72f1800daee21d78e8776355b67e129aefb804649e9",
+      "version": "0.2.5",
+      "description": "Preserve the B42.21 mechanics action constructor parameter names and order. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/FadedsRideOrRot-v0.2.5.zip",
+      "zip_name": "FadedsRideOrRot-v0.2.5.zip",
+      "size_bytes": 20475,
+      "sha256": "d513b0d6090965537fa7bfc99ed595346c27a7057fb4aa6db5d3d413b7f06b72",
       "uncompressed_size_bytes": 84092,
-      "required_free_bytes": 536977113
+      "required_free_bytes": 536975479
     },
     {
       "id": "FadedsTheHive",
@@ -774,29 +802,29 @@
       "id": "FadedVehiclesReborn",
       "server_mod_id": "FadedVehiclesReborn",
       "name": "Faded Vehicles Reborn",
-      "version": "0.2.3-b42.20",
-      "description": "Build 42.20 MP-centric vehicle lifecycle mod with server-authoritative replacement tickets, B42 timed-action complete hooks, safe spawn scans, admin controls, and CSR compatibility.",
+      "version": "0.2.4-b42.20",
+      "description": "Build 42.20 MP-centric vehicle lifecycle mod with server-authoritative replacement tickets, B42 timed-action complete hooks, safe spawn scans, admin controls, and CSR compatibility. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
       "uncompressed_size_bytes": 1095829,
-      "required_free_bytes": 539028227,
-      "updated_at": "2026-08-22",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-22-runtime-ui-economy-fix/FadedVehiclesReborn-v0.2.3-b42.20.zip",
-      "zip_name": "FadedVehiclesReborn-v0.2.3-b42.20.zip",
-      "size_bytes": 1061486,
-      "sha256": "25a4f70939d5f7c76de38db399c8a85f7682d11fd58ada97b53284c054101be2"
+      "required_free_bytes": 539027040,
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/FadedVehiclesReborn-v0.2.4-b42.20.zip",
+      "zip_name": "FadedVehiclesReborn-v0.2.4-b42.20.zip",
+      "size_bytes": 1060299,
+      "sha256": "51ab215cc3b2e14132b26b6670e0fe26f32d34f6dc8cbac48df0b324602ff204"
     },
     {
       "id": "VehiclesByFaded",
       "server_mod_id": "VehiclesByFaded",
       "name": "Vehicles by Faded",
-      "version": "1.0.4",
-      "description": "Vehicles by Faded 1.0.4: headlights shine forward from the lamp glass. Per-vehicle shader zone masks and lights; hoods and trunks open upward, doors swing on a vertical hinge; dark window glass; freezer syncs only on change.",
+      "version": "1.0.5",
+      "description": "Vehicles by Faded 1.0.4: headlights shine forward from the lamp glass. Per-vehicle shader zone masks and lights; hoods and trunks open upward, doors swing on a vertical hinge; dark window glass; freezer syncs only on change. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
       "uncompressed_size_bytes": 86566232,
-      "required_free_bytes": 705645019,
-      "updated_at": "2026-09-28",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-28-vehicles-headlight-aim/VehiclesByFaded-v1.0.4.zip",
-      "zip_name": "VehiclesByFaded-v1.0.4.zip",
-      "size_bytes": 82207875,
-      "sha256": "696bd702047544155be7998399cbc205c1a55ebdd67633786f7f261defeee0df"
+      "required_free_bytes": 705709099,
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/VehiclesByFaded-v1.0.5.zip",
+      "zip_name": "VehiclesByFaded-v1.0.5.zip",
+      "size_bytes": 82271955,
+      "sha256": "5c08b9984325c9176618065b6147768a2db5e6d3743b174c5f81d6725ac03c98"
     },
     {
       "id": "FaithsTraditions",
@@ -878,15 +906,25 @@
       "id": "KnoxNetOS",
       "server_mod_id": "KnoxNetOS",
       "name": "KnoxNet OS",
-      "version": "0.10.0",
-      "description": "Build 42.22 networked computer OS with a polished desktop and Hottie Z browser, eight daily gallery picks, expanded image library, native camera and monitor hardware, secure terminal sessions, storage logistics, CCTV alarms and security archives, optional weather, power and plumbing integrations, printing, banking and survivor services.",
-      "updated_at": "2026-11-01",
+      "version": "0.10.1",
+      "description": "Build 42.22 networked computer OS with a polished desktop and Hottie Z browser, eight daily gallery picks, expanded image library, native camera and monitor hardware, secure terminal sessions, storage logistics, CCTV alarms and security archives, optional weather, power and plumbing integrations, printing, banking and survivor services. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 132666219,
-      "required_free_bytes": 801921441,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-01-knoxnet-0.10.0-b42.22/KnoxNetOS-v0.10.0.zip",
-      "zip_name": "KnoxNetOS-v0.10.0.zip",
-      "size_bytes": 132384310,
-      "sha256": "29fa01e8d3c214b032265f862137187b172d2e1addc47d7ed36c42260115c2de"
+      "required_free_bytes": 801922442,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-01-knoxnet-0.10.0-b42.22/KnoxNetOS-v0.10.0.zip",
+          "zip_name": "KnoxNetOS-v0.10.0.zip",
+          "size_bytes": 132384310,
+          "sha256": "29fa01e8d3c214b032265f862137187b172d2e1addc47d7ed36c42260115c2de"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/KnoxNetOS-v0.10.1-compatibility.zip",
+          "zip_name": "KnoxNetOS-v0.10.1-compatibility.zip",
+          "size_bytes": 1001,
+          "sha256": "988d83cc9c9734d77b1448008b726403d442c60415aa79afffa11e4283004e09"
+        }
+      ]
     },
     {
       "id": "KnoxReborn",
@@ -1028,15 +1066,25 @@
       "id": "Just2Faded",
       "server_mod_id": "Just2Faded",
       "name": "Just2Faded",
-      "version": "3.0.1",
-      "description": "Standalone cultivation, processing and laboratory expansion. Grow tents, hydroponics, powered drying, named blends, reusable smoking pieces, vacuum storage, and integrated 3D laboratory assets.",
-      "updated_at": "2026-10-22",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-22-just2faded-3.0.1-lootfix/Just2Faded-v3.0.1.zip",
-      "zip_name": "Just2Faded-v3.0.1.zip",
-      "size_bytes": 132217171,
-      "sha256": "aacf887f7d3c286760f6d132c791ddf9b9fc0400e07d747bfadd558052000d3c",
+      "version": "3.0.2",
+      "description": "Standalone cultivation, processing and laboratory expansion. Grow tents, hydroponics, powered drying, named blends, reusable smoking pieces, vacuum storage, and integrated 3D laboratory assets. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 405191672,
-      "required_free_bytes": 1074279755
+      "required_free_bytes": 1074280247,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-22-just2faded-3.0.1-lootfix/Just2Faded-v3.0.1.zip",
+          "zip_name": "Just2Faded-v3.0.1.zip",
+          "size_bytes": 132217171,
+          "sha256": "aacf887f7d3c286760f6d132c791ddf9b9fc0400e07d747bfadd558052000d3c"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/Just2Faded-v3.0.2-compatibility.zip",
+          "zip_name": "Just2Faded-v3.0.2-compatibility.zip",
+          "size_bytes": 492,
+          "sha256": "781b7ca54e23626afbff7696bcf0959fd4ecd8f39846a7bba4cc4c0b61802956"
+        }
+      ]
     },
     {
       "id": "OnTheMove",
@@ -1084,15 +1132,15 @@
       "id": "SalvagedFuelRecoveryStation",
       "server_mod_id": "SalvagedFuelRecoveryStation",
       "name": "Salvaged Fuel Recovery Station",
-      "version": "2.0.1",
-      "description": "Commission a fixed industrial generator and nearby tanks or barrels to manufacture and store gasoline or propane. Gasoline requires a hose and compatible container to recover; propane requires an empty propane tank.",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-10-pre-server-restart-patches-20260810-105651/SalvagedFuelRecoveryStation-v2.0.1.zip",
-      "zip_name": "SalvagedFuelRecoveryStation-v2.0.1.zip",
-      "size_bytes": 473632,
-      "sha256": "2f0db98a996232da4fb12687e29b8d2fb6c669d092d5f4309ef644170e8df36c",
-      "updated_at": "2026-08-10",
+      "version": "2.0.2",
+      "description": "Commission a fixed industrial generator and nearby tanks or barrels to manufacture and store gasoline or propane. Gasoline requires a hose and compatible container to recover; propane requires an empty propane tank. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/SalvagedFuelRecoveryStation-v2.0.2.zip",
+      "zip_name": "SalvagedFuelRecoveryStation-v2.0.2.zip",
+      "size_bytes": 475287,
+      "sha256": "7daf9ce88585098c357a8cebcf86d0ae47058436678a4be8fe455c1f284e3dca",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 529768,
-      "required_free_bytes": 537874312
+      "required_free_bytes": 537875967
     },
     {
       "id": "SaveTheBabies",
@@ -1110,15 +1158,15 @@
       "id": "SkillBookExpansionB42",
       "server_mod_id": "SkillBookExpansionB42",
       "name": "Skill Book Expansion",
-      "version": "0.1.2-b42.20.2",
-      "description": "Adds the missing Build 42.20.2 skill books and book sets for Axe, Long Blunt, Short Blunt, Short Blade, Spear, Nimble, Sprinting, Sneaking, Lightfooted, Fitness, and Strength.",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-16-sixteen-mod-update/SkillBookExpansionB42-v0.1.2-b42.20.2.zip",
-      "zip_name": "SkillBookExpansionB42-v0.1.2-b42.20.2.zip",
-      "size_bytes": 1046196,
-      "sha256": "5e83022f65d290f20b1ce5a66bbfd2d72525ae015d1a30cdee62136d0324f71f",
-      "updated_at": "2026-08-16",
+      "version": "0.1.3-b42.20.2",
+      "description": "Adds the missing Build 42.20.2 skill books and book sets for Axe, Long Blunt, Short Blunt, Short Blade, Spear, Nimble, Sprinting, Sneaking, Lightfooted, Fitness, and Strength. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/SkillBookExpansionB42-v0.1.3-b42.20.2.zip",
+      "zip_name": "SkillBookExpansionB42-v0.1.3-b42.20.2.zip",
+      "size_bytes": 1045082,
+      "sha256": "025859f21c967531c975dba0d27b232db4817a90aeb94aea355b6369b83c6da0",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 1276630,
-      "required_free_bytes": 539193738
+      "required_free_bytes": 539192624
     },
     {
       "id": "MPChronoController",
@@ -1138,11 +1186,11 @@
       "id": "SolarNeverFaded",
       "server_mod_id": "SolarNeverFaded",
       "name": "Solar Never Faded",
-      "version": "1.2.1",
-      "description": "Unified Build 42 power and resilience suite with Classic and Horizon hardware, Sentinel perimeter security, detailed 3D assets, pooled storage, EV charging, water, lighting, three-panel command UI, CSR integration, and KnoxNetOS Schema 2 API.",
-      "updated_at": "2026-11-29",
+      "version": "1.2.2",
+      "description": "Unified Build 42 power and resilience suite with Classic and Horizon hardware, Sentinel perimeter security, detailed 3D assets, pooled storage, EV charging, water, lighting, three-panel command UI, CSR integration, and KnoxNetOS Schema 2 API. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 660225431,
-      "required_free_bytes": 1837427028,
+      "required_free_bytes": 1837427589,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-20-snf-1.2.0-horizon/SolarNeverFaded-v1.2.0.zip",
@@ -1155,6 +1203,12 @@
           "size_bytes": 8125,
           "sha256": "1ae9d5e96f4c5a92f66fe5cb78efbd86b66e599c055ea351fb87def0f45d00d2",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/SolarNeverFaded-v1.2.1.zip"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/SolarNeverFaded-v1.2.2-compatibility.zip",
+          "zip_name": "SolarNeverFaded-v1.2.2-compatibility.zip",
+          "size_bytes": 561,
+          "sha256": "ec056c6acc5005755365e393ee3c67463f398bbdbad914d978b394fad5c80a26"
         }
       ]
     },
@@ -1211,27 +1265,29 @@
       "id": "SpnOpenCloth",
       "server_mod_id": "SpnOpenCloth",
       "name": "Spongie's Open Jackets",
-      "version": "19",
-      "description": "Alternate wearable styles for vanilla clothing, updated for Build 42.20.2.",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-09-b42-20-2-hydro-mtk-survivors-openjackets-0849/SpnOpenCloth-v19.zip",
-      "zip_name": "SpnOpenCloth-v19.zip",
-      "size_bytes": 5722591,
-      "sha256": "70bd40323f20758848dce3300da4b65cb8ed51fa63c706d75ef77065b5da071a",
-      "updated_at": "2026-08-09"
+      "version": "20",
+      "description": "Alternate wearable styles for vanilla clothing, updated for Build 42.20.2. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/SpnOpenCloth-v20.zip",
+      "zip_name": "SpnOpenCloth-v20.zip",
+      "size_bytes": 5856736,
+      "sha256": "5d0bcfa806b0f39c140ff0aee95fc9ce03f11bb91a66ff41631119b996d132b6",
+      "updated_at": "2026-12-02",
+      "uncompressed_size_bytes": 10912988,
+      "required_free_bytes": 553640636
     },
     {
       "id": "TempControl",
       "server_mod_id": "TempControl",
       "name": "Temp Control",
-      "version": "1.1.1",
-      "description": "Server-authoritative HVAC and central heating: thermostat-controlled AC units plus industrial, home and compact boilers, with CSR/ClearView-styled controls. 1.1.1 makes the daily schedule switch only at its on/off times, so manual toggles and timers are no longer overridden.",
-      "updated_at": "2026-10-21",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-21-tempcontrol-1.1.1-schedule-fix/TempControl-v1.1.1.zip",
-      "zip_name": "TempControl-v1.1.1.zip",
-      "size_bytes": 4449062,
-      "sha256": "846024291048c7da247415b9490e3f7f1f51206cc54c06f2d9f44d527703ed97",
-      "uncompressed_size_bytes": 6678525,
-      "required_free_bytes": 547998499
+      "version": "1.1.2",
+      "description": "Server-authoritative HVAC and central heating: thermostat-controlled AC units plus industrial, home and compact boilers, with CSR/ClearView-styled controls. 1.1.1 makes the daily schedule switch only at its on/off times, so manual toggles and timers are no longer overridden. Restores boiler cursor placement through the building event available on B42.22.2 or B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-building-cursors/TempControl-v1.1.2.zip",
+      "zip_name": "TempControl-v1.1.2.zip",
+      "size_bytes": 4422654,
+      "sha256": "298de75e6359dcd9b34eb655b6ddd498b3809916e71a86dcc85ef36f61b21fc7",
+      "uncompressed_size_bytes": 6678657,
+      "required_free_bytes": 547972223
     },
     {
       "id": "TheLastTestament",
@@ -1249,13 +1305,15 @@
       "id": "ThePriceWePay",
       "server_mod_id": "ThePriceWePay",
       "name": "The Price We Pay",
-      "version": "0.2.3",
-      "description": "Build 42.20 server-authoritative SP/MP arrest, restraint, escort, and prisoner transport mod.",
-      "updated_at": "2026-08-07",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-07-the-price-we-pay-0.2.3/ThePriceWePay-v0.2.3.zip",
-      "zip_name": "ThePriceWePay-v0.2.3.zip",
-      "size_bytes": 1680928,
-      "sha256": "6cac399d352059b931d865e63001f401837bf37be4efb9edf70c7605229361fb"
+      "version": "0.2.4",
+      "description": "Build 42.20 server-authoritative SP/MP arrest, restraint, escort, and prisoner transport mod. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/ThePriceWePay-v0.2.4.zip",
+      "zip_name": "ThePriceWePay-v0.2.4.zip",
+      "size_bytes": 1700821,
+      "sha256": "8088f05cf9dbc6d35d4e2b773c3991e3597433ea22333c9f6cd313bc8323dca8",
+      "uncompressed_size_bytes": 2506743,
+      "required_free_bytes": 541078476
     },
     {
       "id": "WaterExpanded",
@@ -1320,29 +1378,39 @@
       "id": "ThePathLessTraveled",
       "server_mod_id": "ThePathLessTraveled",
       "name": "The Path Less Traveled",
-      "version": "1.0.3",
-      "description": "Build 42.20.2 native Skills-tab progression from level 10 to 15 with ClearView-style mastery cells and server-authoritative permanent category buffs.",
-      "updated_at": "2026-08-21",
+      "version": "1.0.4",
+      "description": "Build 42.20.2 native Skills-tab progression from level 10 to 15 with ClearView-style mastery cells and server-authoritative permanent category buffs. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 69728,
-      "required_free_bytes": 536964073,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-21-the-path-less-traveled-1.0.3/ThePathLessTraveled-v1.0.3.zip",
-      "zip_name": "ThePathLessTraveled-v1.0.3.zip",
-      "size_bytes": 23433,
-      "sha256": "f8f032d57b84c19a41236265cc3a25a9dd9422fbfa70ed25b91f27530818d210"
+      "required_free_bytes": 536962626,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/ThePathLessTraveled-v1.0.4.zip",
+      "zip_name": "ThePathLessTraveled-v1.0.4.zip",
+      "size_bytes": 21986,
+      "sha256": "601b9807eabe151932af97b2c32c602f4a9ad861a60e15bd86bc0ed03a3bb9eb"
     },
     {
       "id": "NeverSurviveAlone",
       "server_mod_id": "NeverSurviveAlone",
       "name": "Never Survive Alone",
-      "version": "0.7.1-alpha",
-      "description": "0.7.1-alpha fixes poster-wall opening checks for the 42.21 door/window API. Server-validated, explicit-opt-in adult intimacy, player scenes, Echoes NPC partner shared rest, wardrobe, Lifestyle and CSR Survivor Bond integrations remain available.",
-      "updated_at": "2026-10-03",
+      "version": "0.7.2-alpha",
+      "description": "0.7.1-alpha fixes poster-wall opening checks for the 42.21 door/window API. Server-validated, explicit-opt-in adult intimacy, player scenes, Echoes NPC partner shared rest, wardrobe, Lifestyle and CSR Survivor Bond integrations remain available. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 239242768,
-      "required_free_bytes": 1009943359,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-03-fadedrealms-compatibility-repair/NeverSurviveAlone-v0.7.1-alpha.zip",
-      "zip_name": "NeverSurviveAlone-v0.7.1-alpha.zip",
-      "size_bytes": 233829679,
-      "sha256": "1695220fa71ed628f8b8c3fd648cee00f0ce3b368b35705ca3df198f606d595a"
+      "required_free_bytes": 1009948033,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-03-fadedrealms-compatibility-repair/NeverSurviveAlone-v0.7.1-alpha.zip",
+          "zip_name": "NeverSurviveAlone-v0.7.1-alpha.zip",
+          "size_bytes": 233829679,
+          "sha256": "1695220fa71ed628f8b8c3fd648cee00f0ce3b368b35705ca3df198f606d595a"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/NeverSurviveAlone-v0.7.2-alpha-compatibility.zip",
+          "zip_name": "NeverSurviveAlone-v0.7.2-alpha-compatibility.zip",
+          "size_bytes": 4674,
+          "sha256": "610480f5ec856cd0edfd131b3ad297f560726dbb2c4066f4bfd56c4f32677991"
+        }
+      ]
     },
     {
       "id": "FadedConditionGuns",
@@ -1384,39 +1452,29 @@
       "id": "ParentsJournal",
       "server_mod_id": "ParentsJournal",
       "name": "Parent's Journal",
-      "version": "1.0.2",
-      "description": "A keepsake from home. Every survivor starts with Dad's Journal or Mom's Journal. Use it once to answer a few questions about your parent and receive bonus skill experience and personality traits based on your choices. The journal is consumed after you submit your answers.",
-      "updated_at": "2026-08-17",
+      "version": "1.0.3",
+      "description": "A keepsake from home. Every survivor starts with Dad's Journal or Mom's Journal. Use it once to answer a few questions about your parent and receive bonus skill experience and personality traits based on your choices. The journal is consumed after you submit your answers. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 39154,
-      "required_free_bytes": 536929957,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-17-parents-journal-1.0.2/ParentsJournal-v1.0.2.zip",
-      "zip_name": "ParentsJournal-v1.0.2.zip",
-      "size_bytes": 19891,
-      "sha256": "0d324b3c7b77dadd88847521a26ca37df00a036ea5f002c0d20a1597655309a0"
+      "required_free_bytes": 536928829,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/ParentsJournal-v1.0.3.zip",
+      "zip_name": "ParentsJournal-v1.0.3.zip",
+      "size_bytes": 18763,
+      "sha256": "3a83e42366977847c8631ba5ace32e9d0cd80c7d7fbc1ffc4e06641950e6838f"
     },
     {
       "id": "ItsATrap",
       "server_mod_id": "ItsATrap",
       "name": "It's A Trap!",
-      "version": "2.1.5",
-      "description": "Build 42.21 cook-off ammo hotfix: tag checks use ItemTag objects instead of strings, so the hot-ammo server tick no longer throws on pots or other items in ovens, BBQs, fireplaces and campfires.",
-      "updated_at": "2026-11-29",
+      "version": "2.1.6",
+      "description": "Build 42.21 cook-off ammo hotfix: tag checks use ItemTag objects instead of strings, so the hot-ammo server tick no longer throws on pots or other items in ovens, BBQs, fireplaces and campfires. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 49584054,
-      "required_free_bytes": 632382843,
-      "download_parts": [
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-07-its-a-trap-2.1.4/ItsATrap-v2.1.4.zip",
-          "zip_name": "ItsATrap-v2.1.4.zip",
-          "size_bytes": 45892844,
-          "sha256": "0c902c8d964f1e64116c3c06a26812698d915a3446d92840d2768c666b58209c"
-        },
-        {
-          "zip_name": "ItsATrap-v2.1.5.zip",
-          "size_bytes": 35033,
-          "sha256": "530d314630d49fab64ac39740b07542d3b1a2100f72f0cddc72e481e78171206",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/ItsATrap-v2.1.5.zip"
-        }
-      ]
+      "required_free_bytes": 632418219,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/ItsATrap-v2.1.6.zip",
+      "zip_name": "ItsATrap-v2.1.6.zip",
+      "size_bytes": 45963253,
+      "sha256": "3d78c99c325764ace8aa739745fc78f0a505eba82d6a1090e2db82320c42e4cd"
     },
     {
       "id": "RVsReborn",
@@ -1462,25 +1520,15 @@
       "id": "FadedLocomotion",
       "server_mod_id": "FadedLocomotion",
       "name": "Faded Locomotion",
-      "version": "1.0.2",
-      "description": "A comprehensive Build 42 rail system with multiple trains, detachable rolling stock, bidirectional routes, multiplayer track authority, claims integration, and RV-compatible passenger cars. Version 1.0.0 repairs consist rendering, coupler spacing, turn alignment, carrier scale, force-position synchronization, and first-notch braking, with an optional Faded Java Loader carrier-pinning bridge and a complete pure-Lua fallback. Version 1.0.1 reuses train collision poses within each simulation tick.",
-      "uncompressed_size_bytes": 63003668,
-      "required_free_bytes": 641797238,
-      "updated_at": "2026-11-29",
-      "download_parts": [
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-25-faded-locomotion-1.0.1-collision-cache/FadedLocomotion-v1.0.1.zip",
-          "zip_name": "FadedLocomotion-v1.0.1.zip",
-          "size_bytes": 41867652,
-          "sha256": "47f13acf12d0134276fbc22126ee1b3ef7dc27eab9cfe08bfa3019dc9a04b34f"
-        },
-        {
-          "zip_name": "FadedLocomotion-v1.0.2.zip",
-          "size_bytes": 55006,
-          "sha256": "6f7e75b1b164f7a7212c692ec3e5a06f7de3af8f5950b973ff9b8be766f4c6eb",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-11-29-fpe-0.3.7-portable/FadedLocomotion-v1.0.2.zip"
-        }
-      ]
+      "version": "1.0.3",
+      "description": "A comprehensive Build 42 rail system with multiple trains, detachable rolling stock, bidirectional routes, multiplayer track authority, claims integration, and RV-compatible passenger cars. Version 1.0.0 repairs consist rendering, coupler spacing, turn alignment, carrier scale, force-position synchronization, and first-notch braking, with an optional Faded Java Loader carrier-pinning bridge and a complete pure-Lua fallback. Version 1.0.1 reuses train collision poses within each simulation tick. Restores the track brush on RC1 multiplayer clients using the current building event, with B42.22.2 support.",
+      "uncompressed_size_bytes": 63003726,
+      "required_free_bytes": 642560532,
+      "updated_at": "2026-12-02",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-building-cursors/FadedLocomotion-v1.0.3.zip",
+      "zip_name": "FadedLocomotion-v1.0.3.zip",
+      "size_bytes": 42685894,
+      "sha256": "bc39abe46a9f7aec5bc8d26c5460cab416981735debb2c395c18d33abfa66799"
     },
     {
       "id": "FadedModSorter",
@@ -1500,13 +1548,15 @@
       "id": "FadedSkies",
       "server_mod_id": "FadedSkies",
       "name": "Faded Skies",
-      "version": "1.0.6",
-      "description": "Standalone Build 42.20 helicopter flight, utility, and combat systems. Includes the FS UH-1B Iroquois utility helicopter and FS AH-64A attack helicopter. Designed for single-player, hosted multiplayer, and dedicated servers with server-authoritative weapons and noise.",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-07-faded-skies-1.0.6/FadedSkies-v1.0.6.zip",
-      "zip_name": "FadedSkies-v1.0.6.zip",
-      "size_bytes": 12268512,
-      "sha256": "cff5b742d1e5f2880df2e69d9fcc79f9233e4f50747145ca1ab4ca77189376fe",
-      "updated_at": "2026-08-07"
+      "version": "1.0.7",
+      "description": "Standalone Build 42.20 helicopter flight, utility, and combat systems. Includes the FS UH-1B Iroquois utility helicopter and FS AH-64A attack helicopter. Designed for single-player, hosted multiplayer, and dedicated servers with server-authoritative weapons and noise. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/FadedSkies-v1.0.7.zip",
+      "zip_name": "FadedSkies-v1.0.7.zip",
+      "size_bytes": 12261849,
+      "sha256": "3c5fc4daaa3819c86a91b37e18e4e5c168c4cd888b965b607b0992c0114be6dc",
+      "updated_at": "2026-12-02",
+      "uncompressed_size_bytes": 13035044,
+      "required_free_bytes": 562167805
     },
     {
       "id": "FadedMoreVarietyLoot",
@@ -1690,15 +1740,15 @@
       "id": "FadedLegendaryKit",
       "server_mod_id": "FadedLegendaryKit",
       "name": "Faded Legendary Kit",
-      "version": "1.0.4",
-      "description": "Preserve every original crafting return value while retaining legendary crafting effects.",
-      "updated_at": "2026-10-04",
+      "version": "1.0.5",
+      "description": "Preserve every original crafting return value while retaining legendary crafting effects. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 37696327,
-      "required_free_bytes": 610025211,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-04-mp-legendary/FadedLegendaryKit-v1.0.4.zip",
-      "zip_name": "FadedLegendaryKit-v1.0.4.zip",
-      "size_bytes": 35457972,
-      "sha256": "f44f9875bdf71a7f0918b3dcd9b31da05d72f8f537de659b3500da95091bb232"
+      "required_free_bytes": 610070622,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/FadedLegendaryKit-v1.0.5.zip",
+      "zip_name": "FadedLegendaryKit-v1.0.5.zip",
+      "size_bytes": 35503383,
+      "sha256": "2bfece449b837bcaf4665429c3f13509acd2e768f7b0109a44263e6a44c8019d"
     },
     {
       "id": "WhatAWorld",
@@ -1908,15 +1958,25 @@
       "id": "CATConstruction",
       "server_mod_id": "CATConstruction",
       "name": "CAT Construction",
-      "version": "0.3.0",
-      "description": "Sixteen CAT-themed Build 42.20.4 construction vehicles with articulated equipment, working lights, vehicle mechanics, cargo handling, tree and stump clearing, and optional GroundWorks integration. Version 0.3.0 adds earth scooping, direct truck transfers, corpse collection, interchangeable crane tools, house demolition, visible tipper loads and dumpster fill.",
-      "updated_at": "2026-09-09",
+      "version": "0.3.1",
+      "description": "Sixteen CAT-themed Build 42.20.4 construction vehicles with articulated equipment, working lights, vehicle mechanics, cargo handling, tree and stump clearing, and optional GroundWorks integration. Version 0.3.0 adds earth scooping, direct truck transfers, corpse collection, interchangeable crane tools, house demolition, visible tipper loads and dumpster fill. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 335360233,
-      "required_free_bytes": 1047776773,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-09-cat-construction-0.3.0/CATConstruction-v0.3.0.zip",
-      "zip_name": "CATConstruction-v0.3.0.zip",
-      "size_bytes": 175545628,
-      "sha256": "58e11c209cd8f8b3203a906bc4d8cb32266c03dd67219e81fc1c569cd9099ff8"
+      "required_free_bytes": 1047779464,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-09-cat-construction-0.3.0/CATConstruction-v0.3.0.zip",
+          "zip_name": "CATConstruction-v0.3.0.zip",
+          "size_bytes": 175545628,
+          "sha256": "58e11c209cd8f8b3203a906bc4d8cb32266c03dd67219e81fc1c569cd9099ff8"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/CATConstruction-v0.3.1-compatibility.zip",
+          "zip_name": "CATConstruction-v0.3.1-compatibility.zip",
+          "size_bytes": 2691,
+          "sha256": "0b32e6f7caa9ae88b5aed11f0c37fb223f3eebb84d6550ebfa6f86c564acd9a2"
+        }
+      ]
     },
     {
       "id": "groundWorks",
@@ -1997,15 +2057,25 @@
       "id": "SentryNet",
       "server_mod_id": "SentryNet",
       "name": "SentryNet",
-      "version": "0.1.0-alpha.4",
-      "description": "SentryNet 0.1.0-alpha.4: correct B42 vehicle-part iteration and load/teleport guards for bounded storage auditing.",
-      "updated_at": "2026-09-25",
+      "version": "0.1.0-alpha.5",
+      "description": "SentryNet 0.1.0-alpha.4: correct B42 vehicle-part iteration and load/teleport guards for bounded storage auditing. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
+      "updated_at": "2026-12-02",
       "uncompressed_size_bytes": 91292386,
-      "required_free_bytes": 669761871,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-25-faded-realms-runtime-repair/SentryNet-v0.1.0-alpha.4.zip",
-      "zip_name": "SentryNet-v0.1.0-alpha.4.zip",
-      "size_bytes": 41598573,
-      "sha256": "c4a72fd96525152320cb9bccb1b5de933ef681d66bb55be0acacafc38bf4263f"
+      "required_free_bytes": 669762265,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-25-faded-realms-runtime-repair/SentryNet-v0.1.0-alpha.4.zip",
+          "zip_name": "SentryNet-v0.1.0-alpha.4.zip",
+          "size_bytes": 41598573,
+          "sha256": "c4a72fd96525152320cb9bccb1b5de933ef681d66bb55be0acacafc38bf4263f"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/SentryNet-v0.1.0-alpha.5-compatibility.zip",
+          "zip_name": "SentryNet-v0.1.0-alpha.5-compatibility.zip",
+          "size_bytes": 394,
+          "sha256": "c0d3c440b8a522d047fb2cf46cadfa9c91c784c5881cb31e727149be6cf3b0de"
+        }
+      ]
     },
     {
       "id": "ChocoboGo",
