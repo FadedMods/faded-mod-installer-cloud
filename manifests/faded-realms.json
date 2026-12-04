@@ -85,16 +85,16 @@
       "id": "PZOptimized",
       "server_mod_id": "PZOptimized",
       "name": "PZ Optimized",
-      "version": "0.4.7",
+      "version": "0.4.8",
       "description": "Performance assistance for the exact reviewed Build 42.22.2 and 42.23.0 RC1 jars. RC1 uses a reviewed optimization payload. Requires Faded Java Loader 0.6.12 or newer and its Bridge.",
-      "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 332519875,
-      "required_free_bytes": 1183806729,
+      "updated_at": "2026-12-04",
+      "uncompressed_size_bytes": 398543146,
+      "required_free_bytes": 1710913574,
       "requiresJavaLoader": true,
-      "minimumJavaLoaderVersion": "0.6.12",
+      "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.pzoptimized",
-      "javaPluginVersion": "0.4.7",
+      "javaPluginVersion": "0.4.8",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -114,6 +114,12 @@
           "size_bytes": 62540599,
           "sha256": "8cbcc092a4211f397a7626481989f5f6762509239260dcb1e8ca44e6164d70cc",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-pzoptimized-0.4.7/PZOptimized-v0.4.7.zip"
+        },
+        {
+          "zip_name": "PZOptimized-v0.4.8.zip",
+          "sha256": "5e7e28048382b98024135de566d4193cde1369e0f27c7ffc4520d5f75e437056",
+          "size_bytes": 62540428,
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-04-pzoptimized-0.4.8-rc2/PZOptimized-v0.4.8.zip"
         }
       ]
     },
@@ -121,16 +127,16 @@
       "id": "FadedPerformanceEvolution",
       "server_mod_id": "FadedPerformanceEvolution",
       "name": "Faded Performance Evolution",
-      "version": "0.3.11",
+      "version": "0.3.12",
       "description": "Build 42.22.2 and 42.23.0 RC1 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.12 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner. 0.3.9 ports RC1 rendering and Lua caches with continued 42.22.2 support. 0.3.10 supports the audited PZ Optimized 0.4.7 overlay on RC1. Preserves FPE winter materials and Character Creator body rendering at the shared model draw call on B42.22.2 and B42.23.0 RC1.",
-      "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 1815618109,
-      "required_free_bytes": 4317964305,
+      "updated_at": "2026-12-04",
+      "uncompressed_size_bytes": 1815630401,
+      "required_free_bytes": 6259067852,
       "requiresJavaLoader": true,
-      "minimumJavaLoaderVersion": "0.6.12",
+      "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.performance.evolution",
-      "javaPluginVersion": "0.3.11",
+      "javaPluginVersion": "0.3.12",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -162,6 +168,12 @@
           "size_bytes": 125434255,
           "sha256": "15258deb632bfb3cacee103f510a9060ff5ca37ca652ed5bb331c6b66cb7e866",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-fpe-0.3.11/FadedPerformanceEvolution-v0.3.11-compat.zip"
+        },
+        {
+          "zip_name": "FadedPerformanceEvolution-v0.3.12-compat.zip",
+          "sha256": "a6cea4f96fe2a6026b91a2c83faa9bf8586eee35d735c4cc24beef8a77f82bb5",
+          "size_bytes": 125460854,
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-04-fpe-0.3.12-rc2/FadedPerformanceEvolution-v0.3.12-compat.zip"
         }
       ]
     },
@@ -263,21 +275,21 @@
       "id": "Deadflow",
       "server_mod_id": "Deadflow",
       "name": "Deadflow",
-      "version": "0.2.16",
+      "version": "0.2.17",
       "description": "Persistent population authority, hordes and terrain-aware migration. Reviewed Windows and Linux profiles for B42.22.2 and B42.23.0 RC1, including stock and PZ Optimized 0.4.7. Earlier reviewed profiles remain supported. Requires FJL 0.6.12 and its Bridge.",
-      "updated_at": "2026-12-02",
+      "updated_at": "2026-12-04",
       "requiresJavaLoader": true,
-      "minimumJavaLoaderVersion": "0.6.12",
+      "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "BOTH",
       "javaPluginId": "deadflow.population",
-      "javaPluginVersion": "0.2.16",
+      "javaPluginVersion": "0.2.17",
       "javaPluginMode": "HYBRID",
-      "uncompressed_size_bytes": 2598793,
-      "required_free_bytes": 542057931,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-deadflow-0.2.16/Deadflow-v0.2.16.zip",
-      "zip_name": "Deadflow-v0.2.16.zip",
-      "size_bytes": 2588226,
-      "sha256": "871a1da8be1e57451e8fd7fb2afd037ab30b87b071e8c65a7b9ac5c9894751b5"
+      "uncompressed_size_bytes": 2599093,
+      "required_free_bytes": 544657623,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-04-deadflow-0.2.17-rc2/Deadflow-v0.2.17.zip",
+      "zip_name": "Deadflow-v0.2.17.zip",
+      "size_bytes": 2588525,
+      "sha256": "a01522eb2b6e09eb210bed66fe0d595f42e9287905d266a2639b3221633d063c"
     },
     {
       "id": "CSR_ClearviewGPS",
