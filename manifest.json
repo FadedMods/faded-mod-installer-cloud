@@ -32,80 +32,80 @@
   },
   "java_loader_v2": {
     "product": "FadedJavaLoader",
-    "version": "0.6.12",
+    "version": "0.6.13",
     "minimum_pz_build": "42.20.4",
     "trusted_key_id": "faded-fjl-release-2026-08-r4",
     "artifacts": {
       "client-windows": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-client-windows-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-client-windows-0.6.12.zip",
-        "size_bytes": 16324128,
-        "sha256": "1ba12e461a2d33b2862c9658760b9b5c3e97b5db58dbe22f6bbbf6d216cfb280",
-        "signature": "Q2PZpqbjN5hjFEg9x83AyQlfpfBAZ/8bk6hetmZnl9BJMPbmoxBRyW1DfYNCwPa8V+rvZcuWd+Mnn4bZ/hX2BQ=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-client-windows-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-client-windows-0.6.13.zip",
+        "size_bytes": 16328770,
+        "sha256": "4735fe6ca83b46c4d69718031727371bc5bd3b33af7b87fd6ca7aed6e8de6230",
+        "signature": "5uFKXNgYvD4xGT277NMXxptOTRtE5nDyg0jU/b7Nc2E5cqC+nj9J0jTmeivR2pTMnD/hWx9iv5VxYBOs1xz2DQ=="
       },
       "client-macos": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-client-macos-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-client-macos-0.6.12.zip",
-        "size_bytes": 16227604,
-        "sha256": "22f842842e09bceecf2c291c801805da88e0fae5c59caab302418c86c7092e77",
-        "signature": "P7GOSM/zax3dLK4xR6XZol38ds5SakIn0CAyvaOpFQcmL44XhtbW9VnCu5wZcRcq7xvOrMdtR3InqGdMUhSWCA=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-client-macos-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-client-macos-0.6.13.zip",
+        "size_bytes": 16232246,
+        "sha256": "7746008f0abeb466f96705df84341c6ce1a5bb8ebbb6ff4b0dcf01d916f2257f",
+        "signature": "rsamOdOZ82jvllbfrIrt1ENFOpRQYQ8f0uAHo7W1DoFnS8X5e8U6J3kyyOkCa5bj2yeWAQz/nmNTXM8hE8uQAg=="
       },
       "server-windows": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-server-windows-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-server-windows-0.6.12.zip",
-        "size_bytes": 16327349,
-        "sha256": "036282bcb5776eded0b63b8faefcb7e8471bce25ede3f007713ff751ea433731",
-        "signature": "08Swj7hkcQ6yRNsMCiWL4+ynvEySoS0qcasbmIGo97kykEGicl/WL33JUXA2/kW/ctTTHJPecRaz3ApWBTd3DA=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-server-windows-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-server-windows-0.6.13.zip",
+        "size_bytes": 16331991,
+        "sha256": "15a88b7f21d754baf6ba61798f682b5e3e26118f93c68c56ebc1656d5172ce86",
+        "signature": "RSr0QLTvKFQltgWJREpEUOneqBZvk/ABbpKXM8DvOGAcQSp0bJWS+bIoJ0QF8WLon4Mk3MznDRC7HNDL5mINBQ=="
       },
       "server-linux": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-server-linux-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-server-linux-0.6.12.zip",
-        "size_bytes": 16231165,
-        "sha256": "3ad299d31fbd5c03138d31caa152d508b51ef6e3d59c8b6fc38677c6c0cde8b3",
-        "signature": "VDk0EFbM3+jhpmrVoYPf9j/Ss5/B0oFcfzjVF1NkLqJK7mZnSXuqVF+Zn5ZNlvPZY0ugrw+bntKT/5qlBEIHAg=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-server-linux-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-server-linux-0.6.13.zip",
+        "size_bytes": 16235807,
+        "sha256": "83abd5ff86b7718fa8741a91c793c4bd05fab95269eb625ed570451509f5d48b",
+        "signature": "Z2gircBbC7JIvMncda74LA00xkCAxFs4xLnGZVKrkCB49NRbTxnyLFXJjiluULtqzmvjpZqqFxyyfbEyg/xFDw=="
       }
     }
   },
   "java_loader_v3": {
     "product": "FadedJavaLoader",
-    "version": "0.6.12",
+    "version": "0.6.13",
     "minimum_pz_build": "42.20.4",
     "trusted_key_id": "faded-fjl-release-2026-08-r4",
     "artifacts": {
       "client-windows": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-client-windows-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-client-windows-0.6.12.zip",
-        "size_bytes": 16324128,
-        "sha256": "1ba12e461a2d33b2862c9658760b9b5c3e97b5db58dbe22f6bbbf6d216cfb280",
-        "signature": "Q2PZpqbjN5hjFEg9x83AyQlfpfBAZ/8bk6hetmZnl9BJMPbmoxBRyW1DfYNCwPa8V+rvZcuWd+Mnn4bZ/hX2BQ=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-client-windows-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-client-windows-0.6.13.zip",
+        "size_bytes": 16328770,
+        "sha256": "4735fe6ca83b46c4d69718031727371bc5bd3b33af7b87fd6ca7aed6e8de6230",
+        "signature": "5uFKXNgYvD4xGT277NMXxptOTRtE5nDyg0jU/b7Nc2E5cqC+nj9J0jTmeivR2pTMnD/hWx9iv5VxYBOs1xz2DQ=="
       },
       "client-macos": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-client-macos-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-client-macos-0.6.12.zip",
-        "size_bytes": 16227604,
-        "sha256": "22f842842e09bceecf2c291c801805da88e0fae5c59caab302418c86c7092e77",
-        "signature": "P7GOSM/zax3dLK4xR6XZol38ds5SakIn0CAyvaOpFQcmL44XhtbW9VnCu5wZcRcq7xvOrMdtR3InqGdMUhSWCA=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-client-macos-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-client-macos-0.6.13.zip",
+        "size_bytes": 16232246,
+        "sha256": "7746008f0abeb466f96705df84341c6ce1a5bb8ebbb6ff4b0dcf01d916f2257f",
+        "signature": "rsamOdOZ82jvllbfrIrt1ENFOpRQYQ8f0uAHo7W1DoFnS8X5e8U6J3kyyOkCa5bj2yeWAQz/nmNTXM8hE8uQAg=="
       },
       "client-linux": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-client-linux-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-client-linux-0.6.12.zip",
-        "size_bytes": 16227585,
-        "sha256": "823fc468ff23fff05edbd9e27dc7f8e308cbe4a580d54c1c40902b6e5f907574",
-        "signature": "pDLR8XhTeGwbOv8iCGDGebrNZBmgjHJ3uRp7/NSZXWYA3EsjIBdJwQCJ95b2q8eCkoSP8/+JF2kHq6rtiADHCw=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-client-linux-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-client-linux-0.6.13.zip",
+        "size_bytes": 16232227,
+        "sha256": "acaaa218642079910a6144bbe9549c341622f1fff91d2556c5ec75fefb609fd6",
+        "signature": "HXlIFTsfewW07yYLzZE6q6qs21zbBaw+9UAHzu3h6pKhI08XFVE5W2xfw5fYlt95L8uzf0UJ4lHPn5slpYReDA=="
       },
       "server-windows": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-server-windows-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-server-windows-0.6.12.zip",
-        "size_bytes": 16327349,
-        "sha256": "036282bcb5776eded0b63b8faefcb7e8471bce25ede3f007713ff751ea433731",
-        "signature": "08Swj7hkcQ6yRNsMCiWL4+ynvEySoS0qcasbmIGo97kykEGicl/WL33JUXA2/kW/ctTTHJPecRaz3ApWBTd3DA=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-server-windows-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-server-windows-0.6.13.zip",
+        "size_bytes": 16331991,
+        "sha256": "15a88b7f21d754baf6ba61798f682b5e3e26118f93c68c56ebc1656d5172ce86",
+        "signature": "RSr0QLTvKFQltgWJREpEUOneqBZvk/ABbpKXM8DvOGAcQSp0bJWS+bIoJ0QF8WLon4Mk3MznDRC7HNDL5mINBQ=="
       },
       "server-linux": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-01-faded-java-loader-0.6.12/FadedJavaLoader-server-linux-0.6.12.zip",
-        "zip_name": "FadedJavaLoader-server-linux-0.6.12.zip",
-        "size_bytes": 16231165,
-        "sha256": "3ad299d31fbd5c03138d31caa152d508b51ef6e3d59c8b6fc38677c6c0cde8b3",
-        "signature": "VDk0EFbM3+jhpmrVoYPf9j/Ss5/B0oFcfzjVF1NkLqJK7mZnSXuqVF+Zn5ZNlvPZY0ugrw+bntKT/5qlBEIHAg=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-faded-java-loader-0.6.13/FadedJavaLoader-server-linux-0.6.13.zip",
+        "zip_name": "FadedJavaLoader-server-linux-0.6.13.zip",
+        "size_bytes": 16235807,
+        "sha256": "83abd5ff86b7718fa8741a91c793c4bd05fab95269eb625ed570451509f5d48b",
+        "signature": "Z2gircBbC7JIvMncda74LA00xkCAxFs4xLnGZVKrkCB49NRbTxnyLFXJjiluULtqzmvjpZqqFxyyfbEyg/xFDw=="
       }
     }
   },
