@@ -2340,6 +2340,30 @@
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-fpe-0.3.11/FadedPerformanceEvolution-v0.3.11-compat.zip"
         }
       ]
+    },
+    {
+      "id": "DeadCodeWeaponsFramework",
+      "name": "DeadCode Weapons Framework",
+      "version": "1.0.1",
+      "description": "Shared weapon registration, tracers, and multiplayer authority for The American Way. Supports B42.22.2 and B42.23.0 RC1.",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-04-the-american-way-0.2.2/DeadCodeWeaponsFramework-v1.0.1.zip",
+      "zip_name": "DeadCodeWeaponsFramework-v1.0.1.zip",
+      "sha256": "d30c484c8d2f40f315238d845eac78805547fa9c8f8c4fcf709cdb02f000a870",
+      "size_bytes": 13140,
+      "uncompressed_size_bytes": 34705,
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "TheAmericanWay",
+      "name": "The American Way",
+      "version": "0.2.2",
+      "description": "407 retextured weapons, a 3D attachment workbench, improved drop poses, and muzzle smoke and spent cases. Supports B42.22.2 and B42.23.0 RC1. Install DeadCode Weapons Framework 1.0.1 alongside it. Optional Faded Java Loader 0.6.12 enables the equipped pump effect and live muzzle positioning.",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-04-the-american-way-0.2.2/TheAmericanWay-v0.2.2.zip",
+      "zip_name": "TheAmericanWay-v0.2.2.zip",
+      "sha256": "bb916a929083ec1e6fad669d4bd6827fc7dea451a8124dec2bbad86953d587b5",
+      "size_bytes": 1998635227,
+      "uncompressed_size_bytes": 2178200795,
+      "updated_at": "2026-12-04"
     }
   ]
 }
