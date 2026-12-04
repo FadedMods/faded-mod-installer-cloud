@@ -283,14 +283,14 @@
       "id": "CSR_ClearviewGPS",
       "server_mod_id": "CSR_ClearviewGPS",
       "name": "CSR Clearview GPS",
-      "version": "1.3.1",
-      "description": "Version 1.3.0. Standalone B42.20 Clearview GPS. Find a rare GPS tablet to open the gunmetal tablet window, plot a purple road route, autodrive, and follow live on network.fadedmods.com/map. Server-authoritative route cache in MP. Scoped settings and route caches on B42.23.0 RC1, with B42.22.2 support.",
-      "updated_at": "2026-12-02",
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-fadedgps-1.3.1-rc1/CSR_ClearviewGPS-v1.3.1.zip",
-      "zip_name": "CSR_ClearviewGPS-v1.3.1.zip",
-      "size_bytes": 1478887,
-      "sha256": "5ef0ba9b342c60a966c961ecfca860c85b0d60148008837b35bd24344767cb97",
-      "uncompressed_size_bytes": 2176422,
+      "version": "1.3.2",
+      "description": "Version 1.3.2. Standalone B42.20 Clearview GPS. Find a rare GPS tablet to open the gunmetal tablet window, plot a purple road route, autodrive, and follow live on network.fadedmods.com/map. Server-authoritative route cache in MP. Scoped settings and route caches on B42.23.0 RC1, with B42.22.2 support.",
+      "updated_at": "2026-12-03",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-fr-rc1-gps-water-authentic-z/CSR_ClearviewGPS-v1.3.2.zip",
+      "zip_name": "CSR_ClearviewGPS-v1.3.2.zip",
+      "size_bytes": 1469732,
+      "sha256": "c8fac03e2f2177dafecbbb79b75aad418a62f3eac0e359aa17c8c9caa504b700",
+      "uncompressed_size_bytes": 2153918,
       "required_free_bytes": 540526221
     },
     {
@@ -636,11 +636,11 @@
       "id": "WaterExpanded",
       "server_mod_id": "WaterExpanded",
       "name": "Water Expanded",
-      "version": "2.5.9",
+      "version": "2.5.10",
       "description": "Server-authoritative water, plumbing, irrigation and fuel routing with Water Expanded Lite. Supports Project Zomboid B42.22.2 and B42.23.0 RC1 with Faded Java Loader. RC1 collector washing uses the native menu, the overlay retains its saved position, and verified Windows and Linux callback libraries are bundled.",
-      "uncompressed_size_bytes": 586158070,
-      "required_free_bytes": 1660712950,
-      "updated_at": "2026-12-02",
+      "uncompressed_size_bytes": 586159808,
+      "required_free_bytes": 1710027165,
+      "updated_at": "2026-12-03",
       "requiresJavaLoader": true,
       "legacy_folders": [
         "WaterExpanded"
@@ -657,6 +657,12 @@
           "sha256": "9253c4147a482a4189e6057ee3af10b025ffae2805d3bd9da3059fd54faf2dcc",
           "size_bytes": 274389,
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-waterexpanded-2.5.9-rc1/WaterExpanded-v2.5.9.zip"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-fr-rc1-gps-water-authentic-z/WaterExpanded-v2.5.10.zip",
+          "zip_name": "WaterExpanded-v2.5.10.zip",
+          "size_bytes": 23581,
+          "sha256": "6d6fec3adc01c33cba0a56491dc1a7b16674a38a7d9c1313917304438be146e0"
         }
       ],
       "minimumJavaLoaderVersion": "0.3.1",
@@ -1113,17 +1119,27 @@
     },
     {
       "id": "Authentic Z - Current",
-      "server_mod_id": "Authentic Z - Current",
+      "server_mod_id": "AuthenticZ-Current",
       "name": "Authentic Z",
-      "version": "42.23.0",
-      "description": "Build 42.22 sleeping bag, Left 4 Dead hand and Pinhead mask mesh repairs with original textured models and exact cross-platform asset paths. Compatible with Faded Java Loader 0.6.7 and PZ Optimized 0.4.1. 42.22.1 registers the Gibus hat and HairStyle34 wig on AZ body locations and points body-size model toggles at Base items. B42.22.2 and B42.23.0 RC1 compatibility release. Corrects the AnimSets folder casing for Linux animation discovery.",
-      "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 434015617,
+      "version": "42.23.1",
+      "description": "Build 42.22 sleeping bag, Left 4 Dead hand and Pinhead mask mesh repairs with original textured models and exact cross-platform asset paths. Compatible with Faded Java Loader 0.6.7 and PZ Optimized 0.4.1. 42.22.1 registers the Gibus hat and HairStyle34 wig on AZ body locations and points body-size model toggles at Base items. B42.22.2 and B42.23.0 RC1 compatibility release. Corrects the AnimSets folder casing for Linux animation discovery. Build 42 mod ID: AuthenticZ-Current.",
+      "updated_at": "2026-12-03",
+      "uncompressed_size_bytes": 434015611,
       "required_free_bytes": 1362732514,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-authentic-z-42.23.0/Authentic-Z---Current-v42.23.0.zip",
-      "zip_name": "Authentic-Z---Current-v42.23.0.zip",
-      "size_bytes": 391845985,
-      "sha256": "277ad927b689326bd51ca267c1ef5e9b09eaf84c606c328210b049291ae6e544"
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-authentic-z-42.23.0/Authentic-Z---Current-v42.23.0.zip",
+          "zip_name": "Authentic-Z---Current-v42.23.0.zip",
+          "size_bytes": 391845985,
+          "sha256": "277ad927b689326bd51ca267c1ef5e9b09eaf84c606c328210b049291ae6e544"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-fr-rc1-gps-water-authentic-z/Authentic-Z---Current-v42.23.1.zip",
+          "zip_name": "Authentic-Z---Current-v42.23.1.zip",
+          "size_bytes": 1207,
+          "sha256": "7d7f5390caf44614c0c211ddaf527d5050ca682a958f9f52afc05d07e3bd9b0d"
+        }
+      ]
     },
     {
       "id": "ArmorPK",
