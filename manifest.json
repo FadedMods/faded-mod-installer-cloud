@@ -2386,8 +2386,8 @@
       "version": "0.3.13",
       "description": "Build 42.22.2 and 42.23.0 RC1 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.12 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner. 0.3.9 ports RC1 rendering and Lua caches with continued 42.22.2 support. 0.3.10 supports the audited PZ Optimized 0.4.7 overlay on RC1. Preserves FPE winter materials and Character Creator body rendering at the shared model draw call on B42.22.2 and B42.23.0 RC1. Restores middle-click camera switching and battle mouse look, reflows the settings window, and corrects 3D isometric wall cutaways and local vehicle occupant visibility. Restores the Lua controls omitted by the previous compatibility build.",
       "updated_at": "2026-12-05",
-      "uncompressed_size_bytes": 1815705903,
-      "required_free_bytes": 6385363291,
+      "uncompressed_size_bytes": 1815705800,
+      "required_free_bytes": 6385363054,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "CLIENT",
@@ -2433,8 +2433,8 @@
         },
         {
           "zip_name": "FadedPerformanceEvolution-v0.3.13-overlay.zip",
-          "size_bytes": 126144435,
-          "sha256": "9c0f25218e8e6efbb9c22f0841def81f3779e30fa603ec2759dfefd36e5c0e60",
+          "size_bytes": 126144404,
+          "sha256": "c0a236b298c8049a2c366923cd46d0e2db669d314203909ca584943270da4dda",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/FadedPerformanceEvolution-v0.3.13-overlay.zip"
         }
       ]
