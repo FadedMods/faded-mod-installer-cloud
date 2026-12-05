@@ -32,80 +32,80 @@
   },
   "java_loader_v2": {
     "product": "FadedJavaLoader",
-    "version": "0.6.16",
+    "version": "0.6.17",
     "minimum_pz_build": "42.20.4",
     "trusted_key_id": "faded-fjl-release-2026-08-r4",
     "artifacts": {
       "client-windows": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-client-windows-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-client-windows-0.6.16.zip",
-        "size_bytes": 16339084,
-        "sha256": "308011dc06e0a234d95188840a4f14dc06675dd84eea9fe7feb72aa56bd30e11",
-        "signature": "XOHRClpL+RFA4Pu3ntUFdBnvDYTG7KkesnEFNgZK/Lg5kTFC0kQbuL2BX33QuLrsfJznvDsMxK7/2Vfl+G4KAQ=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-client-windows-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-client-windows-0.6.17.zip",
+        "size_bytes": 16342958,
+        "sha256": "d959efc589346419f1a8dc7689836cdf0cf376ab50684df4af665e9add2f979f",
+        "signature": "r0WLRG1YXxDJIxJvPV2BB1Nhy4wJgn9TMgbD6wwHOFcj1YimMscWn6SSMN6XF3gSclrBx7IZu/kqm8zbCBbhBA=="
       },
       "client-macos": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-client-macos-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-client-macos-0.6.16.zip",
-        "size_bytes": 16245945,
-        "sha256": "4f92507d0c957bfa94b6953fe7e3d93cbe02cf519c5f09500c151e9c86053e45",
-        "signature": "ChZSiFHKo6C/QU9wt38s3R7qFXRMa4TupqVWpQZNBVGRqBrHM4G+kt2aS1RTIOjrUqiXaudUWCtLkgWxAgWTAA=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-client-macos-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-client-macos-0.6.17.zip",
+        "size_bytes": 16246428,
+        "sha256": "fad7a6a575ea8e22548fbb8b81aba6f35478b61236645e1bad85c91e856137bd",
+        "signature": "qtXwSm1EfiLN/y/XThMLBKJSjJI2mKWp2tLdhtwN+ixBVDAbZ+oYYVsKRfZkPi4wIpprxTJhzOz8999/GEIYDg=="
       },
       "server-windows": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-server-windows-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-server-windows-0.6.16.zip",
-        "size_bytes": 16342271,
-        "sha256": "4bf6f58da41752372c1b0e9af80d4a79133158dcd85feaaaa43bb4f624b3250e",
-        "signature": "S6bdSTxbLmVBkDzjFNOaLMe0YbJMdmNkwVDE7jfgR/K7ZUIK30ZBu4p9PZj3hK299jo+x5hInuMGFXhPH9mzBA=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-server-windows-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-server-windows-0.6.17.zip",
+        "size_bytes": 16346184,
+        "sha256": "a95d4ae39848cf6fb660dc709a0051a04f293a13d5eadc15cb8e47ad01815a71",
+        "signature": "VOKLcLcSRWpVMrfxWHuprpAhi2r8m2XQ3PfVGuPlzRaIecNvUYVHu8EXb5Rz0N1ZwwgWV6uDzlFX/wJIAMjtAw=="
       },
       "server-linux": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-server-linux-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-server-linux-0.6.16.zip",
-        "size_bytes": 16249480,
-        "sha256": "ce55d9cc50664d080b27a25ff25d26a26d836fa9be4c9d8bec2371193ee8e710",
-        "signature": "aqEjuvH1Zhi2EMYsJ1tRR326IbKENxJky5TNM08qWLd5n4jtdo/Jz9qGiHmFgaRVvDwpY9uE/hCcDNJcNcroDg=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-server-linux-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-server-linux-0.6.17.zip",
+        "size_bytes": 16249994,
+        "sha256": "eedd4d349ffc10a63d310725ae08154f6ae3e141275b120c306f9fab995e848d",
+        "signature": "Sp4xzi7lpAdPzc5YNXLPFr6fBPV8VfJJponyQWB5ZhAI7ejJ/VR1iyiGq7qX5yY33VYIwxo/zU6MU8tYXMDHAw=="
       }
     }
   },
   "java_loader_v3": {
     "product": "FadedJavaLoader",
-    "version": "0.6.16",
+    "version": "0.6.17",
     "minimum_pz_build": "42.20.4",
     "trusted_key_id": "faded-fjl-release-2026-08-r4",
     "artifacts": {
       "client-windows": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-client-windows-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-client-windows-0.6.16.zip",
-        "size_bytes": 16339084,
-        "sha256": "308011dc06e0a234d95188840a4f14dc06675dd84eea9fe7feb72aa56bd30e11",
-        "signature": "XOHRClpL+RFA4Pu3ntUFdBnvDYTG7KkesnEFNgZK/Lg5kTFC0kQbuL2BX33QuLrsfJznvDsMxK7/2Vfl+G4KAQ=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-client-windows-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-client-windows-0.6.17.zip",
+        "size_bytes": 16342958,
+        "sha256": "d959efc589346419f1a8dc7689836cdf0cf376ab50684df4af665e9add2f979f",
+        "signature": "r0WLRG1YXxDJIxJvPV2BB1Nhy4wJgn9TMgbD6wwHOFcj1YimMscWn6SSMN6XF3gSclrBx7IZu/kqm8zbCBbhBA=="
       },
       "client-macos": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-client-macos-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-client-macos-0.6.16.zip",
-        "size_bytes": 16245945,
-        "sha256": "4f92507d0c957bfa94b6953fe7e3d93cbe02cf519c5f09500c151e9c86053e45",
-        "signature": "ChZSiFHKo6C/QU9wt38s3R7qFXRMa4TupqVWpQZNBVGRqBrHM4G+kt2aS1RTIOjrUqiXaudUWCtLkgWxAgWTAA=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-client-macos-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-client-macos-0.6.17.zip",
+        "size_bytes": 16246428,
+        "sha256": "fad7a6a575ea8e22548fbb8b81aba6f35478b61236645e1bad85c91e856137bd",
+        "signature": "qtXwSm1EfiLN/y/XThMLBKJSjJI2mKWp2tLdhtwN+ixBVDAbZ+oYYVsKRfZkPi4wIpprxTJhzOz8999/GEIYDg=="
       },
       "client-linux": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-client-linux-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-client-linux-0.6.16.zip",
-        "size_bytes": 16245932,
-        "sha256": "da2054e461616b795f52c688aafb92b3c3296d69340fd333c9371424774f086f",
-        "signature": "zS1RF/gXKY0+lD0dtQaYtgKNo+D6BDKSkbobqhlRxt3A4LnwHps+FgghJvdPE1EjjBmvCxRxr36C5kE2ZUZmAg=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-client-linux-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-client-linux-0.6.17.zip",
+        "size_bytes": 16246409,
+        "sha256": "29d9579a28c80dea579b533bc2bc7015854f98cbea8fb0ee068c9d8550004196",
+        "signature": "kccaiMWkd3treb2TwjpyrPHUGPBLC6ANeQvs3vX8zFkWEAnZOI/TK62CeCLruL8rR4ki9UAXrnYyOxl8vLY4DA=="
       },
       "server-windows": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-server-windows-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-server-windows-0.6.16.zip",
-        "size_bytes": 16342271,
-        "sha256": "4bf6f58da41752372c1b0e9af80d4a79133158dcd85feaaaa43bb4f624b3250e",
-        "signature": "S6bdSTxbLmVBkDzjFNOaLMe0YbJMdmNkwVDE7jfgR/K7ZUIK30ZBu4p9PZj3hK299jo+x5hInuMGFXhPH9mzBA=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-server-windows-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-server-windows-0.6.17.zip",
+        "size_bytes": 16346184,
+        "sha256": "a95d4ae39848cf6fb660dc709a0051a04f293a13d5eadc15cb8e47ad01815a71",
+        "signature": "VOKLcLcSRWpVMrfxWHuprpAhi2r8m2XQ3PfVGuPlzRaIecNvUYVHu8EXb5Rz0N1ZwwgWV6uDzlFX/wJIAMjtAw=="
       },
       "server-linux": {
-        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.16/FadedJavaLoader-server-linux-0.6.16.zip",
-        "zip_name": "FadedJavaLoader-server-linux-0.6.16.zip",
-        "size_bytes": 16249480,
-        "sha256": "ce55d9cc50664d080b27a25ff25d26a26d836fa9be4c9d8bec2371193ee8e710",
-        "signature": "aqEjuvH1Zhi2EMYsJ1tRR326IbKENxJky5TNM08qWLd5n4jtdo/Jz9qGiHmFgaRVvDwpY9uE/hCcDNJcNcroDg=="
+        "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-faded-java-loader-0.6.17/FadedJavaLoader-server-linux-0.6.17.zip",
+        "zip_name": "FadedJavaLoader-server-linux-0.6.17.zip",
+        "size_bytes": 16249994,
+        "sha256": "eedd4d349ffc10a63d310725ae08154f6ae3e141275b120c306f9fab995e848d",
+        "signature": "Sp4xzi7lpAdPzc5YNXLPFr6fBPV8VfJJponyQWB5ZhAI7ejJ/VR1iyiGq7qX5yY33VYIwxo/zU6MU8tYXMDHAw=="
       }
     }
   },
@@ -215,11 +215,11 @@
       "id": "BuildcraftReborn",
       "server_mod_id": "BuildcraftReborn",
       "name": "Buildcraft Reborn",
-      "version": "0.7.13",
+      "version": "0.7.14",
       "description": "Build 42.21 through 42.23.0 RC1 three-window Craft / Build / Projects workspace with fast virtual catalogs, full-width project dock, native basements, reconstruction, manufacturing, planning, sewing, home zones, CSR-safe repair ownership, automatic roofing and garage doors, Architect blueprint planning with structure templates, build drafts, door salvage and repair, bank vaults, and an admin world editor. No dependencies. Works with PZ Optimized. 0.7.9 adds Linux x64 builds of the optional Rust catalog classifier and ordering callbacks for dedicated servers. 0.7.10 restores the walkthrough preview and keeps both native catalog backends. Restores draft stroke input on B42.23.0 RC1 while continuing to use the legacy building event on B42.22.2. Loads the current walk action and keeps dismantling XP within the supported game setting. 0.7.13 aligns the Java plugin version with the mod version.",
       "updated_at": "2026-12-05",
-      "uncompressed_size_bytes": 55981507,
-      "required_free_bytes": 640061622,
+      "uncompressed_size_bytes": 55991403,
+      "required_free_bytes": 640143388,
       "requiresJavaLoader": false,
       "download_parts": [
         {
@@ -239,6 +239,12 @@
           "size_bytes": 62747,
           "sha256": "fb83dc2ba90656929cd8f9a25de3597a9f411990f638492c2b637b52a7848f44",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-rc2-polish/BuildcraftReborn-v0.7.13-overlay.zip"
+        },
+        {
+          "zip_name": "BuildcraftReborn-v0.7.14-overlay.zip",
+          "size_bytes": 71870,
+          "sha256": "00235570e64fea3a39cc24872f345a2c4953a3d3b4a153ef2a19204bcf31a7b1",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/BuildcraftReborn-v0.7.14-overlay.zip"
         }
       ]
     },
@@ -303,10 +309,10 @@
       "id": "CommonSenseRebornTest",
       "server_mod_id": "CommonSenseRebornTest",
       "name": "Common Sense Reborn (Test)",
-      "version": "2.1.14",
+      "version": "2.1.15",
       "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints. 2.1.10 adds a Linux x64 build of the optional Rust runtime scheduler for dedicated servers. B42.23.0 RC1 uses the optional FJL companion for validated HideSense and login protection. Both features quietly step aside on RC1 without FJL. B42.22.2 retains its original paths. Keeps the Farming & Fishing launcher integration compatible with the current workspace. 2.1.14 aligns the Hybrid, Nearby, Apartments and Concealment plugin versions with the mod version.",
-      "uncompressed_size_bytes": 267050286,
-      "required_free_bytes": 1175004158,
+      "uncompressed_size_bytes": 267022123,
+      "required_free_bytes": 1175095392,
       "updated_at": "2026-12-05",
       "requiresJavaLoader": false,
       "download_parts": [
@@ -363,6 +369,12 @@
           "size_bytes": 175334,
           "sha256": "252982d1bf964785d76097abbb184b457a238c9ec12713d1d3a71159ccbfe376",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-rc2-polish/CommonSenseRebornTest-v2.1.14-overlay.zip"
+        },
+        {
+          "zip_name": "CommonSenseRebornTest-v2.1.15-overlay.zip",
+          "size_bytes": 147560,
+          "sha256": "51e0edbe6f755f8bdd47db61cf02a315764013b4b9ff577d30adae7ba75a0fa0",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/CommonSenseRebornTest-v2.1.15-overlay.zip"
         }
       ]
     },
@@ -1200,11 +1212,11 @@
       "id": "ProjectFadedCar",
       "server_mod_id": "ProjectFadedCar",
       "name": "Project Faded Car",
-      "version": "2.7.7",
+      "version": "2.7.8",
       "description": "Build 42.22 forklift cargo, carry, ladder and roof rack models with case-exact cross-platform asset paths. Tire rack tile page moved to file number 8175 so it no longer collides with Knox Reborn Lite. 2.7.4 fixes fleet vehicle part item types: semi truck front tires use the mechanic-type tire items (no more \"Couldn't find item Base.NormalTire\"), and double tires, wheel chains, armor, tanks, trailer roof parts and the semi fuel tank no longer get a doubled suffix. Restores the battery charger rendering path and optional carrier bridge on B42.23.0 RC1, with B42.22.2 support. Defers chassis placement cursor setup until the native class is ready and removes an unused vehicle light import. 2.7.7 aligns the Java plugin version with the mod version.",
       "updated_at": "2026-12-05",
-      "uncompressed_size_bytes": 336329901,
-      "required_free_bytes": 1117706218,
+      "uncompressed_size_bytes": 336329897,
+      "required_free_bytes": 1117771224,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-projectfadedcar-2.7.5-rc1/ProjectFadedCar-v2.7.5.zip",
@@ -1223,6 +1235,12 @@
           "size_bytes": 64965,
           "sha256": "59eedbd12831a3d41971da5318b34ef35688cb26ce82d6cd31f58d04f3a95345",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-rc2-polish/ProjectFadedCar-v2.7.7-overlay.zip"
+        },
+        {
+          "zip_name": "ProjectFadedCar-v2.7.8-overlay.zip",
+          "size_bytes": 65010,
+          "sha256": "6f9850e9ee7029bfb50a5bb567e2d056c16ab0e44a69342b3a39c9e1f1ec4f0b",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/ProjectFadedCar-v2.7.8-overlay.zip"
         }
       ]
     },
@@ -1750,21 +1768,21 @@
       "id": "EchoesOfHumanity",
       "server_mod_id": "EchoesOfHumanity",
       "name": "Echoes of Humanity",
-      "version": "0.25.9",
+      "version": "0.25.10",
       "description": "Adds first-day encounters, outfit variants, and a revised 74-Z in the optional crossover. Echoes of Humanity supports Project Zomboid B42.22.2 and B42.23.0 RC1 with Faded Java Loader 0.6.12+ and the Bridge. 0.25.4 fixes an NPC voice initialization error that could repeatedly trigger the in-game error counter. 0.25.5 fixes stuck NPC shove and stomp animations, restores corpse outfits, removes stray starter bats, and adds rare nighttime visits from Smiley of Bone Orchard. Preserves campaign water service and optional crossover script selection on both game builds. 0.25.7 keeps the local player roster available to campaign and survivor systems with PZ Optimized on RC1. 0.25.9 declares the game build each optional Mixin variant belongs to, so variants for another build no longer report as skipped.",
       "updated_at": "2026-12-05",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "BOTH",
       "javaPluginId": "faded.echoesofhumanity",
-      "javaPluginVersion": "0.25.9",
+      "javaPluginVersion": "0.25.10",
       "javaPluginMode": "HYBRID",
-      "uncompressed_size_bytes": 508599759,
-      "required_free_bytes": 1872672108,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-rc2-polish/EchoesOfHumanity-v0.25.9.zip",
-      "zip_name": "EchoesOfHumanity-v0.25.9.zip",
-      "size_bytes": 318601678,
-      "sha256": "a1ad494be17005ef42146f132b2c059400d2ae4b95f1b76a4204a89fb5a53905"
+      "uncompressed_size_bytes": 508389665,
+      "required_free_bytes": 1872042878,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/EchoesOfHumanity-v0.25.10.zip",
+      "zip_name": "EchoesOfHumanity-v0.25.10.zip",
+      "size_bytes": 318392636,
+      "sha256": "a5786965972e6b4b8001b54351943f31b1d8034786c39bb54953d81cdbcdca04"
     },
     {
       "id": "TheYoungDiedToo",
@@ -2169,21 +2187,21 @@
       "id": "Deadflow",
       "server_mod_id": "Deadflow",
       "name": "Deadflow",
-      "version": "0.2.18",
+      "version": "0.2.19",
       "description": "Persistent population authority, hordes and terrain-aware migration. Reviewed Windows and Linux profiles for B42.22.2 and B42.23.0 RC1, including stock and PZ Optimized 0.4.7. Earlier reviewed profiles remain supported. Requires FJL 0.6.12 and its Bridge. 0.2.18 declares that the legacy-save hook belongs to B42.20 only, so it no longer reports as skipped on later builds.",
       "updated_at": "2026-12-05",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "BOTH",
       "javaPluginId": "deadflow.population",
-      "javaPluginVersion": "0.2.18",
+      "javaPluginVersion": "0.2.19",
       "javaPluginMode": "HYBRID",
-      "uncompressed_size_bytes": 2599108,
+      "uncompressed_size_bytes": 2599107,
       "required_free_bytes": 544657666,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-rc2-polish/Deadflow-v0.2.18.zip",
-      "zip_name": "Deadflow-v0.2.18.zip",
-      "size_bytes": 2588538,
-      "sha256": "bef146608908d4e2c3e621a03831a896eeea8c9f69da5f75f5d26f042afd6561"
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/Deadflow-v0.2.19.zip",
+      "zip_name": "Deadflow-v0.2.19.zip",
+      "size_bytes": 2588540,
+      "sha256": "5e16f8be024ce07c23855628b1780d6de2942b7dba2f195dc0c3f0234daf5f7c"
     },
     {
       "id": "SentryNet",
@@ -2333,16 +2351,16 @@
       "id": "PZOptimized",
       "server_mod_id": "PZOptimized",
       "name": "PZ Optimized",
-      "version": "0.4.9",
+      "version": "0.4.10",
       "description": "Performance assistance for the exact reviewed Build 42.22.2 and 42.23.0 RC1 jars. RC1 uses a reviewed optimization payload. Requires Faded Java Loader 0.6.12 or newer and its Bridge.",
-      "updated_at": "2026-12-04",
-      "uncompressed_size_bytes": 398542860,
-      "required_free_bytes": 1711028844,
+      "updated_at": "2026-12-05",
+      "uncompressed_size_bytes": 398543818,
+      "required_free_bytes": 1711130103,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.15",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.pzoptimized",
-      "javaPluginVersion": "0.4.9",
+      "javaPluginVersion": "0.4.10",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -2374,6 +2392,12 @@
           "zip_name": "PZOptimized-v0.4.9-overlay.zip",
           "size_bytes": 115842,
           "sha256": "506d8f350ed3ae6032cb39c35f2af97b942f07538e698b97989933af35009820"
+        },
+        {
+          "zip_name": "PZOptimized-v0.4.10-overlay.zip",
+          "size_bytes": 99343,
+          "sha256": "77005c76972a8f45afcc7eb9e164559967863e7fa94dc76110c2ba73242ebe4b",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/PZOptimized-v0.4.10-overlay.zip"
         }
       ]
     },
@@ -2381,17 +2405,17 @@
       "id": "LastReinsOfKnox",
       "server_mod_id": "LastReinsOfKnox",
       "name": "Last Reins of Knox",
-      "version": "0.4.6",
+      "version": "0.4.7",
       "description": "Eight horse varieties, native care and riding, three craftable horse-drawn carriages, persistent tack and cargo, and an optional NPC cooperation API. Project Zomboid 42.22.2; requires Faded's Java Loader 0.6.4 or later. Development alpha; see included testing scope. Supports B42.23.0 RC1 and B42.22.2 with FJL. Resolves the local action authority after startup. 0.4.6 aligns the Java plugin and Lua version labels with the mod version.",
       "updated_at": "2026-12-05",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.4",
       "javaEnvironment": "BOTH",
       "javaPluginId": "lastreins.knox.native",
-      "javaPluginVersion": "0.4.6",
+      "javaPluginVersion": "0.4.7",
       "javaPluginMode": "HYBRID",
-      "uncompressed_size_bytes": 109719570,
-      "required_free_bytes": 722442689,
+      "uncompressed_size_bytes": 109720308,
+      "required_free_bytes": 722510065,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-lastreinsofknox-0.4.4-rc1/LastReinsOfKnox-v0.4.4.zip",
@@ -2410,6 +2434,12 @@
           "size_bytes": 66589,
           "sha256": "bb23bafc013960848de4d89aa2885046f377b039be44016853db17b4f42db260",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-rc2-polish/LastReinsOfKnox-v0.4.6-overlay.zip"
+        },
+        {
+          "zip_name": "LastReinsOfKnox-v0.4.7-overlay.zip",
+          "size_bytes": 66638,
+          "sha256": "3cff86cc811f3e58dd269f6975f629ced82ec808b8e5c07ba6151cb94c53a9dd",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/LastReinsOfKnox-v0.4.7-overlay.zip"
         }
       ]
     },
