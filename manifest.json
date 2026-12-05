@@ -2447,16 +2447,16 @@
       "id": "FadedPerformanceEvolution",
       "server_mod_id": "FadedPerformanceEvolution",
       "name": "Faded Performance Evolution",
-      "version": "0.3.13",
-      "description": "Build 42.22.2 and 42.23.0 RC1 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.12 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner. 0.3.9 ports RC1 rendering and Lua caches with continued 42.22.2 support. 0.3.10 supports the audited PZ Optimized 0.4.7 overlay on RC1. Preserves FPE winter materials and Character Creator body rendering at the shared model draw call on B42.22.2 and B42.23.0 RC1. Restores middle-click camera switching and battle mouse look, reflows the settings window, and corrects 3D isometric wall cutaways and local vehicle occupant visibility. Restores the Lua controls omitted by the previous compatibility build.",
+      "version": "0.3.14",
+      "description": "Build 42.22.2 and 42.23.0 RC1 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.12 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner. 0.3.9 ports RC1 rendering and Lua caches with continued 42.22.2 support. 0.3.10 supports the audited PZ Optimized 0.4.7 overlay on RC1. Preserves FPE winter materials and Character Creator body rendering at the shared model draw call on B42.22.2 and B42.23.0 RC1. Restores middle-click camera switching and battle mouse look, reflows the settings window, and corrects 3D isometric wall cutaways and local vehicle occupant visibility. Restores the Lua controls omitted by the previous compatibility build. 0.3.14 repairs 2,162 untextured scene models and 783 alpha-cutout/wall-vine textures, overhauls 3D isometric cutaway and camera-to-player tree fading, adds true 3D placed world items, upgrades third/first-person aiming, movement, and native looting to match pzf3d, enables 96-tile distant tree impostors, and enforces forward line-of-sight chunk loading in third/first person.",
       "updated_at": "2026-12-05",
-      "uncompressed_size_bytes": 1815705800,
+      "uncompressed_size_bytes": 1830510345,
       "required_free_bytes": 6385363054,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.performance.evolution",
-      "javaPluginVersion": "0.3.13",
+      "javaPluginVersion": "0.3.14",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -2500,6 +2500,12 @@
           "size_bytes": 126144404,
           "sha256": "c0a236b298c8049a2c366923cd46d0e2db669d314203909ca584943270da4dda",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/FadedPerformanceEvolution-v0.3.13-overlay.zip"
+        },
+        {
+          "zip_name": "FadedPerformanceEvolution-v0.3.14-overlay.zip",
+          "size_bytes": 494876681,
+          "sha256": "4b5749653f0fdec7748754eedbf89a4adeb797ffe125956422df9cd296f683c1",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fpe-0.3.14-visual-camera-overhaul/FadedPerformanceEvolution-v0.3.14-overlay.zip"
         }
       ]
     },
