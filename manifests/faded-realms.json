@@ -133,16 +133,16 @@
       "id": "FadedPerformanceEvolution",
       "server_mod_id": "FadedPerformanceEvolution",
       "name": "Faded Performance Evolution",
-      "version": "0.3.12",
-      "description": "Build 42.22.2 and 42.23.0 RC1 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.12 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner. 0.3.9 ports RC1 rendering and Lua caches with continued 42.22.2 support. 0.3.10 supports the audited PZ Optimized 0.4.7 overlay on RC1. Preserves FPE winter materials and Character Creator body rendering at the shared model draw call on B42.22.2 and B42.23.0 RC1.",
-      "updated_at": "2026-12-04",
-      "uncompressed_size_bytes": 1815630401,
-      "required_free_bytes": 6259067852,
+      "version": "0.3.13",
+      "description": "Build 42.22.2 and 42.23.0 RC1 client visuals and performance. 0.3.6 lets players pick 3D Isometric or Vanilla Isometric in multiplayer when the host enables 3D views, and adds near-field 3D grass on OpenGL 4.3 clients. Includes the 0.3.5 server waterworks fix and Down Arrow wiper key. Requires Faded Java Loader 0.6.12 and Bridge. 0.3.7 softens the dirt-to-grass borders and builds large-distance terrain from the local stock map. The Windows x64 Diligent renderer and optional native libraries are packaged with the mod. 0.3.8 improves 3D isometric building cutaways and cursor aim, adds camera zoom, restores CSR sound indicators in third person, and loads nearby buildings sooner. 0.3.9 ports RC1 rendering and Lua caches with continued 42.22.2 support. 0.3.10 supports the audited PZ Optimized 0.4.7 overlay on RC1. Preserves FPE winter materials and Character Creator body rendering at the shared model draw call on B42.22.2 and B42.23.0 RC1. Restores middle-click camera switching and battle mouse look, reflows the settings window, and corrects 3D isometric wall cutaways and local vehicle occupant visibility.",
+      "updated_at": "2026-12-05",
+      "uncompressed_size_bytes": 1815701588,
+      "required_free_bytes": 6385350360,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.performance.evolution",
-      "javaPluginVersion": "0.3.12",
+      "javaPluginVersion": "0.3.13",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -180,6 +180,12 @@
           "sha256": "a6cea4f96fe2a6026b91a2c83faa9bf8586eee35d735c4cc24beef8a77f82bb5",
           "size_bytes": 125460854,
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-04-fpe-0.3.12-rc2/FadedPerformanceEvolution-v0.3.12-compat.zip"
+        },
+        {
+          "zip_name": "FadedPerformanceEvolution-v0.3.13-overlay.zip",
+          "size_bytes": 126140134,
+          "sha256": "0e7b162a0dd60801d5998e1eb2c5d4d7ec1f700e7588a013644a1cce1cea05ac",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/FadedPerformanceEvolution-v0.3.13-overlay.zip"
         }
       ]
     },
@@ -187,11 +193,11 @@
       "id": "CommonSenseRebornTest",
       "server_mod_id": "CommonSenseRebornTest",
       "name": "Common Sense Reborn (Test)",
-      "version": "2.1.12",
-      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints. 2.1.10 adds a Linux x64 build of the optional Rust runtime scheduler for dedicated servers. B42.23.0 RC1 uses the optional FJL companion for validated HideSense and login protection. Both features quietly step aside on RC1 without FJL. B42.22.2 retains its original paths.",
-      "uncompressed_size_bytes": 267050229,
-      "required_free_bytes": 1174803803,
-      "updated_at": "2026-12-04",
+      "version": "2.1.13",
+      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints. 2.1.10 adds a Linux x64 build of the optional Rust runtime scheduler for dedicated servers. B42.23.0 RC1 uses the optional FJL companion for validated HideSense and login protection. Both features quietly step aside on RC1 without FJL. B42.22.2 retains its original paths. Keeps the Farming & Fishing launcher integration compatible with the current workspace.",
+      "uncompressed_size_bytes": 267050288,
+      "required_free_bytes": 1174828828,
+      "updated_at": "2026-12-05",
       "requiresJavaLoader": false,
       "download_parts": [
         {
@@ -235,6 +241,12 @@
           "size_bytes": 175354,
           "sha256": "62f6b64d3c6c6c2c74da996d5e43d874f424cefb3446735a82a3f16e8a86b391",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-04-csr-2.1.6-2.1.12-rc2/CommonSenseRebornTest-v2.1.12-rc2-compat.zip"
+        },
+        {
+          "zip_name": "CommonSenseRebornTest-v2.1.13-overlay.zip",
+          "size_bytes": 24907,
+          "sha256": "071b286b08333afddf23e2a153cce14d55741a34df0f9dd824b2eb8770b761fd",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/CommonSenseRebornTest-v2.1.13-overlay.zip"
         }
       ]
     },
@@ -449,21 +461,31 @@
       "id": "LastReinsOfKnox",
       "server_mod_id": "LastReinsOfKnox",
       "name": "Last Reins of Knox",
-      "version": "0.4.4",
-      "description": "Eight horse varieties, native care and riding, three craftable horse-drawn carriages, persistent tack and cargo, and an optional NPC cooperation API. Project Zomboid 42.22.2; requires Faded's Java Loader 0.6.4 or later. Development alpha; see included testing scope. Supports B42.23.0 RC1 and B42.22.2 with FJL.",
-      "updated_at": "2026-12-02",
+      "version": "0.4.5",
+      "description": "Eight horse varieties, native care and riding, three craftable horse-drawn carriages, persistent tack and cargo, and an optional NPC cooperation API. Project Zomboid 42.22.2; requires Faded's Java Loader 0.6.4 or later. Development alpha; see included testing scope. Supports B42.23.0 RC1 and B42.22.2 with FJL. Resolves the local action authority after startup.",
+      "updated_at": "2026-12-05",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.4",
       "javaEnvironment": "BOTH",
       "javaPluginId": "lastreins.knox.native",
       "javaPluginVersion": "0.4.4",
       "javaPluginMode": "HYBRID",
-      "uncompressed_size_bytes": 109720253,
-      "required_free_bytes": 722373984,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-lastreinsofknox-0.4.4-rc1/LastReinsOfKnox-v0.4.4.zip",
-      "zip_name": "LastReinsOfKnox-v0.4.4.zip",
-      "size_bytes": 75782819,
-      "sha256": "afd48631d01532c41dd8e7084e3bdf9ef6be9b9335f8d150710bf69261008f60"
+      "uncompressed_size_bytes": 109720308,
+      "required_free_bytes": 722376893,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-lastreinsofknox-0.4.4-rc1/LastReinsOfKnox-v0.4.4.zip",
+          "zip_name": "LastReinsOfKnox-v0.4.4.zip",
+          "size_bytes": 75782819,
+          "sha256": "afd48631d01532c41dd8e7084e3bdf9ef6be9b9335f8d150710bf69261008f60"
+        },
+        {
+          "zip_name": "LastReinsOfKnox-v0.4.5-overlay.zip",
+          "size_bytes": 2799,
+          "sha256": "82bd260feef46070587f6ef1908212fc7abbfaf83a49446a5acd41d8b5f1a0bb",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/LastReinsOfKnox-v0.4.5-overlay.zip"
+        }
+      ]
     },
     {
       "id": "MPChronoController",
@@ -545,16 +567,26 @@
       "id": "BuildcraftReborn",
       "server_mod_id": "BuildcraftReborn",
       "name": "Buildcraft Reborn",
-      "version": "0.7.11",
-      "description": "Build 42.21 through 42.23.0 RC1 three-window Craft / Build / Projects workspace with fast virtual catalogs, full-width project dock, native basements, reconstruction, manufacturing, planning, sewing, home zones, CSR-safe repair ownership, automatic roofing and garage doors, Architect blueprint planning with structure templates, build drafts, door salvage and repair, bank vaults, and an admin world editor. No dependencies. Works with PZ Optimized. 0.7.9 adds Linux x64 builds of the optional Rust catalog classifier and ordering callbacks for dedicated servers. 0.7.10 restores the walkthrough preview and keeps both native catalog backends. Restores draft stroke input on B42.23.0 RC1 while continuing to use the legacy building event on B42.22.2.",
-      "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 55981711,
-      "required_free_bytes": 639990164,
+      "version": "0.7.12",
+      "description": "Build 42.21 through 42.23.0 RC1 three-window Craft / Build / Projects workspace with fast virtual catalogs, full-width project dock, native basements, reconstruction, manufacturing, planning, sewing, home zones, CSR-safe repair ownership, automatic roofing and garage doors, Architect blueprint planning with structure templates, build drafts, door salvage and repair, bank vaults, and an admin world editor. No dependencies. Works with PZ Optimized. 0.7.9 adds Linux x64 builds of the optional Rust catalog classifier and ordering callbacks for dedicated servers. 0.7.10 restores the walkthrough preview and keeps both native catalog backends. Restores draft stroke input on B42.23.0 RC1 while continuing to use the legacy building event on B42.22.2. Loads the current walk action and keeps dismantling XP within the supported game setting.",
+      "updated_at": "2026-12-05",
+      "uncompressed_size_bytes": 55981486,
+      "required_free_bytes": 639999079,
       "requiresJavaLoader": false,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-building-cursors/BuildcraftReborn-v0.7.11.zip",
-      "zip_name": "BuildcraftReborn-v0.7.11.zip",
-      "size_bytes": 47137541,
-      "sha256": "cae571a44a1cb1c40d85dd24cc48e1738b4b627d423440f50b70562c4ec2c17b"
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-building-cursors/BuildcraftReborn-v0.7.11.zip",
+          "zip_name": "BuildcraftReborn-v0.7.11.zip",
+          "size_bytes": 47137541,
+          "sha256": "cae571a44a1cb1c40d85dd24cc48e1738b4b627d423440f50b70562c4ec2c17b"
+        },
+        {
+          "zip_name": "BuildcraftReborn-v0.7.12-overlay.zip",
+          "size_bytes": 8915,
+          "sha256": "b3244a6fb0bbe4b29eb875e6b9eec7cc039cda672d552f8fb080fa6c23f0511f",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/BuildcraftReborn-v0.7.12-overlay.zip"
+        }
+      ]
     },
     {
       "id": "FadedOriginsOccupationsTraits",
@@ -799,15 +831,25 @@
       "id": "ProjectFadedCar",
       "server_mod_id": "ProjectFadedCar",
       "name": "Project Faded Car",
-      "version": "2.7.5",
-      "description": "Build 42.22 forklift cargo, carry, ladder and roof rack models with case-exact cross-platform asset paths. Tire rack tile page moved to file number 8175 so it no longer collides with Knox Reborn Lite. 2.7.4 fixes fleet vehicle part item types: semi truck front tires use the mechanic-type tire items (no more \"Couldn't find item Base.NormalTire\"), and double tires, wheel chains, armor, tanks, trailer roof parts and the semi fuel tank no longer get a doubled suffix. Restores the battery charger rendering path and optional carrier bridge on B42.23.0 RC1, with B42.22.2 support.",
-      "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 336329812,
-      "required_free_bytes": 1117634176,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-projectfadedcar-2.7.5-rc1/ProjectFadedCar-v2.7.5.zip",
-      "zip_name": "ProjectFadedCar-v2.7.5.zip",
-      "size_bytes": 244433452,
-      "sha256": "6b0f76b975ca672d32d5365d9f9a5601f17b0eff1322ff16fe22f3419d9befb7"
+      "version": "2.7.6",
+      "description": "Build 42.22 forklift cargo, carry, ladder and roof rack models with case-exact cross-platform asset paths. Tire rack tile page moved to file number 8175 so it no longer collides with Knox Reborn Lite. 2.7.4 fixes fleet vehicle part item types: semi truck front tires use the mechanic-type tire items (no more \"Couldn't find item Base.NormalTire\"), and double tires, wheel chains, armor, tanks, trailer roof parts and the semi fuel tank no longer get a doubled suffix. Restores the battery charger rendering path and optional carrier bridge on B42.23.0 RC1, with B42.22.2 support. Defers chassis placement cursor setup until the native class is ready and removes an unused vehicle light import.",
+      "updated_at": "2026-12-05",
+      "uncompressed_size_bytes": 336329886,
+      "required_free_bytes": 1117641312,
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-projectfadedcar-2.7.5-rc1/ProjectFadedCar-v2.7.5.zip",
+          "zip_name": "ProjectFadedCar-v2.7.5.zip",
+          "size_bytes": 244433452,
+          "sha256": "6b0f76b975ca672d32d5365d9f9a5601f17b0eff1322ff16fe22f3419d9befb7"
+        },
+        {
+          "zip_name": "ProjectFadedCar-v2.7.6-overlay.zip",
+          "size_bytes": 6988,
+          "sha256": "7f753be813c5067fa2af42207a0a6087172fb19456d49c47c5e0073e84fe1a90",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/ProjectFadedCar-v2.7.6-overlay.zip"
+        }
+      ]
     },
     {
       "id": "ModernEVs",
@@ -927,11 +969,11 @@
       "id": "FadedFarmingFishingReborn",
       "server_mod_id": "FadedFarmingFishingReborn",
       "name": "Faded Farming & Fishing Reborn",
-      "version": "0.4.5-b42.22",
-      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
-      "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 355784596,
-      "required_free_bytes": 1103652575,
+      "version": "0.4.6-b42.22",
+      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux. Loads the client inventory transfer action when unloading a cart.",
+      "updated_at": "2026-12-05",
+      "uncompressed_size_bytes": 355784690,
+      "required_free_bytes": 1103655666,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-28-fffr-0.4.4-b42.22/FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
@@ -944,6 +986,12 @@
           "zip_name": "FadedFarmingFishingReborn-v0.4.5-b42.22-compatibility.zip",
           "size_bytes": 2402,
           "sha256": "36db81d8afaf720c3706d772596c967ab8c9c582daca774831ea74689f8fd8fd"
+        },
+        {
+          "zip_name": "FadedFarmingFishingReborn-v0.4.6-b42.22-overlay.zip",
+          "size_bytes": 2903,
+          "sha256": "35033736356e6849b9c8eea5790b0d974f578e1106275bc4266db613297953e8",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/FadedFarmingFishingReborn-v0.4.6-b42.22-overlay.zip"
         }
       ]
     },
