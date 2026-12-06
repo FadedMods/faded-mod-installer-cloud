@@ -365,21 +365,21 @@
       "id": "Deadflow",
       "server_mod_id": "Deadflow",
       "name": "Deadflow",
-      "version": "0.2.19",
-      "description": "Persistent population authority, hordes and terrain-aware migration. Reviewed Windows and Linux profiles for B42.22.2 and B42.23.0 RC1, including stock and PZ Optimized 0.4.7. Earlier reviewed profiles remain supported. Requires FJL 0.6.12 and its Bridge. 0.2.18 declares that the legacy-save hook belongs to B42.20 only, so it no longer reports as skipped on later builds.",
-      "updated_at": "2026-12-05",
+      "version": "0.2.20",
+      "description": "Persistent population authority, hordes and terrain-aware migration. Reviewed Windows and Linux profiles for B42.22.2 and B42.23.0 RC1, including stock and PZ Optimized 0.4.7. Earlier reviewed profiles remain supported. Requires FJL 0.6.12 and its Bridge. 0.2.18 declares that the legacy-save hook belongs to B42.20 only, so it no longer reports as skipped on later builds. 0.2.20 lets the saved zombie snapshot restore across game world-version changes (migrating it, or re-seeding a zombie whose snapshot cannot load), so saved zombies come back after the move to B42.23.0 RC2.",
+      "updated_at": "2026-12-06",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "BOTH",
       "javaPluginId": "deadflow.population",
-      "javaPluginVersion": "0.2.19",
+      "javaPluginVersion": "0.2.20",
       "javaPluginMode": "HYBRID",
-      "uncompressed_size_bytes": 2599107,
-      "required_free_bytes": 544657666,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/Deadflow-v0.2.19.zip",
-      "zip_name": "Deadflow-v0.2.19.zip",
-      "size_bytes": 2588540,
-      "sha256": "5e16f8be024ce07c23855628b1780d6de2942b7dba2f195dc0c3f0234daf5f7c"
+      "uncompressed_size_bytes": 2599726,
+      "required_free_bytes": 544659490,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-deadflow-fam-fffr/Deadflow-v0.2.20.zip",
+      "zip_name": "Deadflow-v0.2.20.zip",
+      "size_bytes": 2589126,
+      "sha256": "f895e2cbed5502244ca1324ff3c409d50dde3c430e29d0146c809dc9907a8262"
     },
     {
       "id": "CSR_ClearviewGPS",
@@ -1079,11 +1079,11 @@
       "id": "FadedAdvancedMedical",
       "server_mod_id": "FadedAdvancedMedical",
       "name": "Faded's Advanced Medical",
-      "version": "2.3.1",
-      "description": "FAM 2.3.0 for Build 42.20.2+: timestamped medication coverage, compression and immobilization care, wound visuals, expanded arm prosthetics, and a polished three-sided triage workspace with reduced background work. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
-      "updated_at": "2026-12-02",
-      "uncompressed_size_bytes": 140126455,
-      "required_free_bytes": 755179745,
+      "version": "2.3.2",
+      "description": "FAM 2.3.0 for Build 42.20.2+: timestamped medication coverage, compression and immobilization care, wound visuals, expanded arm prosthetics, and a polished three-sided triage workspace with reduced background work. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux. 2.3.2 stops the bandage and medication hooks from calling client-only checks on the dedicated server, so clicking a moodle to treat a wound works again on B42.23.0 RC2.",
+      "updated_at": "2026-12-06",
+      "uncompressed_size_bytes": 140127761,
+      "required_free_bytes": 755241123,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-20-fam-2.3.0-medical/FadedAdvancedMedical-v2.3.0.zip",
@@ -1096,6 +1096,12 @@
           "zip_name": "FadedAdvancedMedical-v2.3.1-compatibility.zip",
           "size_bytes": 68975,
           "sha256": "66328f535d556652d3351afe303ac3894211359bd8fd493cb649955630509d91"
+        },
+        {
+          "zip_name": "FadedAdvancedMedical-v2.3.2-overlay.zip",
+          "size_bytes": 60072,
+          "sha256": "507e085e675aca7626ebd15aeabd38197120592d79545f559475d2a3d84bfafe",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-deadflow-fam-fffr/FadedAdvancedMedical-v2.3.2-overlay.zip"
         }
       ]
     },
@@ -1103,11 +1109,11 @@
       "id": "FadedFarmingFishingReborn",
       "server_mod_id": "FadedFarmingFishingReborn",
       "name": "Faded Farming & Fishing Reborn",
-      "version": "0.4.7-b42.22",
-      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux. Loads the client inventory transfer action when unloading a cart. 0.4.7 fixes the F700 water and vacuum trucks and the M50 water truck, whose models and side container items were not found.",
+      "version": "0.4.8-b42.22",
+      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux. Loads the client inventory transfer action when unloading a cart. 0.4.7 fixes the F700 water and vacuum trucks and the M50 water truck, whose models and side container items were not found. 0.4.8 fixes the fishing spear check that threw an error on every world right-click on B42.23.0 RC2.",
       "updated_at": "2026-12-06",
-      "uncompressed_size_bytes": 355784765,
-      "required_free_bytes": 1103662604,
+      "uncompressed_size_bytes": 355786026,
+      "required_free_bytes": 1103670188,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-28-fffr-0.4.4-b42.22/FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
@@ -1132,6 +1138,12 @@
           "size_bytes": 6863,
           "sha256": "6edc38705b5dead5a5fcc59427de02b77ad3028e135d62c9b1ebbd3c593904c4",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-vehicle-fixes/FadedFarmingFishingReborn-v0.4.7-b42.22-overlay.zip"
+        },
+        {
+          "zip_name": "FadedFarmingFishingReborn-v0.4.8-b42.22-overlay.zip",
+          "size_bytes": 6417,
+          "sha256": "d2cfe645f9328c2b0d4e011da22fc4e088dff167c71ad160c42324cde4465971",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-deadflow-fam-fffr/FadedFarmingFishingReborn-v0.4.8-b42.22-overlay.zip"
         }
       ]
     },
