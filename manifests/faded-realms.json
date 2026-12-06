@@ -931,11 +931,11 @@
       "id": "ProjectFadedCar",
       "server_mod_id": "ProjectFadedCar",
       "name": "Project Faded Car",
-      "version": "2.7.8",
-      "description": "Build 42.22 forklift cargo, carry, ladder and roof rack models with case-exact cross-platform asset paths. Tire rack tile page moved to file number 8175 so it no longer collides with Knox Reborn Lite. 2.7.4 fixes fleet vehicle part item types: semi truck front tires use the mechanic-type tire items (no more \"Couldn't find item Base.NormalTire\"), and double tires, wheel chains, armor, tanks, trailer roof parts and the semi fuel tank no longer get a doubled suffix. Restores the battery charger rendering path and optional carrier bridge on B42.23.0 RC1, with B42.22.2 support. Defers chassis placement cursor setup until the native class is ready and removes an unused vehicle light import. 2.7.7 aligns the Java plugin version with the mod version.",
-      "updated_at": "2026-12-05",
-      "uncompressed_size_bytes": 336329897,
-      "required_free_bytes": 1117771224,
+      "version": "2.7.9",
+      "description": "Build 42.22 forklift cargo, carry, ladder and roof rack models with case-exact cross-platform asset paths. Tire rack tile page moved to file number 8175 so it no longer collides with Knox Reborn Lite. 2.7.4 fixes fleet vehicle part item types: semi truck front tires use the mechanic-type tire items (no more \"Couldn't find item Base.NormalTire\"), and double tires, wheel chains, armor, tanks, trailer roof parts and the semi fuel tank no longer get a doubled suffix. Restores the battery charger rendering path and optional carrier bridge on B42.23.0 RC1, with B42.22.2 support. Defers chassis placement cursor setup until the native class is ready and removes an unused vehicle light import. 2.7.7 aligns the Java plugin version with the mod version. 2.7.9 fixes a client crash when driving the Rhino, Wrecker tow truck and semi trucks: their engine RPM tables are now found through the ProjectFadedCar module name.",
+      "updated_at": "2026-12-06",
+      "uncompressed_size_bytes": 336329945,
+      "required_free_bytes": 1117778548,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-projectfadedcar-2.7.5-rc1/ProjectFadedCar-v2.7.5.zip",
@@ -960,6 +960,12 @@
           "size_bytes": 65010,
           "sha256": "6f9850e9ee7029bfb50a5bb567e2d056c16ab0e44a69342b3a39c9e1f1ec4f0b",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/ProjectFadedCar-v2.7.8-overlay.zip"
+        },
+        {
+          "zip_name": "ProjectFadedCar-v2.7.9-overlay.zip",
+          "size_bytes": 7276,
+          "sha256": "1ad3e496fffcf132228b3454e01e56f8aa640669cc5c392344d0c3cd48412cf6",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-vehicle-fixes/ProjectFadedCar-v2.7.9-overlay.zip"
         }
       ]
     },
@@ -1091,11 +1097,11 @@
       "id": "FadedFarmingFishingReborn",
       "server_mod_id": "FadedFarmingFishingReborn",
       "name": "Faded Farming & Fishing Reborn",
-      "version": "0.4.6-b42.22",
-      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux. Loads the client inventory transfer action when unloading a cart.",
-      "updated_at": "2026-12-05",
-      "uncompressed_size_bytes": 355784690,
-      "required_free_bytes": 1103655666,
+      "version": "0.4.7-b42.22",
+      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux. Loads the client inventory transfer action when unloading a cart. 0.4.7 fixes the F700 water and vacuum trucks and the M50 water truck, whose models and side container items were not found.",
+      "updated_at": "2026-12-06",
+      "uncompressed_size_bytes": 355784765,
+      "required_free_bytes": 1103662604,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-28-fffr-0.4.4-b42.22/FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
@@ -1114,6 +1120,12 @@
           "size_bytes": 2903,
           "sha256": "35033736356e6849b9c8eea5790b0d974f578e1106275bc4266db613297953e8",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/FadedFarmingFishingReborn-v0.4.6-b42.22-overlay.zip"
+        },
+        {
+          "zip_name": "FadedFarmingFishingReborn-v0.4.7-b42.22-overlay.zip",
+          "size_bytes": 6863,
+          "sha256": "6edc38705b5dead5a5fcc59427de02b77ad3028e135d62c9b1ebbd3c593904c4",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-vehicle-fixes/FadedFarmingFishingReborn-v0.4.7-b42.22-overlay.zip"
         }
       ]
     },
