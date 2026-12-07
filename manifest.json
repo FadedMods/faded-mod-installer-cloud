@@ -944,16 +944,16 @@
       "id": "FadedsWeaponPack",
       "server_mod_id": "FadedsWeaponPack",
       "name": "Faded's Weapon Pack",
-      "version": "42.23.0.20261207.1",
-      "description": "Faded's Weapon Pack for Project Zomboid B42.22.2 and B42.23.0 RC2. Firearms, archery, weapon inspection, attachments and ammunition manufacturing. Fixes a held-model rendering conflict with Faded Performance Evolution that prevented startup.",
+      "version": "42.23.0.20261207.2",
+      "description": "Faded's Weapon Pack for Project Zomboid B42.22.2 and B42.23.0 RC2. Firearms, archery, weapon inspection, attachments and ammunition manufacturing. Fixes held-model and tracer rendering conflicts with Faded Performance Evolution that prevented startup.",
       "updated_at": "2026-12-07",
-      "uncompressed_size_bytes": 1765022767,
-      "required_free_bytes": 3526264984,
+      "uncompressed_size_bytes": 1765022739,
+      "required_free_bytes": 3526264908,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.10",
       "javaEnvironment": "BOTH",
       "javaPluginId": "faded.weaponpack.runtime",
-      "javaPluginVersion": "1.0.2",
+      "javaPluginVersion": "1.0.3",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -969,10 +969,10 @@
           "sha256": "ff0070617bade63d4a1b42f3bb453f312f7b61b28afdfb439c4fcd093f8dd8ea"
         },
         {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-07-fwp-held-render/FadedsWeaponPack-v42.23.0.20261207.1.zip",
-          "zip_name": "FadedsWeaponPack-v42.23.0.20261207.1.zip",
-          "size_bytes": 1617667,
-          "sha256": "e2a0e5d8a5d59e3e5c35481f2e3b8caedb9fb79906bb9c5c6cb14d7b6c4012e6"
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-07-fwp-render-compat/FadedsWeaponPack-v42.23.0.20261207.2.zip",
+          "zip_name": "FadedsWeaponPack-v42.23.0.20261207.2.zip",
+          "size_bytes": 1617619,
+          "sha256": "6f6326156ed36f9dde135a805ccdc732c3a266f7272e171f514e08916eaa56d9"
         }
       ]
     },
