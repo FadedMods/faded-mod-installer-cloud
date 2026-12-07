@@ -2403,16 +2403,16 @@
       "id": "PZOptimized",
       "server_mod_id": "PZOptimized",
       "name": "PZ Optimized",
-      "version": "0.4.10",
-      "description": "Performance assistance for the exact reviewed Build 42.22.2 and 42.23.0 RC1 jars. RC1 uses a reviewed optimization payload. Requires Faded Java Loader 0.6.12 or newer and its Bridge.",
-      "updated_at": "2026-12-05",
-      "uncompressed_size_bytes": 398543818,
-      "required_free_bytes": 1711130103,
+      "version": "0.4.11",
+      "description": "Performance optimizations for the exact reviewed Build 42.22.2 and 42.23.0 RC2 game jars. Fixes repeated restart prompts when launcher tuning is enabled. Requires Faded Java Loader 0.6.15 or newer and its Bridge.",
+      "updated_at": "2026-12-07",
+      "uncompressed_size_bytes": 398544071,
+      "required_free_bytes": 1711229954,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.15",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.pzoptimized",
-      "javaPluginVersion": "0.4.10",
+      "javaPluginVersion": "0.4.11",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -2450,6 +2450,12 @@
           "size_bytes": 99343,
           "sha256": "77005c76972a8f45afcc7eb9e164559967863e7fa94dc76110c2ba73242ebe4b",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-fr-dual-build-repairs/PZOptimized-v0.4.10-overlay.zip"
+        },
+        {
+          "zip_name": "PZOptimized-v0.4.11-overlay.zip",
+          "sha256": "268e8cf21aa257ffc2e0a10f9494d313c67541c834efc3a2ceedc73c4d59eef6",
+          "size_bytes": 99598,
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-07-pzoptimized-0.4.11/PZOptimized-v0.4.11-overlay.zip"
         }
       ]
     },
