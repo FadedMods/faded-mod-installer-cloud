@@ -1,53 +1,53 @@
 {
   "schema_version": 1,
   "app_name": "Faded Local Mod Installer",
-  "version": "0.3.32",
-  "published_at": "2026-11-25T04:31:13.300832+00:00",
+  "version": "0.3.33",
+  "published_at": "2026-12-07T03:25:04.595695+00:00",
   "source_repo": "https://github.com/FadedMods/faded-local-mod-installer",
-  "release_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/tag/faded-local-mod-installer-0.3.32",
-  "notes": "Adds ZombieBuddy-compatible community mods. ZombieBuddy Java mods from the Faded Mod Registry now install and run through FJL 0.6.4 or newer without ZombieBuddy installed.",
+  "release_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/tag/faded-local-mod-installer-0.3.33",
+  "notes": "Faded Performance Evolution installs and updates again. Its update parts that start at 42/ are now placed inside the mod folder instead of failing with Multiple mod.info files.",
   "assets": {
     "windows": {
-      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.32/FadedLocalModInstaller-0.3.32-windows.zip",
-      "file_name": "FadedLocalModInstaller-0.3.32-windows.zip",
-      "sha256": "14141d8d5078d0c135b1d55bf25cf78ba3de3bf598c58627af7091c654e37c7f",
-      "size_bytes": 116852383
+      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.33/FadedLocalModInstaller-0.3.33-windows.zip",
+      "file_name": "FadedLocalModInstaller-0.3.33-windows.zip",
+      "sha256": "5d2ec222f8b0683e3c165175f14a926d0a5a9b1b496f49cd982d650f58c23b52",
+      "size_bytes": 117006879
     },
     "windows-multilingual": {
-      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.32/FadedLocalModInstaller-0.3.32-windows-multilingual.zip",
-      "file_name": "FadedLocalModInstaller-0.3.32-windows-multilingual.zip",
-      "sha256": "146368e326da1aad5b741f0d075415b2af88748433bcc04f9936c19869de1564",
-      "size_bytes": 116850943
+      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.33/FadedLocalModInstaller-0.3.33-windows-multilingual.zip",
+      "file_name": "FadedLocalModInstaller-0.3.33-windows-multilingual.zip",
+      "sha256": "88ef62f8c036c0db5bc93f452f2cc88e4dcaf8a2e1593a1232db51bd1029f648",
+      "size_bytes": 117006138
     },
     "linux-standard": {
-      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.32/FadedLocalModInstaller-0.3.32-linux-standard-x86_64.tar.gz",
-      "file_name": "FadedLocalModInstaller-0.3.32-linux-standard-x86_64.tar.gz",
-      "sha256": "a9c74fa85f9118d4de990121933d8bb14dc7454e74d652e118b10d3de3354723",
-      "size_bytes": 451466117
+      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.33/FadedLocalModInstaller-0.3.33-linux-standard-x86_64.tar.gz",
+      "file_name": "FadedLocalModInstaller-0.3.33-linux-standard-x86_64.tar.gz",
+      "sha256": "d2fa7fd6bfcf40a822a4b4af06b9b123112395eeeb7cc11af0270607bc8d180d",
+      "size_bytes": 451630558
     },
     "linux-steamdeck": {
-      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.32/FadedLocalModInstaller-0.3.32-linux-x86_64.tar.gz",
-      "file_name": "FadedLocalModInstaller-0.3.32-linux-x86_64.tar.gz",
-      "sha256": "cff35f38654463a3e7afbf43b28f501d18964bfd0f187711d53a61f5e4d196ec",
-      "size_bytes": 363389351
+      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.33/FadedLocalModInstaller-0.3.33-linux-x86_64.tar.gz",
+      "file_name": "FadedLocalModInstaller-0.3.33-linux-x86_64.tar.gz",
+      "sha256": "36a6a102f7fa55914edce9809ff2cf44bd422a2ff081853b9f9fd12a4c2322de",
+      "size_bytes": 363558974
     },
     "macos-arm64": {
-      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.32/FadedLocalModInstaller-0.3.32-macos-arm64.zip",
-      "file_name": "FadedLocalModInstaller-0.3.32-macos-arm64.zip",
-      "sha256": "53918e4eb8a4446d48ab4fad7336cc35a7b2d53da9d39ae860ea3e5ebd98161f",
-      "size_bytes": 106631449
+      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.33/FadedLocalModInstaller-0.3.33-macos-arm64.zip",
+      "file_name": "FadedLocalModInstaller-0.3.33-macos-arm64.zip",
+      "sha256": "466a394ba32c4486cbcf24d2773414f7fdb0da566b7ee62c2810e57a42025d8d",
+      "size_bytes": 106621630
     },
     "macos-x86_64": {
-      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.32/FadedLocalModInstaller-0.3.32-macos-x86_64.zip",
-      "file_name": "FadedLocalModInstaller-0.3.32-macos-x86_64.zip",
-      "sha256": "017a676aa729bbcfeac126c9e9775ed9037b935abc77f4fdef98948812f9274a",
-      "size_bytes": 110085193
+      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.33/FadedLocalModInstaller-0.3.33-macos-x86_64.zip",
+      "file_name": "FadedLocalModInstaller-0.3.33-macos-x86_64.zip",
+      "sha256": "f367f02e2a50b4531480eb1b6935306457b0b7d0435aebd728bf55d99df9897f",
+      "size_bytes": 110072471
     },
     "macos": {
-      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.32/FadedLocalModInstaller-0.3.32-macos-arm64.zip",
-      "file_name": "FadedLocalModInstaller-0.3.32-macos-arm64.zip",
-      "sha256": "53918e4eb8a4446d48ab4fad7336cc35a7b2d53da9d39ae860ea3e5ebd98161f",
-      "size_bytes": 106631449
+      "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/faded-local-mod-installer-0.3.33/FadedLocalModInstaller-0.3.33-macos-arm64.zip",
+      "file_name": "FadedLocalModInstaller-0.3.33-macos-arm64.zip",
+      "sha256": "466a394ba32c4486cbcf24d2773414f7fdb0da566b7ee62c2810e57a42025d8d",
+      "size_bytes": 106621630
     }
   }
 }
