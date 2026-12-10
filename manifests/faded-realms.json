@@ -85,16 +85,16 @@
       "id": "PZOptimized",
       "server_mod_id": "PZOptimized",
       "name": "PZ Optimized",
-      "version": "0.4.13",
-      "description": "Performance optimizations for the exact reviewed Build 42.22.2 and 42.23.0 RC1/RC2/RC3 (b8cff4ac49) game jars, with the audited RC3 payload. 0.4.13 fixes the signed-build restart loop: launcher repair no longer strips payload-owned GC, JIT and AOT launcher entries or demands a restart when the overrides already load. Requires Faded Java Loader 0.6.15 or newer and its Bridge.",
-      "updated_at": "2026-12-09",
-      "uncompressed_size_bytes": 462544062,
-      "required_free_bytes": 1850276204,
+      "version": "0.4.14",
+      "description": "Performance optimizations for the exact reviewed Build 42.22.2 and 42.23.0 RC1 through RC4 game jars. Adds the audited RC4 payload for revision 07fd1381b1. Requires Faded Java Loader 0.6.15 or newer and its Bridge.",
+      "updated_at": "2026-12-10",
+      "uncompressed_size_bytes": 530590040,
+      "required_free_bytes": 1978822455,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.15",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.pzoptimized",
-      "javaPluginVersion": "0.4.13",
+      "javaPluginVersion": "0.4.14",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -150,6 +150,12 @@
           "sha256": "1411f3c38050ae1f20c24280408fe3a299e3282ef48729d939d1bb5b872e6fda",
           "size_bytes": 99929,
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-09-pzo-0.4.13-fpe-0.3.30-restart-fix/PZOptimized-v0.4.13-overlay.zip"
+        },
+        {
+          "zip_name": "PZOptimized-v0.4.14-overlay.zip",
+          "sha256": "64ccab1b323a699f00f9208c62c8aab953e65ee9105d69c4874df5756cd36e24",
+          "size_bytes": 62523217,
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-10-pzoptimized-0.4.14-rc4/PZOptimized-v0.4.14-overlay.zip"
         }
       ]
     },
