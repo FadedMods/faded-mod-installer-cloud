@@ -307,8 +307,8 @@
       "id": "CommonSenseRebornTest",
       "server_mod_id": "CommonSenseRebornTest",
       "name": "Common Sense Reborn (Test)",
-      "version": "2.1.16",
-      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints. 2.1.10 adds a Linux x64 build of the optional Rust runtime scheduler for dedicated servers. B42.23.0 RC1 uses the optional FJL companion for validated HideSense and login protection. Both features quietly step aside on RC1 without FJL. B42.22.2 retains its original paths. Keeps the Farming & Fishing launcher integration compatible with the current workspace. 2.1.14 aligns the Hybrid, Nearby, Apartments and Concealment plugin versions with the mod version. 2.1.16 admits exact Build 42.23.0 RC3 (b8cff4ac49) across all four optional Java companions (Apartments, Concealment, Hybrid, Nearby).",
+      "version": "2.1.17",
+      "description": "CSR Test 2.1.6: Fix debug/admin item-list protection loading before the vanilla viewer on B42.21/42.22. Existing features and optional Java bridges retained. 2.1.7 gives the hidden over-the-shoulder VisionBoost items their body location so they cannot throw tooltip errors. Dirt footprints use solid black art. Blood keeps its original red artwork. 2.1.9 includes the reviewed armor, Hang On and scar updates and the optional Windows x64 runtime scheduler. It carries forward the black dirt and red blood footprints. 2.1.10 adds a Linux x64 build of the optional Rust runtime scheduler for dedicated servers. B42.23.0 RC1 uses the optional FJL companion for validated HideSense and login protection. Both features quietly step aside on RC1 without FJL. B42.22.2 retains its original paths. Keeps the Farming & Fishing launcher integration compatible with the current workspace. 2.1.14 aligns the Hybrid, Nearby, Apartments and Concealment plugin versions with the mod version. 2.1.16 admits exact Build 42.23.0 RC3 (b8cff4ac49) across all four optional Java companions (Apartments, Concealment, Hybrid, Nearby). 2.1.17 fixes B42.23.0-RC3 SandboxOptions.loadGameFile SecurityException on MainScreen and in CSR Settings.",
       "uncompressed_size_bytes": 267022123,
       "required_free_bytes": 1175095392,
       "updated_at": "2026-12-09",
@@ -379,6 +379,12 @@
           "size_bytes": 147649,
           "sha256": "49dd0062ac9324b3e3bd595b5360d90fe37f3104930071da90f5bc6089167a71",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-09-csr-test-2.1.16-rc3/CommonSenseRebornTest-v2.1.16-overlay.zip"
+        },
+        {
+          "zip_name": "CommonSenseRebornTest-v2.1.17-overlay.zip",
+          "size_bytes": 13572,
+          "sha256": "15d57f0a78a37696958bf52402353820d552c72fcd692d3a61bc82b3cddd860b",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-09-csr-2.1.8-2.1.17-sandbox-fix/CommonSenseRebornTest-v2.1.17-overlay.zip"
         }
       ]
     },
