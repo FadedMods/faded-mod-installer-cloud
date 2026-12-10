@@ -1367,11 +1367,11 @@
       "id": "LifestyleHobbies",
       "server_mod_id": "LifestyleHobbies",
       "name": "Faded's Lifestyle: Hobbies (All-in-One B42.20)",
-      "version": "0.4.0-allinone.17",
-      "description": "Preserve all original crafting return values and qualify the custom chainsaw held model. Restores the optional moodle acceleration on Build 42.23.0 RC1 and keeps B42.22.2. UI placement and note exclusions support scoped storage. allinone.17 keeps the world right-click menu building when another mod's failed Java call leaves the Lua call stack in a bad state (Cannot assign field callFrame), by retrying the inventory search once.",
-      "uncompressed_size_bytes": 2402767799,
-      "required_free_bytes": 5109290784,
-      "updated_at": "2026-12-06",
+      "version": "0.4.0-allinone.18",
+      "description": "Preserve all original crafting return values and qualify the custom chainsaw held model. Restores the optional moodle acceleration on Build 42.23.0 RC1 and keeps B42.22.2. UI placement and note exclusions support scoped storage. allinone.17 keeps the world right-click menu building when another mod's failed Java call leaves the Lua call stack in a bad state (Cannot assign field callFrame), by retrying the inventory search once. allinone.18 fixes Build 42.23.0-RC3 SecurityException (SandboxOptions.loadGameFile is not available to mods) on the main menu by initializing Lifestyle's main screen bubbles lazily on MainScreen:update instead of wrapping MainScreen:instantiate.",
+      "uncompressed_size_bytes": 2402767966,
+      "required_free_bytes": 5109296341,
+      "updated_at": "2026-12-09",
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-04-mp-lifestyle/LifestyleHobbies-v0.4.0-allinone.14-part1.zip",
@@ -1402,6 +1402,12 @@
           "size_bytes": 22672,
           "sha256": "14e5d50f981e86e0abad8dc068fbe1be105a263863d97ffba48bcd47c28d2e75",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-lifestyle-0.4.0-allinone.17/LifestyleHobbies-v0.4.0-allinone.17-overlay.zip"
+        },
+        {
+          "zip_name": "LifestyleHobbies-v0.4.0-allinone.18-overlay.zip",
+          "size_bytes": 5390,
+          "sha256": "48ff7b9a99f81647400013d4267b6737ca3c954ff70e9286fb1196c8092849ad",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-09-lifestyle-0.4.0-allinone.18/LifestyleHobbies-v0.4.0-allinone.18-overlay.zip"
         }
       ]
     },
