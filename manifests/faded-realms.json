@@ -876,17 +876,17 @@
       "id": "FadedsTheHive",
       "server_mod_id": "FadedsTheHive",
       "name": "Faded's The Hive",
-      "version": "2.3.14",
-      "description": "Server-authoritative zombie ecology with hunts, Living Ladder structures and controlled population recovery. The Java accelerator remains optional. 2.3.14 adds the public Living Ladder membership predicate and the Deadflow integration contract (Lua 2.3.5), plus Java zombie-update batching. No save migration.",
-      "updated_at": "2026-12-09",
-      "uncompressed_size_bytes": 8167755,
-      "required_free_bytes": 551536338,
+      "version": "2.3.15",
+      "description": "Server-authoritative zombie ecology with hunts, Living Ladder structures and controlled population recovery. The Java accelerator remains optional. 2.3.15 lets the optional Java ecology accelerator (plugin 1.0.7) and its Lua bridge load on Build 42.23.0, audited against RC4 (07fd1381b1), while 42.20.2 through 42.22.2 keep working. The accelerator is otherwise unchanged (ecology bridge only; the zombie-update batch hook is not shipped). 2.3.14 added the public Living Ladder membership predicate and the Deadflow integration contract (Lua 2.3.5, unchanged). No save migration.",
+      "updated_at": "2026-12-10",
+      "uncompressed_size_bytes": 8171686,
+      "required_free_bytes": 551537961,
       "download_parts": [
         {
-          "zip_name": "FadedsTheHive-v2.3.14.zip",
-          "size_bytes": 6497671,
-          "sha256": "13e13de28c1b367aedf2749cc2ddb2bafbd1531f64bf429d9ba3f322c4ddab31",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-09-fadedsthehive-2.3.14/FadedsTheHive-v2.3.14.zip"
+          "zip_name": "FadedsTheHive-v2.3.15.zip",
+          "size_bytes": 6495363,
+          "sha256": "72b31158d9e1dbf3b7cc4de5b5bce15bedf7122dace605ba4d362dc6b46cae86",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-10-fadedsthehive-2.3.15/FadedsTheHive-v2.3.15.zip"
         }
       ]
     },
