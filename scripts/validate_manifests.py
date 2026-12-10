@@ -90,6 +90,7 @@ SYNCHRONIZED_RELEASE_IDS = (
     "NeverSurviveAlone",
     "BuckShotRoulette",
     "FadedJavaLoaderBridge",
+    "PZOptimized",
 )
 SHARED_RELEASE_FIELDS = (
     "version",
