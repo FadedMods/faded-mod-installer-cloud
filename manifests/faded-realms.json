@@ -447,11 +447,11 @@
       "javaPluginVersion": "0.2.22",
       "javaPluginMode": "HYBRID",
       "uncompressed_size_bytes": 2600290,
-      "required_free_bytes": 544660180,
+      "required_free_bytes": 544659748,
       "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-09-deadflow-0.2.22-hive-2.3/Deadflow-v0.2.22.zip",
       "zip_name": "Deadflow-v0.2.22.zip",
-      "size_bytes": 2589898,
-      "sha256": "a0b4c6d077abc420a68e6e41ba53f4c0fb156dc7ff8c6cf6f702a942a07f5936"
+      "size_bytes": 2589466,
+      "sha256": "cc53288b1f9cba4a8647390409695e077b6c81c4e73a27209ab5e880fa3b5d96"
     },
     {
       "id": "CSR_ClearviewGPS",
