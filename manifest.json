@@ -596,43 +596,15 @@
       "id": "FadedFarmingFishingReborn",
       "server_mod_id": "FadedFarmingFishingReborn",
       "name": "Faded Farming & Fishing Reborn",
-      "version": "0.4.8-b42.22",
-      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux. Loads the client inventory transfer action when unloading a cart. 0.4.7 fixes the F700 water and vacuum trucks and the M50 water truck, whose models and side container items were not found. 0.4.8 fixes the fishing spear check that threw an error on every world right-click on B42.23.0 RC2.",
-      "updated_at": "2026-12-06",
-      "uncompressed_size_bytes": 355786026,
-      "required_free_bytes": 1103670188,
-      "download_parts": [
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-10-28-fffr-0.4.4-b42.22/FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
-          "zip_name": "FadedFarmingFishingReborn-v0.4.4-b42.22.zip",
-          "size_bytes": 210994665,
-          "sha256": "51c000dc203de8402a101d2c06c05a94896cd9fe7f51e6c9e9c88b7154ebfa0d"
-        },
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/FadedFarmingFishingReborn-v0.4.5-b42.22-compatibility.zip",
-          "zip_name": "FadedFarmingFishingReborn-v0.4.5-b42.22-compatibility.zip",
-          "size_bytes": 2402,
-          "sha256": "36db81d8afaf720c3706d772596c967ab8c9c582daca774831ea74689f8fd8fd"
-        },
-        {
-          "zip_name": "FadedFarmingFishingReborn-v0.4.6-b42.22-overlay.zip",
-          "size_bytes": 2903,
-          "sha256": "35033736356e6849b9c8eea5790b0d974f578e1106275bc4266db613297953e8",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-05-camera-and-compatibility/FadedFarmingFishingReborn-v0.4.6-b42.22-overlay.zip"
-        },
-        {
-          "zip_name": "FadedFarmingFishingReborn-v0.4.7-b42.22-overlay.zip",
-          "size_bytes": 6863,
-          "sha256": "6edc38705b5dead5a5fcc59427de02b77ad3028e135d62c9b1ebbd3c593904c4",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-vehicle-fixes/FadedFarmingFishingReborn-v0.4.7-b42.22-overlay.zip"
-        },
-        {
-          "zip_name": "FadedFarmingFishingReborn-v0.4.8-b42.22-overlay.zip",
-          "size_bytes": 6417,
-          "sha256": "d2cfe645f9328c2b0d4e011da22fc4e088dff167c71ad160c42324cde4465971",
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-06-deadflow-fam-fffr/FadedFarmingFishingReborn-v0.4.8-b42.22-overlay.zip"
-        }
-      ]
+      "version": "0.4.9-b42.22",
+      "description": "Unified B42.22 farming, fishing, orchards, husbandry, brewing, hydroponics, food production, carts, wheelbarrows, and farm vehicles with a scalable field console. Server-authoritative multiplayer actions; optional Common Sense Reborn integration. Shopping cart meshes load on Windows and Linux without a pipe-node path. Verified on B42.22.2 and B42.23.0 RC3. Fixes the installer update loop because version and modversion now match the manifest. Retains the F700 and M50 water-truck model fixes and the RC2 fishing-spear tag fix.",
+      "updated_at": "2026-12-10",
+      "uncompressed_size_bytes": 355787068,
+      "required_free_bytes": 1103653796,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-10-fffr-0.4.9-rc3/FadedFarmingFishingReborn-v0.4.9-b42.22.zip",
+      "zip_name": "FadedFarmingFishingReborn-v0.4.9-b42.22.zip",
+      "size_bytes": 210995816,
+      "sha256": "2d72de47dfda0da11f6914fdc3ea8e15cdab98bb07c8a0d8f2c9103574aa9f4e"
     },
     {
       "id": "FadedFeastcraft",
