@@ -539,16 +539,16 @@
       "id": "CharacterCreator",
       "server_mod_id": "CharacterCreator",
       "name": "Character Creator",
-      "version": "2.7.13",
-      "description": "Build 42.22.2 creator loading and eye detail update. Background wardrobe indexing, FPE 0.3.3 renderer compatibility and a raised head pose for Faded. 2.7.5 fixes clothing toggles (visor, sleeves, tuck) pointing at missing items and gives seven wearables a registered body location, ending inventory tooltip and right-click errors. 2.7.6 corrects the shoe and boot fitting axis, preserves authored sole and shaft heights, and limits severe skinned garment stretch. 2.7.7 adds separate fits for the seven body profiles, lighter knee-high boots, and tucked camouflage trouser cuffs. 2.7.8 adds adjustable chest and glute motion for Curvy Full and Curvy Soft, with armor damping. 2.7.9 caches source-mesh selection during body pose preparation. 2.7.10 fixes hair and beard selection while character draw preparation runs on parallel workers. 2.7.12 adds a Linux x64 build of the optional Rust loadout catalog for dedicated servers. Restores body rendering and loadout acceleration on B42.23.0 RC1, with scoped Character Creator settings and B42.22.2 support.",
-      "uncompressed_size_bytes": 2203786726,
-      "required_free_bytes": 4577304354,
-      "updated_at": "2026-12-02",
+      "version": "2.7.14",
+      "description": "Sculpt seven body profiles with 96 searchable controls. Version 2.7.14 adds 154 fitted garments, smoother body contours, clearer eyes and moving Bob and Long hairstyles. It improves police helmets, vest and backpack fit and keeps the existing scoped preferences and Linux loadout accelerator. Reviewed on Build 42.23.0 RC4. Body and equipment fitting use Faded Java Loader.",
+      "uncompressed_size_bytes": 2277989572,
+      "required_free_bytes": 4716970101,
+      "updated_at": "2026-12-11",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.3.4",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "charactercreator.morph",
-      "javaPluginVersion": "1.0.15",
+      "javaPluginVersion": "1.0.16",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -592,6 +592,12 @@
           "size_bytes": 2564219,
           "sha256": "ec874ec285b400f50d5fa7a3e26c16af696f7faa19c456877ab529ad700140e5",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-charactercreator-2.7.13-rc1/CharacterCreator-v2.7.13-compat.zip"
+        },
+        {
+          "zip_name": "CharacterCreator-v2.7.14-fit.zip",
+          "size_bytes": 65462901,
+          "sha256": "7609fde136a43a8cef45134496ee7c7256198b15183498338fc4ee18e209d2af",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-11-charactercreator-2.7.14-rc4/CharacterCreator-v2.7.14-fit.zip"
         }
       ]
     },
