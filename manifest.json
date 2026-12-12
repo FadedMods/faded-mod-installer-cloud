@@ -1724,11 +1724,11 @@
       "id": "ForMyFurries",
       "server_mod_id": "ForMyFurries",
       "name": "For My Furries",
-      "version": "1.2.7",
+      "version": "1.2.8",
       "description": "Anthropomorphic survivors, outfits, traits, accessories, and Feastcraft-compatible diets for Project Zomboid Build 42. Includes searchable species selection, preset fixes, and updated mask attachments.",
       "updated_at": "2026-12-11",
-      "uncompressed_size_bytes": 1583136354,
-      "required_free_bytes": 2673582948,
+      "uncompressed_size_bytes": 1583136450,
+      "required_free_bytes": 2673583056,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-10-batch-csr-knox-echoes-20260810-225721/ForMyFurries-v1.2.4.zip",
@@ -1737,10 +1737,10 @@
           "sha256": "d4e4f9ab9f63336000ab293247ebc0e7d10bbb3afc6b272b8ae5f14e15ddb4b8"
         },
         {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-11-for-my-furries-1.2.7/ForMyFurries-v1.2.7-Update.zip",
-          "zip_name": "ForMyFurries-v1.2.7-Update.zip",
-          "size_bytes": 32859,
-          "sha256": "e6b63215bdad41296f86aeb6dd29de8b2df25e1d4bcf379e7feec0b7ce48ebe8"
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-11-for-my-furries-1.2.8/ForMyFurries-v1.2.8-Update.zip",
+          "zip_name": "ForMyFurries-v1.2.8-Update.zip",
+          "size_bytes": 32871,
+          "sha256": "b0da5092cb65a1be8af9f4234fd7e578e6afee75c860e7923bd030b3b7f679d5"
         }
       ]
     },
