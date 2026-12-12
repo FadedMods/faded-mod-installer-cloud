@@ -1724,11 +1724,11 @@
       "id": "ForMyFurries",
       "server_mod_id": "ForMyFurries",
       "name": "For My Furries",
-      "version": "1.2.6",
-      "description": "Unified anthropomorphic survivor, outfit, trait, accessory, decor, animation, and Feastcraft-compatible diet collection for Project Zomboid Build 42.20. Version 1.2.4. B42.22.2 and B42.23.0-RC2. Food-guide export uses the mod's own storage on RC1.",
-      "updated_at": "2026-12-04",
-      "uncompressed_size_bytes": 1583133880,
-      "required_free_bytes": 2673551490,
+      "version": "1.2.7",
+      "description": "Anthropomorphic survivors, outfits, traits, accessories, and Feastcraft-compatible diets for Project Zomboid Build 42. Includes searchable species selection, preset fixes, and updated mask attachments.",
+      "updated_at": "2026-12-11",
+      "uncompressed_size_bytes": 1583136354,
+      "required_free_bytes": 2673582948,
       "download_parts": [
         {
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-08-10-batch-csr-knox-echoes-20260810-225721/ForMyFurries-v1.2.4.zip",
@@ -1737,16 +1737,10 @@
           "sha256": "d4e4f9ab9f63336000ab293247ebc0e7d10bbb3afc6b272b8ae5f14e15ddb4b8"
         },
         {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-03-d-drive-batch3-rc1/ForMyFurries-v1.2.5-Compatibility.zip",
-          "zip_name": "ForMyFurries-v1.2.5-Compatibility.zip",
-          "size_bytes": 3522,
-          "sha256": "4a866d475971169ec7b1dc7ca66b65f8576aba29ed5ccbdd465baac1715f8e9a"
-        },
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-04-d-drive-batches-1-3-rc2/ForMyFurries-v1.2.6-RC2-Compatibility.zip",
-          "zip_name": "ForMyFurries-v1.2.6-RC2-Compatibility.zip",
-          "size_bytes": 353,
-          "sha256": "6b475ec13473c24714985bd1cc9ff9f4ebc7f41ccc9790cecce47041707fa005"
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-11-for-my-furries-1.2.7/ForMyFurries-v1.2.7-Update.zip",
+          "zip_name": "ForMyFurries-v1.2.7-Update.zip",
+          "size_bytes": 32859,
+          "sha256": "e6b63215bdad41296f86aeb6dd29de8b2df25e1d4bcf379e7feec0b7ce48ebe8"
         }
       ]
     },
