@@ -692,25 +692,15 @@
       "id": "MilitaryVehiclesReborn",
       "server_mod_id": "MilitaryVehiclesReborn",
       "name": "Military Vehicles Reborn",
-      "version": "2.1.2",
-      "description": "Standalone Build 42.20 military vehicle pack by Faded. 21 vehicles and paint variants: Humvees, Abrams, Bradley, MRAP, cargo trucks, M109A3 artillery, M270 MLRS and M142 HIMARS. Version 2.1.1 finishes tan M1A2 and HIMARS paint, detail and shading, and increases both MRAP variants by 8%. Rigged guns and access parts, military dashboards, and server-controlled ordnance. Compatibility update for B42.22.2 and B42.23.0 RC1 on Windows and Linux.",
-      "uncompressed_size_bytes": 524560407,
-      "required_free_bytes": 1335700170,
-      "updated_at": "2026-12-02",
-      "download_parts": [
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-09-07-military-vehicles-reborn-2.1.1/MilitaryVehiclesReborn-v2.1.1.zip",
-          "zip_name": "MilitaryVehiclesReborn-v2.1.1.zip",
-          "size_bytes": 274268405,
-          "sha256": "2289fcfcf26faf03dfce69cfe6c3e26fb2a551d790df68a135a1c259fbfe9d9f"
-        },
-        {
-          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-02-rc1-linux-compatibility/MilitaryVehiclesReborn-v2.1.2-compatibility.zip",
-          "zip_name": "MilitaryVehiclesReborn-v2.1.2-compatibility.zip",
-          "size_bytes": 446,
-          "sha256": "faadc12b022311eba32275ed169c15675070ca02ee83889c77261cd2968a891b"
-        }
-      ]
+      "version": "2.2.1",
+      "description": "Military Vehicles Reborn 2.2.1 for Project Zomboid Build 42. All 21 vehicles and paint variants feature weathered finishes, detailed engines, interiors and animated access panels. Includes sliding glass, rain-responsive wipers, new boarding and crew animations, and updated Ghosts, Bradley and MTVR details. Tested on 42.23.0 RC4.",
+      "uncompressed_size_bytes": 645277978,
+      "required_free_bytes": 1539988245,
+      "updated_at": "2026-12-13",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-13-military-vehicles-reborn-2.2.1/MilitaryVehiclesReborn-v2.2.1.zip",
+      "zip_name": "MilitaryVehiclesReborn-v2.2.1.zip",
+      "size_bytes": 357839355,
+      "sha256": "4d42b2687330b72ab4739d4e86acc356ede2a4fc080a3fe15cb3a96ca6139e28"
     },
     {
       "id": "FadedNinja",
