@@ -2555,16 +2555,16 @@
       "id": "FadedPerformanceEvolution",
       "server_mod_id": "FadedPerformanceEvolution",
       "name": "Faded Performance Evolution",
-      "version": "0.3.34",
-      "description": "Client visuals, camera views and performance settings for Build 42.22.2 and 42.23.0 RC1 through RC4. Requires Faded Java Loader and its Bridge. Press Right Ctrl in game to open the controls. In 0.3.34, switch between five views, apply settings across sections, select Soft, Crisp or Off for 3D shadows, and try Rich scenery for detailed vegetation. Includes the render-range crash fix and new bramble, leaf and bark artwork. Fully restart Project Zomboid after updating.",
-      "updated_at": "2026-12-12",
-      "uncompressed_size_bytes": 1840936301,
-      "required_free_bytes": 7611145997,
+      "version": "0.3.35",
+      "description": "Client visuals, five camera views and performance settings for Build 42.22.2 and 42.23.0 RC1 through RC4. Requires Faded Java Loader and its Bridge. Right Ctrl opens the controls. In 0.3.35, hold Right Shift and move the mouse to rotate and tilt in 3D Isometric or 3D Low-Angle. Double-tap to reset. Scroll to zoom as usual. Rebind under Mod Options in FPE - 3D camera. Improves rear walls, roof joins, the firehouse, lodge, dock and bus shelter. Fully restart Project Zomboid after updating.",
+      "updated_at": "2026-12-13",
+      "uncompressed_size_bytes": 1844468817,
+      "required_free_bytes": 7743666753,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.performance.evolution",
-      "javaPluginVersion": "0.3.34",
+      "javaPluginVersion": "0.3.35",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -2734,6 +2734,12 @@
           "size_bytes": 135572826,
           "sha256": "9b5f336fd1634a76a158ca15578f225adb28eab0d90573361c3c8619dc52e7d9",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-12-fpe-0.3.34/FadedPerformanceEvolution-v0.3.34-overlay.zip"
+        },
+        {
+          "zip_name": "FadedPerformanceEvolution-v0.3.35-overlay.zip",
+          "size_bytes": 128988240,
+          "sha256": "cfb873bf54d70b2c14aa7e910c9bda28af407e627f1cd585dabdb0fc5a4d1c1a",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-13-fpe-0.3.35/FadedPerformanceEvolution-v0.3.35-overlay.zip"
         }
       ]
     },
