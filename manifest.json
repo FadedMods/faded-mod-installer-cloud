@@ -2751,6 +2751,26 @@
         }
       ],
       "required_free_bytes": 4713836967
+    },
+    {
+      "id": "ProjectKingdoms",
+      "server_mod_id": "ProjectKingdoms",
+      "name": "Project Kingdoms - The Unrung Crown",
+      "version": "0.1.0",
+      "description": "Windows solo alpha for 42.23.0 RC4. Explore six districts, ring the bridge bell and rebuild a town among the dead. Install FJL 0.6.19, Bridge 0.5.11, PZ Optimized 0.4.14, Faded Performance Evolution 0.3.36 and Last Reins of Knox 0.4.7. Open ProjectKingdoms and run Start Millcross.exe. Leave this entry disabled in ordinary saves. Start a new journey.",
+      "uncompressed_size_bytes": 312479051,
+      "required_free_bytes": 1047158228,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-13-project-kingdoms-0.1.0/ProjectKingdoms-v0.1.0.zip",
+      "zip_name": "ProjectKingdoms-v0.1.0.zip",
+      "size_bytes": 197808265,
+      "sha256": "2ff5f3997bd42be604bd7e50bd6377522eb142eaabbcaf61e2684d92e570c39d",
+      "updated_at": "2026-12-13",
+      "requiresJavaLoader": true,
+      "minimumJavaLoaderVersion": "0.6.19",
+      "javaEnvironment": "BOTH",
+      "javaPluginId": "faded.projectkingdoms",
+      "javaPluginVersion": "0.1.0",
+      "javaPluginMode": "HYBRID"
     }
   ]
 }
