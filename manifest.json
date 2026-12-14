@@ -1848,11 +1848,11 @@
       "id": "CharacterCreator",
       "server_mod_id": "CharacterCreator",
       "name": "Character Creator",
-      "version": "2.7.14",
-      "description": "Sculpt seven body profiles with 96 searchable controls. Version 2.7.14 adds 154 fitted garments, smoother body contours, clearer eyes and moving Bob and Long hairstyles. It improves police helmets, vest and backpack fit and keeps the existing scoped preferences and Linux loadout accelerator. Reviewed on Build 42.23.0 RC4. Body and equipment fitting use Faded Java Loader.",
-      "uncompressed_size_bytes": 2277989572,
-      "required_free_bytes": 4716970101,
-      "updated_at": "2026-12-11",
+      "version": "2.7.15",
+      "description": "Sculpt seven body profiles with 96 searchable controls. Version 2.7.15 gives Faded (Brad Majors) a hooded skull model, fitted tactical boots, gloves and a removable chest carrier. His hood and trousers stay visible when he equips clothing or a helmet. Gas and NBC masks show over his face. Body and equipment fitting use Faded Java Loader.",
+      "uncompressed_size_bytes": 2280743477,
+      "required_free_bytes": 4728501731,
+      "updated_at": "2026-12-14",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.3.4",
       "javaEnvironment": "CLIENT",
@@ -1907,6 +1907,12 @@
           "size_bytes": 65462901,
           "sha256": "7609fde136a43a8cef45134496ee7c7256198b15183498338fc4ee18e209d2af",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-11-charactercreator-2.7.14-rc4/CharacterCreator-v2.7.14-fit.zip"
+        },
+        {
+          "zip_name": "CharacterCreator-v2.7.15-brad.zip",
+          "size_bytes": 8777725,
+          "sha256": "47d1e714b34c640e2e460e131174e3fa41b504d12b1bd64da6a5a557c7094318",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-14-charactercreator-2.7.15-brad/CharacterCreator-v2.7.15-brad.zip"
         }
       ]
     },
