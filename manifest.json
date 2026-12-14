@@ -2409,16 +2409,16 @@
       "id": "PZOptimized",
       "server_mod_id": "PZOptimized",
       "name": "PZ Optimized",
-      "version": "0.4.14",
-      "description": "Performance optimizations for the exact reviewed Build 42.22.2 and 42.23.0 RC1 through RC4 game jars. Adds the audited RC4 payload for revision 07fd1381b1. Requires Faded Java Loader 0.6.15 or newer and its Bridge.",
-      "updated_at": "2026-12-10",
-      "uncompressed_size_bytes": 530590040,
-      "required_free_bytes": 1978822455,
+      "version": "0.4.15",
+      "description": "Performance optimizations for exact reviewed game jars through Build 42.23.0 public (bda9fe80f6). Retains 42.22.2 and 42.23.0 RC1 through RC4. Requires Faded Java Loader 0.6.15 or newer and its Bridge. Run PZ Optimized Maintenance Repair with the game closed after updating.",
+      "updated_at": "2026-12-14",
+      "uncompressed_size_bytes": 596613109,
+      "required_free_bytes": 2107368884,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.15",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.pzoptimized",
-      "javaPluginVersion": "0.4.14",
+      "javaPluginVersion": "0.4.15",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -2480,6 +2480,12 @@
           "sha256": "64ccab1b323a699f00f9208c62c8aab953e65ee9105d69c4874df5756cd36e24",
           "size_bytes": 62523217,
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-10-pzoptimized-0.4.14-rc4/PZOptimized-v0.4.14-overlay.zip"
+        },
+        {
+          "zip_name": "PZOptimized-v0.4.15-overlay.zip",
+          "sha256": "e379a6b68ff83755edcbb1002dbdf9259eeacce308a9a48557b9613e5dfc2ea1",
+          "size_bytes": 62523360,
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-14-pzoptimized-0.4.15-public/PZOptimized-v0.4.15-overlay.zip"
         }
       ]
     },
