@@ -2556,8 +2556,8 @@
       "version": "0.3.40",
       "description": "Fixes 3D ISO wall cutaways, poster pickup, melee direction, art style selection, upper-floor seams, sink openings, countertop plants and bedding size. Requires Faded Java Loader and its Bridge. Fully exit and relaunch the game after updating. Press Right Ctrl to open the camera and graphics controls.",
       "updated_at": "2026-12-17",
-      "uncompressed_size_bytes": 1844832560,
-      "required_free_bytes": 8246749656,
+      "uncompressed_size_bytes": 1844848495,
+      "required_free_bytes": 8372520100,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "CLIENT",
@@ -2764,10 +2764,10 @@
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-16-fpe-0.3.39-cc-2.7.16/FadedPerformanceEvolution-v0.3.39-overlay.zip"
         },
         {
-          "part": 34,
-          "url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-17-fpe-0.3.40/FadedPerformanceEvolution-v0.3.40-overlay.zip",
+          "zip_name": "FadedPerformanceEvolution-v0.3.40-overlay.zip",
+          "size_bytes": 125754509,
           "sha256": "3cc70d83a0d2c7b2d6d122f369d98e32dad3fa4eede84609aa972286316e0c30",
-          "size": 125754509
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-17-fpe-0.3.40/FadedPerformanceEvolution-v0.3.40-overlay.zip"
         }
       ]
     },
