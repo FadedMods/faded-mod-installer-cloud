@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any, Iterable
+from urllib.parse import urlsplit
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -143,6 +145,55 @@ def _download_entries(mod: dict[str, Any]) -> Iterable[dict[str, Any]]:
         yield from (part for part in parts if isinstance(part, dict))
 
 
+def _download_errors(mod: dict[str, Any]) -> Iterable[str]:
+    """Check the installer download contract before a bad part breaks refresh."""
+    parts = mod.get("download_parts")
+    standalone = str(mod.get("javaPluginMode", "")).strip().upper() == "STANDALONE"
+    if parts is not None:
+        if standalone:
+            yield "standalone Java plugins cannot use download_parts"
+            return
+        if not isinstance(parts, list) or not parts:
+            yield "download_parts must be a non-empty array"
+            return
+
+    names: set[str] = set()
+    extension = ".jar" if standalone else ".zip"
+    requires_java = mod.get("requiresJavaLoader") is True
+    for index, entry in enumerate(parts if parts is not None else [mod], start=1):
+        # Use the same one-based part numbers as the installer's diagnostics.
+        prefix = f"download_parts[{index}]." if parts is not None else ""
+        if not isinstance(entry, dict):
+            yield f"download_parts[{index}] must be an object"
+            continue
+
+        url = entry.get("download_url")
+        try:
+            parsed = urlsplit(url.strip() if isinstance(url, str) else "")
+            valid_url = parsed.scheme in {"http", "https"} and parsed.hostname
+        except ValueError:
+            valid_url = False
+        if not valid_url:
+            yield f"{prefix}download_url must be an HTTP or HTTPS URL"
+
+        name = entry.get("zip_name")
+        name = name.strip().casefold() if isinstance(name, str) else ""
+        if not name.endswith(extension):
+            yield f"{prefix}zip_name must end in {extension}"
+        elif name in names:
+            yield f"{prefix}zip_name duplicates {name}"
+        names.add(name)
+
+        digest = entry.get("sha256")
+        if requires_java or digest not in (None, ""):
+            if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", digest):
+                yield f"{prefix}sha256 must contain 64 hexadecimal characters"
+        size = entry.get("size_bytes")
+        if requires_java or size not in (None, ""):
+            if type(size) is not int or size <= 0:
+                yield f"{prefix}size_bytes must be a positive integer"
+
+
 def validate_manifests(paths: Iterable[Path]) -> list[str]:
     paths = tuple(paths)
     errors: list[str] = []
@@ -165,6 +216,8 @@ def validate_manifests(paths: Iterable[Path]) -> list[str]:
 
         for mod in (entry for entry in mods if isinstance(entry, dict)):
             mod_id = str(mod.get("id") or "")
+            for message in _download_errors(mod):
+                errors.append(f"{path}: {mod_id or '<missing id>'} {message}")
             populated_java_fields = [
                 field
                 for field in JAVA_PLUGIN_FIELDS
