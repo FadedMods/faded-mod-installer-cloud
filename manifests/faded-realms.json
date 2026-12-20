@@ -1587,6 +1587,23 @@
       "requiresJavaLoader": false
     },
     {
+      "id": "ArmorPk2",
+      "server_mod_id": "ArmorPk2",
+      "name": "Armor Pk 2.0 - Standard",
+      "version": "2.0.0",
+      "description": "Faded Realms edition. Textures up to 1024 px for lower memory use. Choose this or High Resolution. Build 42.23.0. Includes 1,358 wearable types, a 3D Fit Room, gear upgrades, webbing and night vision. Both editions replace the same ArmorPk2 folder. Legacy ArmorPK stays separate.",
+      "updated_at": "2026-12-20",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-armorpk2-2.0.0/ArmorPk2-Standard-v2.0.0.zip",
+      "zip_name": "ArmorPk2-Standard-v2.0.0.zip",
+      "size_bytes": 1910027318,
+      "sha256": "3e571ae658b2e0bf89221004e1334479b69097a3b82a5790d4a81b50665f7610",
+      "uncompressed_size_bytes": 2264604603,
+      "required_free_bytes": 4711502833,
+      "requiresJavaLoader": false,
+      "artwork_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-armorpk2-2.0.0/ArmorPk2-preview.png",
+      "artwork_sha256": "df276cabd423daf255e2672faf972ac163892a745d4e8e099c141e4796527461"
+    },
+    {
       "id": "FadedArsenalDeadCountyMunitions",
       "server_mod_id": "FadedArsenalDeadCountyMunitions",
       "name": "Faded Arsenal: Dead County Munitions",
