@@ -169,16 +169,16 @@
       "id": "FadedPerformanceEvolution",
       "server_mod_id": "FadedPerformanceEvolution",
       "name": "Faded Performance Evolution",
-      "version": "0.3.40",
-      "description": "Fixes 3D ISO wall cutaways, poster pickup, melee direction, art style selection, upper-floor seams, sink openings, countertop plants and bedding size. Requires Faded Java Loader and its Bridge. Fully exit and relaunch the game after updating. Press Right Ctrl to open the camera and graphics controls.",
-      "updated_at": "2026-12-17",
-      "uncompressed_size_bytes": 1844848495,
-      "required_free_bytes": 8372520100,
+      "version": "0.3.41",
+      "description": "Adds adjustable 3D aim assist and tool outlines. Updates multiplayer visibility, passenger entry, driving scenery, cutaways, door picking, interior models, lighting and CSR switch outlines. Requires Faded Java Loader and its Bridge. Fully exit and relaunch the game after updating. Press Right Ctrl for camera and graphics controls.",
+      "updated_at": "2026-12-20",
+      "uncompressed_size_bytes": 1845136182,
+      "required_free_bytes": 8499786275,
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.6.14",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "faded.performance.evolution",
-      "javaPluginVersion": "0.3.40",
+      "javaPluginVersion": "0.3.41",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -384,6 +384,12 @@
           "size_bytes": 125754509,
           "sha256": "3cc70d83a0d2c7b2d6d122f369d98e32dad3fa4eede84609aa972286316e0c30",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-17-fpe-0.3.40/FadedPerformanceEvolution-v0.3.40-overlay.zip"
+        },
+        {
+          "zip_name": "FadedPerformanceEvolution-v0.3.41-overlay.zip",
+          "size_bytes": 126978488,
+          "sha256": "5fe429e8b913dc4432258dc2bf11c7414c405bc8fcd6605fb289d31c4b2e7e1d",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-fpe-0.3.41/FadedPerformanceEvolution-v0.3.41-overlay.zip"
         }
       ]
     },
