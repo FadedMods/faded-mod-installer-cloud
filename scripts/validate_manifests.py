@@ -21,7 +21,6 @@ FADED_REALMS_MANIFEST = PROJECT_ROOT / "manifests" / "faded-realms.json"
 # catalog must match this set exactly. Do not add a catalog-only extra.
 FADED_REALMS_LIVE_MOD_IDS = frozenset(
     {
-        "ArmorPK",
         "ArmorPk2",
         "Authentic Z - Current",
         "BlanketsFade",
