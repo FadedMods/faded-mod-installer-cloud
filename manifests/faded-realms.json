@@ -599,16 +599,16 @@
       "id": "CharacterCreator",
       "server_mod_id": "CharacterCreator",
       "name": "Character Creator",
-      "version": "2.7.17",
-      "description": "Sculpt seven custom body profiles with 96 searchable controls. Refined shoulders, necks, female silhouettes and zombie posture. White and tintable tanks and police uniforms use fitted models. Includes Brad Majors' fitted boots and gloves. Requires Faded Java Loader for body and equipment fitting.",
-      "uncompressed_size_bytes": 2279568369,
-      "required_free_bytes": 4795332798,
-      "updated_at": "2026-12-20",
+      "version": "2.7.18",
+      "description": "Sculpt seven custom body profiles with 96 searchable controls. Improved male hair, arm and ankle fit, fitted shorts for every body, and a fix for the Spawn map error. White and tintable tanks and police uniforms use fitted models. Includes Brad Majors' fitted boots and gloves. Requires Faded Java Loader for body and equipment fitting.",
+      "uncompressed_size_bytes": 2280985487,
+      "required_free_bytes": 4800139417,
+      "updated_at": "2026-12-21",
       "requiresJavaLoader": true,
       "minimumJavaLoaderVersion": "0.3.4",
       "javaEnvironment": "CLIENT",
       "javaPluginId": "charactercreator.morph",
-      "javaPluginVersion": "1.0.17",
+      "javaPluginVersion": "1.0.18",
       "javaPluginMode": "HYBRID",
       "download_parts": [
         {
@@ -676,6 +676,12 @@
           "size_bytes": 67379395,
           "sha256": "0862b20bd7c7d8dd55a9031e009ee874777ec591e5223258fe7d34d9159d1748",
           "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-charactercreator-2.7.17-posture/CharacterCreator-v2.7.17-posture.zip"
+        },
+        {
+          "zip_name": "CharacterCreator-v2.7.18-fit.zip",
+          "size_bytes": 3389501,
+          "sha256": "01f9429c5950041d689128be68b72df298c7fadd28740a42d95263a9c34fd00c",
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-21-charactercreator-2.7.18-fit/CharacterCreator-v2.7.18-fit.zip"
         }
       ]
     },
