@@ -174,6 +174,56 @@
       "requiresJavaLoader": false
     },
     {
+      "id": "ArmorPk2",
+      "server_mod_id": "ArmorPk2",
+      "name": "Armor Pk 2.0 - Standard",
+      "version": "2.0.0",
+      "description": "Faded Realms edition. Textures up to 1024 px for lower memory use. Choose this or High Resolution. Build 42.23.0. Includes 1,358 wearable types, a 3D Fit Room, gear upgrades, webbing and night vision. Both editions replace the same ArmorPk2 folder. Legacy ArmorPK stays separate.",
+      "updated_at": "2026-12-20",
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-armorpk2-2.0.0/ArmorPk2-Standard-v2.0.0.zip",
+      "zip_name": "ArmorPk2-Standard-v2.0.0.zip",
+      "size_bytes": 1910027318,
+      "sha256": "3e571ae658b2e0bf89221004e1334479b69097a3b82a5790d4a81b50665f7610",
+      "uncompressed_size_bytes": 2264604603,
+      "required_free_bytes": 4711502833,
+      "requiresJavaLoader": false,
+      "artwork_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-armorpk2-2.0.0/ArmorPk2-preview.png",
+      "artwork_sha256": "df276cabd423daf255e2672faf972ac163892a745d4e8e099c141e4796527461"
+    },
+    {
+      "id": "ArmorPk2HighRes",
+      "mod_id": "ArmorPk2",
+      "name": "Armor Pk 2.0 - High Resolution",
+      "version": "2.0.0",
+      "description": "Choose one edition. Native textures up to 2048 px for higher graphics settings. For Faded Realms choose Standard. Build 42.23.0. Includes 1,358 wearable types, a 3D Fit Room, gear upgrades, webbing and night vision. Both editions replace the same ArmorPk2 folder. Legacy ArmorPK stays separate.",
+      "updated_at": "2026-12-20",
+      "download_parts": [
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-armorpk2-2.0.0/ArmorPk2HighRes-v2.0.0-part1.zip",
+          "zip_name": "ArmorPk2HighRes-v2.0.0-part1.zip",
+          "size_bytes": 1976482516,
+          "sha256": "84f594dcee81cdd5a30dc3863ca93477f46b2cb91a2ce479306938086cb471ea"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-armorpk2-2.0.0/ArmorPk2HighRes-v2.0.0-part2.zip",
+          "zip_name": "ArmorPk2HighRes-v2.0.0-part2.zip",
+          "size_bytes": 1976078193,
+          "sha256": "be84dc81db7bf1b197b0b4e941df1b0cb5d12b3819e12f8b082b5f42a1060d2a"
+        },
+        {
+          "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-armorpk2-2.0.0/ArmorPk2HighRes-v2.0.0-part3.zip",
+          "zip_name": "ArmorPk2HighRes-v2.0.0-part3.zip",
+          "size_bytes": 104898628,
+          "sha256": "4f8517c279de7cabeea8d04122a1396c7e7cadacfa2139e830a5c22f27143225"
+        }
+      ],
+      "uncompressed_size_bytes": 4412036578,
+      "required_free_bytes": 9006366827,
+      "requiresJavaLoader": false,
+      "artwork_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-20-armorpk2-2.0.0/ArmorPk2-preview.png",
+      "artwork_sha256": "df276cabd423daf255e2672faf972ac163892a745d4e8e099c141e4796527461"
+    },
+    {
       "id": "Authentic Z - Current",
       "server_mod_id": "AuthenticZ-Current",
       "name": "Authentic Z",
