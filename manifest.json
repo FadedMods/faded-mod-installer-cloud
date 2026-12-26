@@ -2898,14 +2898,14 @@
       "id": "RiotAftermathOptimized",
       "server_mod_id": "RiotAftermathOptimized",
       "name": "Aftermath Optimized",
-      "version": "2.0.0",
-      "description": "Successor to Aftermath for B42.23: riot-torn towns, wrecks, police lines, triage, checkpoints, barricades and drifted trash, dressed once per chunk under a per-frame time budget. New in 2.0.0: Echoes of Humanity chapter pacing (towns start clean and collapse with its opening), Echoes visual lore, scenery density presets, FPE 3D + Project Viewpoint models included, wired box-crush sounds, and an optional Faded Java Loader accelerator plugin (faded.aftermath.accel, in 42/java, never required). Migrates Aftermath 1.24 saves in place; do not run both Aftermath mods together.",
-      "uncompressed_size_bytes": 29807436,
-      "required_free_bytes": 89422308,
-      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-25-aftermath-optimized-2.0.0/RiotAftermathOptimized-v2.0.0.zip",
-      "zip_name": "RiotAftermathOptimized-v2.0.0.zip",
-      "size_bytes": 17060969,
-      "sha256": "3000ba72bf3a5e33a6deda78329cec70ab66e741408bd564688178626c4ee92d",
+      "version": "2.0.1",
+      "description": "Successor to Aftermath for B42.23: riot-torn towns, wrecks, police lines, triage, checkpoints, barricades and drifted trash, dressed once per chunk under a per-frame time budget. New in 2.0.0: Echoes of Humanity chapter pacing (towns start clean and collapse with its opening), Echoes visual lore, scenery density presets, FPE 3D + Project Viewpoint models included, wired box-crush sounds, and an optional Faded Java Loader accelerator plugin (faded.aftermath.accel, in 42/java, never required). Migrates Aftermath 1.24 saves in place; do not run both Aftermath mods together. 2.0.1: Blender-rendered poster/icon and a regrouped, scannable sandbox page.",
+      "uncompressed_size_bytes": 30033047,
+      "required_free_bytes": 90099141,
+      "download_url": "https://github.com/FadedMods/faded-mod-installer-cloud/releases/download/mod-assets-2026-12-25-aftermath-optimized-2.0.1/RiotAftermathOptimized-v2.0.1.zip",
+      "zip_name": "RiotAftermathOptimized-v2.0.1.zip",
+      "size_bytes": 17286995,
+      "sha256": "84238afd0d5c3b71b107cf0cb0c266f8a9c4f6902514684a6b78659894298089",
       "updated_at": "2026-12-25"
     }
   ]
